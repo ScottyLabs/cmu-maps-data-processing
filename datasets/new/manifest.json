@@ -1,0 +1,42 @@
+{
+  "corrections": [],
+  "dataset": "new",
+  "description": "Fresh Ansys pipeline candidate",
+  "has_pois": true,
+  "limitations": "Five generated Ansys floors; indoor nodes are disconnected",
+  "objects": {
+    "datasets/new/floorplans/all-graph.json": {
+      "sha256": "be7c635c9dacbc7cbb41b209f3aa631a2f0df7694b56dd66c106e37d400b0542",
+      "size": 422923
+    },
+    "datasets/new/floorplans/buildings.json": {
+      "sha256": "0d4fd481a564d61ca57074dc0eab6f4216eb820f4de58f11ae40585a19cbd034",
+      "size": 1819
+    },
+    "datasets/new/floorplans/floorplans.json": {
+      "sha256": "0863b6d7824e11b5c6e357a31b66be629433cd820d23b6a761be488f04ec3018",
+      "size": 211379
+    },
+    "datasets/new/floorplans/osm-pois.json": {
+      "sha256": "249e8095a18dd83f0bac2b38af4f98a16c672ab412f2db82f01d90ffa8bac5be",
+      "size": 5856
+    },
+    "datasets/new/floorplans/placements.json": {
+      "sha256": "f093ce3cec30b06a682c285e53438c62c500f2de8e57f65eedb79268585693be",
+      "size": 879
+    }
+  },
+  "revision": "e053b4ff24f1b72f1632b09ee9bfea2c95ec0f3ef56c69d9d994fadd8613fb87",
+  "rows": {
+    "Alias": 0,
+    "Building": 1,
+    "Edge": 2114,
+    "Floor": 5,
+    "Node": 1155,
+    "Poi": 34,
+    "Room": 145
+  },
+  "uploaded_at": "2026-10-24T18:57:38.321164+00:00",
+  "version": 1,
+  "workspace_prefix": "workspaces/ansys-v1/"
+}

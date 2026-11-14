@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "273       2",
+  "floorId": "C42E936294",
+  "ymin": "-186.055671471411",
+  "ymax": "565.854773660985",
+  "xmin": "-644.171835690115",
+  "xmax": "688.129639829285",
+  "areaUnit": "SF",
+  "svgFile": "clyde618-2-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "workspace": "fms-20261106-rooms-sei-fms-157",
+    "building": {
+      "Building Code": "157",
+      "Building Description": "Wilson 4301",
+      "Ownership": "Leased",
+      "Gross Area": "17,434.00",
+      "Assignable Area": "12,743.09",
+      "Abbreviation": "",
+      "Address": "4301 Wilson Blvd.",
+      "City": "Arlington",
+      "State/Province": "VA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "03_SEI"
+    },
+    "source_report": "reports/rooms-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-rooms-sei-fms-175",
+    "building": {
+      "Building Code": "175",
+      "Building Description": "Fifth 4570",
+      "Ownership": "Leased",
+      "Gross Area": "36,958.30",
+      "Assignable Area": "22,279.62",
+      "Abbreviation": "",
+      "Address": "4570 Fifth Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "03_SEI"
+    },
+    "source_report": "reports/rooms-manifest.json",
+    "floors": {
+      "missing": 1
+    }
+  }
+]

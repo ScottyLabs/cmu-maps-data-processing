@@ -1,0 +1,39 @@
+{
+  "datasets": {
+    "new": {
+      "description": "Fresh Ansys pipeline candidate",
+      "has_pois": true,
+      "manifest": "datasets/new/manifest.json",
+      "rows": {
+        "Alias": 0,
+        "Building": 1,
+        "Edge": 2114,
+        "Floor": 5,
+        "Node": 1155,
+        "Poi": 34,
+        "Room": 145
+      },
+      "sha256": "cfbcae8184d828c29c67b3c742f995006860d9512bf03c4b73a16d480678a155",
+      "size": 1339
+    },
+    "old": {
+      "description": "Historical campus snapshot",
+      "has_pois": false,
+      "manifest": "datasets/old/manifest.json",
+      "rows": {
+        "Alias": 353,
+        "Building": 74,
+        "Edge": 59962,
+        "Floor": 130,
+        "Node": 26526,
+        "Poi": 0,
+        "Room": 9779
+      },
+      "sha256": "2c2610d221ca870ca30595512d225bb49d523a8c9f78346bdecd86c36f358a79",
+      "size": 2033
+    }
+  },
+  "default": "new",
+  "updated_at": "2026-10-24T18:57:13.586220+00:00",
+  "version": 1
+}

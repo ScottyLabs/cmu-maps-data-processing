@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "309       1",
+  "floorId": "D1D34A5C71",
+  "ymin": "-72.6423775011635",
+  "ymax": "1975.68132315207",
+  "xmin": "-44.0375957094429",
+  "xmax": "3896.92709385155",
+  "areaUnit": "SF",
+  "svgFile": "rwanda-1-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "false",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

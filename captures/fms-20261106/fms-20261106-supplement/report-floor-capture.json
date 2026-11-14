@@ -1,0 +1,641 @@
+[
+  {
+    "workspace": "fms-20261106-inventory-dc-fms-177",
+    "building": {
+      "Building Code": "177",
+      "Building Description": "Maryland 100 NE",
+      "Ownership": "Leased",
+      "Gross Area": "3,778.26",
+      "Assignable Area": "0.00",
+      "Abbreviation": "",
+      "Address": "100-110 Maryland Ave. NE",
+      "City": "Washington",
+      "State/Province": "DC",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "District of Columbia"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-dc-fms-181",
+    "building": {
+      "Building Code": "181",
+      "Building Description": "Hall of States",
+      "Ownership": "Leased",
+      "Gross Area": "3,581.64",
+      "Assignable Area": "0.00",
+      "Abbreviation": "",
+      "Address": "400/444 N. Capital St. NW",
+      "City": "Washington",
+      "State/Province": "DC",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "District of Columbia"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-fms-004",
+    "building": {
+      "Building Code": "004",
+      "Building Description": "Doherty Hall",
+      "Ownership": "Owned",
+      "Gross Area": "328,209.44",
+      "Assignable Area": "167,733.39",
+      "Abbreviation": "DH",
+      "Address": "281 Hamerschlag Dr.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "1/1/1908",
+      "Site Description": "00_Main Campus - Excludes Residences"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-fms-005",
+    "building": {
+      "Building Code": "005",
+      "Building Description": "Warner Hall",
+      "Ownership": "Owned",
+      "Gross Area": "51,000.97",
+      "Assignable Area": "32,919.28",
+      "Abbreviation": "WH",
+      "Address": "5000 Forbes Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "1/1/1966",
+      "Site Description": "00_Main Campus - Excludes Residences"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-fms-009",
+    "building": {
+      "Building Code": "009",
+      "Building Description": "Hall of the Arts",
+      "Ownership": "Owned",
+      "Gross Area": "71,646.95",
+      "Assignable Area": "34,021.30",
+      "Abbreviation": "HOA",
+      "Address": "121 Tech St.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "1/1/1952",
+      "Site Description": "00_Main Campus - Excludes Residences"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "missing": 2
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-fms-014",
+    "building": {
+      "Building Code": "014",
+      "Building Description": "Mellon Institute",
+      "Ownership": "Owned",
+      "Gross Area": "484,489.99",
+      "Assignable Area": "207,650.67",
+      "Abbreviation": "MI",
+      "Address": "4400 Fifth Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "1/1/1937",
+      "Site Description": "00_Main Campus - Excludes Residences"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-fms-028",
+    "building": {
+      "Building Code": "028",
+      "Building Description": "Newell Simon Hall",
+      "Ownership": "Owned",
+      "Gross Area": "176,329.48",
+      "Assignable Area": "102,474.28",
+      "Abbreviation": "NSH",
+      "Address": "4804 Forbes Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "1/1/1999",
+      "Site Description": "00_Main Campus - Excludes Residences"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "missing": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-fms-191",
+    "building": {
+      "Building Code": "191",
+      "Building Description": "Salt House 1",
+      "Ownership": "Owned",
+      "Gross Area": "1,786.64",
+      "Assignable Area": "1,322.64",
+      "Abbreviation": "",
+      "Address": "535 South Neville St.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "00_Main Campus - Excludes Residences"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-fms-192",
+    "building": {
+      "Building Code": "192",
+      "Building Description": "Salt House 2",
+      "Ownership": "Owned",
+      "Gross Area": "1,914.46",
+      "Assignable Area": "1,439.46",
+      "Abbreviation": "",
+      "Address": "535 South Neville St.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "00_Main Campus - Excludes Residences"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-fms-227",
+    "building": {
+      "Building Code": "227",
+      "Building Description": "Winthrop 4609",
+      "Ownership": "Owned",
+      "Gross Area": "5,496.90",
+      "Assignable Area": "1,822.26",
+      "Abbreviation": "GL",
+      "Address": "4609 Winthrop St.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "00_Main Campus - Excludes Residences"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-fms-236",
+    "building": {
+      "Building Code": "236",
+      "Building Description": "South Craig 319",
+      "Ownership": "Owned",
+      "Gross Area": "12,865.02",
+      "Assignable Area": "6,407.16",
+      "Abbreviation": "",
+      "Address": "319 South Craig St.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "00_Main Campus - Excludes Residences"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 2
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-res-fms-051",
+    "building": {
+      "Building Code": "051",
+      "Building Description": "Morewood Gardens",
+      "Ownership": "Owned",
+      "Gross Area": "164,939.46",
+      "Assignable Area": "100,484.66",
+      "Abbreviation": "MOR",
+      "Address": "1060 Morewood Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "1/1/1927",
+      "Site Description": "01_Main Campus - Residence Halls"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-res-fms-209",
+    "building": {
+      "Building Code": "209",
+      "Building Description": "Fairfax Apartments",
+      "Ownership": "Leased",
+      "Gross Area": "148,421.60",
+      "Assignable Area": "124,228.60",
+      "Abbreviation": "FAF",
+      "Address": "4614 Fifth Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "01_Main Campus - Residence Halls"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 9
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-res-fms-307",
+    "building": {
+      "Building Code": "307",
+      "Building Description": "Mudge House-Pavilion",
+      "Ownership": "Owned",
+      "Gross Area": "214.21",
+      "Assignable Area": "0.00",
+      "Abbreviation": "",
+      "Address": "1000 Morewood Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "01_Main Campus - Residence Halls"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-main-res-fms-308",
+    "building": {
+      "Building Code": "308",
+      "Building Description": "Fairfax Apartments Annex",
+      "Ownership": "Leased",
+      "Gross Area": "10,551.13",
+      "Assignable Area": "9,280.13",
+      "Abbreviation": "",
+      "Address": "4630 5th Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "01_Main Campus - Residence Halls"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 3,
+      "missing": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-ny-fms-302",
+    "building": {
+      "Building Code": "302",
+      "Building Description": "Pine 88",
+      "Ownership": "Leased",
+      "Gross Area": "7,273.74",
+      "Assignable Area": "5,235.91",
+      "Abbreviation": "",
+      "Address": "88 Pine St.",
+      "City": "New York City",
+      "State/Province": "NY",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "New York"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "captured": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-pa-fms-243",
+    "building": {
+      "Building Code": "243",
+      "Building Description": "NREC-Lebanon",
+      "Ownership": "Leased",
+      "Gross Area": "607,954.49",
+      "Assignable Area": "0.00",
+      "Abbreviation": "",
+      "Address": "1200 Lebanon Rd.",
+      "City": "West Mifflin",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "Pennsylvania"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-pgh-fms-026",
+    "building": {
+      "Building Code": "026",
+      "Building Description": "NREC-40th",
+      "Ownership": "Owned",
+      "Gross Area": "198,512.04",
+      "Assignable Area": "107,531.36",
+      "Abbreviation": "NR",
+      "Address": "10 40th St.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "04_Pittsburgh Area"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "captured": 3
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-pgh-fms-074",
+    "building": {
+      "Building Code": "074",
+      "Building Description": "Penn 6543",
+      "Ownership": "Owned",
+      "Gross Area": "72,273.42",
+      "Assignable Area": "64,847.09",
+      "Abbreviation": "",
+      "Address": "6543 Penn Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "10/1/2020",
+      "Site Description": "04_Pittsburgh Area"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 4
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-pgh-fms-187",
+    "building": {
+      "Building Code": "187",
+      "Building Description": "Bakery Square-Bldg 2",
+      "Ownership": "Leased",
+      "Gross Area": "39,211.37",
+      "Assignable Area": "0.00",
+      "Abbreviation": "BK2",
+      "Address": "6425 Penn Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "04_Pittsburgh Area"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-pgh-fms-242",
+    "building": {
+      "Building Code": "242",
+      "Building Description": "NREC-Lott",
+      "Ownership": "Leased",
+      "Gross Area": "9,456.71",
+      "Assignable Area": "0.00",
+      "Abbreviation": "",
+      "Address": "234 Lott Rd.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "04_Pittsburgh Area"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-pgh-fms-297",
+    "building": {
+      "Building Code": "297",
+      "Building Description": "Murray 1723",
+      "Ownership": "Leased",
+      "Gross Area": "16,561.98",
+      "Assignable Area": "13,312.15",
+      "Abbreviation": "SQH",
+      "Address": "1723-1727 Murray Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "04_Pittsburgh Area"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "captured": 2
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-pgh-fms-311",
+    "building": {
+      "Building Code": "311",
+      "Building Description": "Penn 6585",
+      "Ownership": "Owned",
+      "Gross Area": "145,420.00",
+      "Assignable Area": "0.00",
+      "Abbreviation": "",
+      "Address": "6585 Penn Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "04_Pittsburgh Area"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "missing": 1,
+      "failed": 2
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-pgh-fms-314",
+    "building": {
+      "Building Code": "314",
+      "Building Description": "821 Liberty Ave",
+      "Ownership": "Leased",
+      "Gross Area": "0.00",
+      "Assignable Area": "0.00",
+      "Abbreviation": "",
+      "Address": "821 Liberty Ave",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "04_Pittsburgh Area"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "missing": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-sei-fms-024",
+    "building": {
+      "Building Code": "024",
+      "Building Description": "Software Engineering Institute",
+      "Ownership": "Owned",
+      "Gross Area": "147,258.60",
+      "Assignable Area": "83,298.09",
+      "Abbreviation": "SEI",
+      "Address": "4500 Fifth Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "1/1/1987",
+      "Site Description": "03_SEI"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 7
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-sei-fms-157",
+    "building": {
+      "Building Code": "157",
+      "Building Description": "Wilson 4301",
+      "Ownership": "Leased",
+      "Gross Area": "17,434.00",
+      "Assignable Area": "12,743.09",
+      "Abbreviation": "",
+      "Address": "4301 Wilson Blvd.",
+      "City": "Arlington",
+      "State/Province": "VA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "03_SEI"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "missing": 1,
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-sei-fms-175",
+    "building": {
+      "Building Code": "175",
+      "Building Description": "Fifth 4570",
+      "Ownership": "Leased",
+      "Gross Area": "36,958.30",
+      "Assignable Area": "22,279.62",
+      "Abbreviation": "",
+      "Address": "4570 Fifth Ave.",
+      "City": "Pittsburgh",
+      "State/Province": "PA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "03_SEI"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 2
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-sei-fms-180",
+    "building": {
+      "Building Code": "180",
+      "Building Description": "Wilson 4401",
+      "Ownership": "Leased",
+      "Gross Area": "20,189.57",
+      "Assignable Area": "13,029.97",
+      "Abbreviation": "",
+      "Address": "4401 Wilson Blvd.",
+      "City": "Arlington",
+      "State/Province": "VA",
+      "Country": "USA",
+      "Construction Date": "",
+      "Site Description": "03_SEI"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-unassigned-fms-165",
+    "building": {
+      "Building Code": "165",
+      "Building Description": "NASA Ames Research Center, Bldg 23",
+      "Site Description": "Unavailable in Building Details report"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "captured": 2
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-unassigned-fms-176",
+    "building": {
+      "Building Code": "176",
+      "Building Description": "Lankershim 4640",
+      "Site Description": "Unavailable in Building Details report"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 1
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-unassigned-fms-306",
+    "building": {
+      "Building Code": "306",
+      "Building Description": "Qatar",
+      "Site Description": "Unavailable in Building Details report"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "captured": 4
+    }
+  },
+  {
+    "workspace": "fms-20261106-inventory-unassigned-fms-309",
+    "building": {
+      "Building Code": "309",
+      "Building Description": "Regional ICT Center of Excellence",
+      "Site Description": "Unavailable in Building Details report"
+    },
+    "source_report": "reports/floors-manifest.json",
+    "floors": {
+      "failed": 3
+    }
+  }
+]

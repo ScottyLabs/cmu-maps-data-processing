@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "selection": {
+    "buildings": {
+      "FMS-311": "311"
+    },
+    "site": "PGH",
+    "levels": [
+      "1",
+      "1M",
+      "A"
+    ]
+  },
+  "floors": [
+    {
+      "source": {
+        "building": "FMS-311",
+        "fms_id": "311",
+        "level": "1",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=PGH&bldgcode=311&floorcode=1"
+      },
+      "status": "missing",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS reports no drawing for this floor"
+    },
+    {
+      "source": {
+        "building": "FMS-311",
+        "fms_id": "311",
+        "level": "1M",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=PGH&bldgcode=311&floorcode=1M"
+      },
+      "status": "failed",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS denied access to the selected floor"
+    },
+    {
+      "source": {
+        "building": "FMS-311",
+        "fms_id": "311",
+        "level": "A",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=PGH&bldgcode=311&floorcode=A"
+      },
+      "status": "failed",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS denied access to the selected floor"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "073       4",
+  "floorId": "7B3F947706",
+  "ymin": "-94.5833099445299",
+  "ymax": "1197.07434876103",
+  "xmin": "-124.484728367892",
+  "xmax": "1134.00689625531",
+  "areaUnit": "SF",
+  "svgFile": "sh-4-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

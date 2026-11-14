@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "165       2",
+  "floorId": "EB59C66BB3",
+  "ymin": "-0.0421013145783036",
+  "ymax": "689.861624025239",
+  "xmin": "-467.610815218676",
+  "xmax": "444.055642855752",
+  "areaUnit": "SF",
+  "svgFile": "winthrop4638-2-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

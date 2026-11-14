@@ -1,0 +1,27 @@
+{
+  "source": "https://fmsystems.cmu.edu/FMInteract/NewFormView.aspx?dv_key=_SAA1DKIUU&act_code=Q",
+  "expected_records": 122,
+  "expected_pages": 1,
+  "captured_records": 122,
+  "pages": [
+    {
+      "index": 0,
+      "rows": 122
+    }
+  ],
+  "complete": true,
+  "columns": [
+    "Building Description",
+    "Country",
+    "Building Code",
+    "Gross Area",
+    "Address",
+    "City",
+    "Abbreviation",
+    "Ownership",
+    "State/Province",
+    "Construction Date",
+    "Assignable Area",
+    "Site Description"
+  ]
+}

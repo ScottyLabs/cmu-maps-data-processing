@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "selection": {
+    "buildings": {
+      "FMS-175": "175"
+    },
+    "site": "SEI",
+    "levels": [
+      "1"
+    ]
+  },
+  "floors": [
+    {
+      "source": {
+        "building": "FMS-175",
+        "fms_id": "175",
+        "level": "1",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=SEI&bldgcode=175&floorcode=1"
+      },
+      "status": "missing",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS reports no drawing for this floor"
+    }
+  ]
+}

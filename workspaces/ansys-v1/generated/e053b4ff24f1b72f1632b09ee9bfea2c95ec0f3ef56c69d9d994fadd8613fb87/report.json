@@ -1,0 +1,312 @@
+{
+  "revision": "e053b4ff24f1b72f1632b09ee9bfea2c95ec0f3ef56c69d9d994fadd8613fb87",
+  "working_revision": "cc6569199604999dc677cf89e16ae11673f7e5ec2b9950f0ae594199e92e2ba2",
+  "directory": "generated/e053b4ff24f1b72f1632b09ee9bfea2c95ec0f3ef56c69d9d994fadd8613fb87",
+  "files": {
+    "buildings.json": "0d4fd481a564d61ca57074dc0eab6f4216eb820f4de58f11ae40585a19cbd034",
+    "placements.json": "f093ce3cec30b06a682c285e53438c62c500f2de8e57f65eedb79268585693be",
+    "floorplans.json": "0863b6d7824e11b5c6e357a31b66be629433cd820d23b6a761be488f04ec3018",
+    "all-graph.json": "be7c635c9dacbc7cbb41b209f3aa631a2f0df7694b56dd66c106e37d400b0542",
+    "osm-pois.json": "249e8095a18dd83f0bac2b38af4f98a16c672ab412f2db82f01d90ffa8bac5be"
+  },
+  "warnings": [
+    "AN/D: excluded until shared-frame alignment is verified",
+    "AN/1/20f91972-b569-5e24-b5af-4a10602eb0b8: room classification/label/source review pending",
+    "AN/1/32248e1f-0d23-52c4-977c-dfdb4096a3c5: room classification/label/source review pending",
+    "AN/1/bbce2866-c8df-5146-a6bb-9dd925f7e657: room classification/label/source review pending",
+    "AN/1/9d8cefd1-cdec-52b2-a669-4f5853100229: room classification/label/source review pending",
+    "AN/1/89ae8ced-510b-5631-9dc3-76ff1cf26206: room classification/label/source review pending",
+    "AN/1/5c71094d-d129-5ea0-b0a4-7cb2cf7e7c76: room classification/label/source review pending",
+    "AN/1/7486e9c7-a721-5bec-bd8c-86f2aabe60bb: room classification/label/source review pending",
+    "AN/1/134173f7-19c4-59df-b7b8-1c7497400051: room classification/label/source review pending",
+    "AN/1/59027ea1-0354-52df-9fee-23e770a3958f: room classification/label/source review pending",
+    "AN/1/d9f4f8d5-3037-589e-8f59-beca095bffba: room classification/label/source review pending",
+    "AN/1/38a41001-210f-58e8-9914-bb6a355f69ab: room classification/label/source review pending",
+    "AN/1/f6cd48e5-7ea3-5d6d-b46e-f6a38debc09f: room classification/label/source review pending",
+    "AN/1/614ec7d5-7c18-538c-9373-2e21a406345b: room classification/label/source review pending",
+    "AN/1/12b692f3-0c0b-58f6-9671-0d9700089184: room classification/label/source review pending",
+    "AN/1/0b5fd232-5358-5094-8649-a87a858fb696: room classification/label/source review pending",
+    "AN/1/363db363-8de2-5e51-acb5-4c27edb0b055: room classification/label/source review pending",
+    "AN/1/d2b9c0eb-36cc-548f-a045-56acc71917a6: room classification/label/source review pending",
+    "AN/1/5c036842-35fe-51e7-acbd-4e3325c0cfff: room classification/label/source review pending",
+    "AN/1/30a31e08-9012-521a-9889-c6af9a3b1930: room classification/label/source review pending",
+    "AN/1/c8264ddf-81dc-5467-8ea5-a7b4a2507d15: room classification/label/source review pending",
+    "AN/1/af1d455e-d0b2-5754-81e9-a69a4416f4c7: room classification/label/source review pending",
+    "AN/1: 1 source labels outside all boundary candidates",
+    "AN/1: Space boundaries are not verified walls or door connections",
+    "AN/2/9ccf6c7c-1fa2-5f61-bd2b-11398d563c8f: room classification/label/source review pending",
+    "AN/2/74e9f4f3-251b-5e53-b525-413414cbcd26: room classification/label/source review pending",
+    "AN/2/a192194c-35cf-54bb-b713-2394d6e35f59: room classification/label/source review pending",
+    "AN/2/20d6bc58-967b-5b6b-9714-d32c9b025427: room classification/label/source review pending",
+    "AN/2/03dfe2ac-2f35-5f8a-b96a-c6c6a63a4d24: room classification/label/source review pending",
+    "AN/2/b3964191-b6a9-533c-a661-b812e57d30f9: room classification/label/source review pending",
+    "AN/2/b150f112-783f-54f3-9492-067017815c7b: room classification/label/source review pending",
+    "AN/2/c1d50d6e-fab0-5459-9b02-c71b06ac56af: room classification/label/source review pending",
+    "AN/2/0cc484ed-508c-5806-b448-432f6a69ce44: room classification/label/source review pending",
+    "AN/2/7cdfccd4-514c-53d5-a1cc-9d1e40d6c7a3: room classification/label/source review pending",
+    "AN/2/8a7059a5-8246-5d31-aa95-b7d7f0e1d434: room classification/label/source review pending",
+    "AN/2/61772bc4-40aa-553e-b5b3-884d0b55c6e3: room classification/label/source review pending",
+    "AN/2/95c18c76-3c1d-5324-8755-9d5ea5c1c7a7: room classification/label/source review pending",
+    "AN/2/cd653eed-85aa-52c5-ae55-8a73acd410c6: room classification/label/source review pending",
+    "AN/2/cb2cee61-4cb3-5f1f-b39e-b9be922eb89c: room classification/label/source review pending",
+    "AN/2/7af026ba-43df-5d9f-96a7-d017d736c9af: room classification/label/source review pending",
+    "AN/2/2a15daa1-30ca-54b2-91ab-fddf7af0c214: room classification/label/source review pending",
+    "AN/2/ea252845-6736-57e3-85d8-901067f0a9c8: room classification/label/source review pending",
+    "AN/2/adc09b0f-15e0-569a-b5ec-56d49b34fa9e: room classification/label/source review pending",
+    "AN/2/8bbb2874-aefd-55ca-8f86-574dd63a90fe: room classification/label/source review pending",
+    "AN/2/b8163ff6-caac-5263-8ad3-60a37f88ee1d: room classification/label/source review pending",
+    "AN/2/186f43c8-9f6c-5756-83d5-21ef4300a415: room classification/label/source review pending",
+    "AN/2/342023d6-d7ae-5f06-bfc7-7554aaa1f54d: room classification/label/source review pending",
+    "AN/2/6bc9d2bd-39b0-538a-9a92-f1dd94f70984: room classification/label/source review pending",
+    "AN/2/31f81028-50d7-5fc3-a947-682f01f47d31: room classification/label/source review pending",
+    "AN/2/5796ef1c-451a-54d9-bb90-7b2470d3474d: room classification/label/source review pending",
+    "AN/2/a38d7a3a-9911-585c-b22b-31cc9501955a: room classification/label/source review pending",
+    "AN/2/efe52993-269a-5802-b499-6261fad48723: room classification/label/source review pending",
+    "AN/2/7d0489dd-1a79-5d59-846d-80c68abae750: room classification/label/source review pending",
+    "AN/2/e2f820e8-3fce-5757-bae1-37db2c880f63: room classification/label/source review pending",
+    "AN/2/e36fe46f-37cb-5f50-9c97-02bc77c376b5: room classification/label/source review pending",
+    "AN/2/274a032e-180b-5500-8941-3262f237c58b: room classification/label/source review pending",
+    "AN/2/c590a0bc-bb3e-515c-af0f-7537649ea04d: room classification/label/source review pending",
+    "AN/2/9ef6ad13-98d3-59d2-9ab6-bfb5d659eb51: room classification/label/source review pending",
+    "AN/2/4fae5515-9134-5f3d-a56b-95318e2891fb: room classification/label/source review pending",
+    "AN/2/ae04cd12-68a7-5386-9268-b139d6cac9be: room classification/label/source review pending",
+    "AN/2/78a5a8a8-b66a-573b-aa58-605f21502d1e: room classification/label/source review pending",
+    "AN/2/39717222-99fa-50c5-847c-c1a2296ed062: room classification/label/source review pending",
+    "AN/2/1d4fcf01-2a74-5952-9ca5-098790bf69a1: room classification/label/source review pending",
+    "AN/2/afb72abf-c1a4-535d-a9ee-3c75e84f58f8: room classification/label/source review pending",
+    "AN/2/99bf64b9-43ec-52f8-bd92-fcc73814b26e: room classification/label/source review pending",
+    "AN/2/bcaadf37-f33d-5e1c-9ae7-d35cfbcc221f: room classification/label/source review pending",
+    "AN/2/bf63e806-056c-5d19-b3b5-82ea9eb928f3: room classification/label/source review pending",
+    "AN/2/219b1e1b-a5af-5bcc-b900-e423a0181f8f: room classification/label/source review pending",
+    "AN/2/5659e45b-d6b3-5924-b8d5-ad4a7895690c: room classification/label/source review pending",
+    "AN/2: 3 source labels outside all boundary candidates",
+    "AN/2: Space boundaries are not verified walls or door connections",
+    "AN/A/68f15606-b32f-5e24-bba9-5f771064217c: room classification/label/source review pending",
+    "AN/A/5ae73f43-cb10-5f06-bb79-c9c65a064514: room classification/label/source review pending",
+    "AN/A/d6df460a-4fff-5bf6-b6e9-37f036835b5d: room classification/label/source review pending",
+    "AN/A/a28af29a-6929-57a1-a2a6-1b85dcdad427: room classification/label/source review pending",
+    "AN/A/7f3ae3f5-c5d1-52f9-919f-4b043e409d65: room classification/label/source review pending",
+    "AN/A/c4f6c81f-8b4b-55a9-9c7a-40f4cdf83125: room classification/label/source review pending",
+    "AN/A/be139b46-4503-5135-8e54-d70d776cfd80: room classification/label/source review pending",
+    "AN/A/fbae7150-1240-5093-b713-b82cb987a116: room classification/label/source review pending",
+    "AN/A/827c8daf-90f2-5f2b-9704-9c96c35556da: room classification/label/source review pending",
+    "AN/A/3ceacbb6-1c0d-5772-9c2e-9b84025a9dac: room classification/label/source review pending",
+    "AN/A/5c45b4c5-ea92-524b-a0b2-3ef10db59b60: room classification/label/source review pending",
+    "AN/A/5a678ec3-b8a3-58d3-b4ea-04799a5ad8e3: room classification/label/source review pending",
+    "AN/A/eec4756f-e143-58bc-a0ab-9477ff29a9ab: room classification/label/source review pending",
+    "AN/A/5f0e3091-a325-5115-8ea5-9b1296c45a80: room classification/label/source review pending",
+    "AN/A/98be923d-d3e8-534d-9dd5-bba112c53242: room classification/label/source review pending",
+    "AN/A/e2aae237-57e3-52f1-9a88-7e0767695343: room classification/label/source review pending",
+    "AN/A/ea76bb7f-c2ed-5503-9c75-7eadde678214: room classification/label/source review pending",
+    "AN/A/b5645144-0468-5690-975f-7077ad8aefbf: room classification/label/source review pending",
+    "AN/A/06ee968b-47e3-5c54-bb19-16d8edbef299: room classification/label/source review pending",
+    "AN/A/4721dd6c-d811-596c-ad9d-4ae6380421a2: room classification/label/source review pending",
+    "AN/A/95595ef6-9efe-523f-9532-b58e9b6702f0: room classification/label/source review pending",
+    "AN/A/e15820d4-7ec7-5d75-a2df-c98b3a5121a8: room classification/label/source review pending",
+    "AN/A/5d6296ec-8230-57e5-b8ef-6fe515a2baaa: room classification/label/source review pending",
+    "AN/A/09f3328d-31cb-51fa-b8cb-0d7920cfb83d: room classification/label/source review pending",
+    "AN/A/fc3434d9-feab-51e8-8346-7ab238074c1d: room classification/label/source review pending",
+    "AN/A/6f02fb12-2514-50ab-b165-b459a6f002df: room classification/label/source review pending",
+    "AN/A/d47c9082-481e-59a6-afa0-4b1913cea45e: room classification/label/source review pending",
+    "AN/A/d475c75b-3489-5869-ad74-81e36dafa694: room classification/label/source review pending",
+    "AN/A: 3 source labels outside all boundary candidates",
+    "AN/A: Space boundaries are not verified walls or door connections",
+    "AN/B/dead33ab-da56-5e87-aecf-230cc1f79c8a: room classification/label/source review pending",
+    "AN/B/4dda7fe5-539b-5423-b48f-6f790d6df62c: room classification/label/source review pending",
+    "AN/B/7375fcfe-9e38-543a-a5a2-d37aa0ad0d39: room classification/label/source review pending",
+    "AN/B/6a89abcc-68f8-5ee0-b2bb-cd2f7873c321: room classification/label/source review pending",
+    "AN/B/acecf2b2-90a6-5c27-90d2-3e69e64bd499: room classification/label/source review pending",
+    "AN/B/c4e60534-4bc4-5c02-b459-271c2444aafc: room classification/label/source review pending",
+    "AN/B/b0f03cf5-d3de-5c81-9836-ff1c8d3bde17: room classification/label/source review pending",
+    "AN/B/7dec3052-e068-55e6-978d-0a5055d160a4: room classification/label/source review pending",
+    "AN/B/be675dac-8ad8-52b7-9ee0-bbcf1bae85a8: room classification/label/source review pending",
+    "AN/B/7ff6a379-790a-5613-9c1b-49a4d0707f68: room classification/label/source review pending",
+    "AN/B/32c153b2-b2fb-50a4-aafc-5ebde7c4169e: room classification/label/source review pending",
+    "AN/B/1ddc7e9c-832e-546c-a0ce-2e3395e10e12: room classification/label/source review pending",
+    "AN/B/050d5f52-bd8b-5be1-b34d-a3eb25938fd5: room classification/label/source review pending",
+    "AN/B/5d23a2ed-0f79-543e-b7b3-d9f436be5704: room classification/label/source review pending",
+    "AN/B/c0844786-97be-593b-aecc-9416ae562990: room classification/label/source review pending",
+    "AN/B/6d77307b-6251-51e8-b1be-24b2ab7f9cb7: room classification/label/source review pending",
+    "AN/B/5ffe4738-1e09-57fe-9917-573924978892: room classification/label/source review pending",
+    "AN/B/733687dd-ee22-59be-aee3-b26d8de65fc8: room classification/label/source review pending",
+    "AN/B/8b5a0d88-3c42-5a42-abc2-db04ab52bbb9: room classification/label/source review pending",
+    "AN/B/66e3b5c8-643f-5a99-82b9-c56ffb168366: room classification/label/source review pending",
+    "AN/B/a36a5226-c2b2-5802-abb1-9635136f579f: room classification/label/source review pending",
+    "AN/B/a12aa8ec-4d7d-5322-a78e-2bdd3cc8368b: room classification/label/source review pending",
+    "AN/B: Boundary (unidentified): Degenerate source boundary has no area",
+    "AN/B: 3 source labels outside all boundary candidates",
+    "AN/B: Space boundaries are not verified walls or door connections",
+    "AN/C/c74eecf0-ebbd-5189-8a86-451e93575134: room classification/label/source review pending",
+    "AN/C/63912a3a-ee52-5867-b68a-98ba20d153f3: room classification/label/source review pending",
+    "AN/C/89b5f8ce-8d22-5705-b5da-67bdf347d85d: room classification/label/source review pending",
+    "AN/C/2da4b85c-9d4b-520a-815c-dc6937ce083e: room classification/label/source review pending",
+    "AN/C/5f3774ad-8125-5427-b903-1c405a5b2bc1: room classification/label/source review pending",
+    "AN/C/ed131457-2552-5764-affd-afc71488804e: room classification/label/source review pending",
+    "AN/C/c5d040b8-c45d-586d-81f3-4e8c68f392dd: room classification/label/source review pending",
+    "AN/C/fa50a62c-d63d-5d3b-9a85-180c65e22eec: room classification/label/source review pending",
+    "AN/C/0c5edadf-3da4-58e0-9936-b55eefd63a66: room classification/label/source review pending",
+    "AN/C/beff0903-e31a-59f0-bb6d-66306469b5d4: room classification/label/source review pending",
+    "AN/C/0de53ec1-4f4e-5887-b524-d33d70cafaa2: room classification/label/source review pending",
+    "AN/C/426c504d-0a6e-5ffd-9c90-0b87f614e610: room classification/label/source review pending",
+    "AN/C/8010bbb8-c057-59ad-b919-ebe94b97fbb2: room classification/label/source review pending",
+    "AN/C/955cd425-1461-56f2-b639-bfc52ea29b34: room classification/label/source review pending",
+    "AN/C/0796b478-7f35-5c1b-b6cb-168f228e1976: room classification/label/source review pending",
+    "AN/C/fc6aaf60-ee76-5ede-b765-14858edd1078: room classification/label/source review pending",
+    "AN/C/4d37b40f-9de3-54b0-b1f2-1d4eb863278e: room classification/label/source review pending",
+    "AN/C/4b1c4c3d-61b3-59e7-b9ec-9909d2bbf695: room classification/label/source review pending",
+    "AN/C/1cb33771-891c-55e1-9e42-64ffdc8cef85: room classification/label/source review pending",
+    "AN/C/609711dd-3da9-5e76-9262-4c3f31dfa356: room classification/label/source review pending",
+    "AN/C/ef4aed3d-518b-596e-a96a-b112f9c4d4d9: room classification/label/source review pending",
+    "AN/C/72f2de9c-603e-5448-abf1-6206590cd2f8: room classification/label/source review pending",
+    "AN/C/2a82d8c4-cff4-5d80-a98e-636c382fa616: room classification/label/source review pending",
+    "AN/C/55597808-e328-517f-874e-49992395d36a: room classification/label/source review pending",
+    "AN/C/ab1c67a4-76cf-55a4-9e05-f02cb85dd382: room classification/label/source review pending",
+    "AN/C/ecf291c1-477e-54a4-979f-8aec60086bbf: room classification/label/source review pending",
+    "AN/C/cdcfc986-88b2-5d20-86f9-f3d03df2d325: room classification/label/source review pending",
+    "AN/C/57f3f3b1-5517-58ae-8af9-21f7f5597dcf: room classification/label/source review pending",
+    "AN/C/7ebdd6bf-84a5-53b4-8eb7-6e10921dc021: room classification/label/source review pending",
+    "AN/C: Space boundaries are not verified walls or door connections",
+    "Door/connector evidence has not been supplied; room nodes have no fabricated connections",
+    "OSM way/1182895971: pedestrian area needs a walkable-area graph; its perimeter is not a path",
+    "OSM way/1365335758: pedestrian area needs a walkable-area graph; its perimeter is not a path",
+    "OSM node/13344591901: indoor/level data needs a verified FMS floor association",
+    "Outdoor paths are not connected to indoor rooms until entrances are verified"
+  ],
+  "counts": {
+    "captured_floors": 6,
+    "buildings": 1,
+    "floors": 5,
+    "rooms": 145,
+    "nodes": 1155,
+    "edges": 2114,
+    "pois": 34
+  },
+  "alignment": {
+    "AN/2": {
+      "reference_floor": "1",
+      "matches": [
+        {
+          "reference_space": "bbce2866-c8df-5146-a6bb-9dd925f7e657",
+          "candidate_space": "cb2cee61-4cb3-5f1f-b39e-b9be922eb89c",
+          "overlap": 0.9783071489249638,
+          "boundary_error_metres": 0.0060729016829621976
+        },
+        {
+          "reference_space": "5c036842-35fe-51e7-acbd-4e3325c0cfff",
+          "candidate_space": "20d6bc58-967b-5b6b-9714-d32c9b025427",
+          "overlap": 0.9891179739762088,
+          "boundary_error_metres": 0.033598945991613505
+        }
+      ],
+      "span_metres": 4.825910150338141
+    },
+    "AN/A": {
+      "reference_floor": "1",
+      "matches": [
+        {
+          "reference_space": "9d8cefd1-cdec-52b2-a669-4f5853100229",
+          "candidate_space": "d6df460a-4fff-5bf6-b6e9-37f036835b5d",
+          "overlap": 0.9847604238330974,
+          "boundary_error_metres": 0.0084843492203572
+        },
+        {
+          "reference_space": "89ae8ced-510b-5631-9dc3-76ff1cf26206",
+          "candidate_space": "a28af29a-6929-57a1-a2a6-1b85dcdad427",
+          "overlap": 0.9808952241840626,
+          "boundary_error_metres": 0.0204752064900795
+        },
+        {
+          "reference_space": "5c71094d-d129-5ea0-b0a4-7cb2cf7e7c76",
+          "candidate_space": "68f15606-b32f-5e24-bba9-5f771064217c",
+          "overlap": 0.9986801787814715,
+          "boundary_error_metres": 0.0019389716220618567
+        },
+        {
+          "reference_space": "7486e9c7-a721-5bec-bd8c-86f2aabe60bb",
+          "candidate_space": "7f3ae3f5-c5d1-52f9-919f-4b043e409d65",
+          "overlap": 0.995262723360758,
+          "boundary_error_metres": 0.08514874944377282
+        },
+        {
+          "reference_space": "d9f4f8d5-3037-589e-8f59-beca095bffba",
+          "candidate_space": "3ceacbb6-1c0d-5772-9c2e-9b84025a9dac",
+          "overlap": 0.9265031499395359,
+          "boundary_error_metres": 0.2021327539015128
+        },
+        {
+          "reference_space": "38a41001-210f-58e8-9914-bb6a355f69ab",
+          "candidate_space": "5c45b4c5-ea92-524b-a0b2-3ef10db59b60",
+          "overlap": 0.9305465418639487,
+          "boundary_error_metres": 0.14640671902244887
+        },
+        {
+          "reference_space": "d2b9c0eb-36cc-548f-a045-56acc71917a6",
+          "candidate_space": "5f0e3091-a325-5115-8ea5-9b1296c45a80",
+          "overlap": 0.9911315339357001,
+          "boundary_error_metres": 0.24143620903176766
+        },
+        {
+          "reference_space": "5c036842-35fe-51e7-acbd-4e3325c0cfff",
+          "candidate_space": "5a678ec3-b8a3-58d3-b4ea-04799a5ad8e3",
+          "overlap": 0.9887628718551975,
+          "boundary_error_metres": 0.02056775722065149
+        },
+        {
+          "reference_space": "30a31e08-9012-521a-9889-c6af9a3b1930",
+          "candidate_space": "eec4756f-e143-58bc-a0ab-9477ff29a9ab",
+          "overlap": 0.9671877088590242,
+          "boundary_error_metres": 0.15727846253316535
+        }
+      ],
+      "span_metres": 24.484558963405295
+    },
+    "AN/B": {
+      "reference_floor": "2",
+      "matches": [
+        {
+          "reference_space": "20d6bc58-967b-5b6b-9714-d32c9b025427",
+          "candidate_space": "1ddc7e9c-832e-546c-a0ce-2e3395e10e12",
+          "overlap": 0.9962177843998972,
+          "boundary_error_metres": 0.02997690254232082
+        },
+        {
+          "reference_space": "7af026ba-43df-5d9f-96a7-d017d736c9af",
+          "candidate_space": "4dda7fe5-539b-5423-b48f-6f790d6df62c",
+          "overlap": 0.9884316550539615,
+          "boundary_error_metres": 0.004392948699899257
+        }
+      ],
+      "span_metres": 4.7054413033558005
+    },
+    "AN/C": {
+      "reference_floor": "1",
+      "matches": [
+        {
+          "reference_space": "89ae8ced-510b-5631-9dc3-76ff1cf26206",
+          "candidate_space": "955cd425-1461-56f2-b639-bfc52ea29b34",
+          "overlap": 0.9557383905196318,
+          "boundary_error_metres": 0.045475646780643295
+        },
+        {
+          "reference_space": "d9f4f8d5-3037-589e-8f59-beca095bffba",
+          "candidate_space": "ab1c67a4-76cf-55a4-9e05-f02cb85dd382",
+          "overlap": 0.9155816754179679,
+          "boundary_error_metres": 0.1818437737166949
+        },
+        {
+          "reference_space": "38a41001-210f-58e8-9914-bb6a355f69ab",
+          "candidate_space": "55597808-e328-517f-874e-49992395d36a",
+          "overlap": 0.9374124885349823,
+          "boundary_error_metres": 0.1450230760915049
+        },
+        {
+          "reference_space": "5c036842-35fe-51e7-acbd-4e3325c0cfff",
+          "candidate_space": "2a82d8c4-cff4-5d80-a98e-636c382fa616",
+          "overlap": 0.9803748044819102,
+          "boundary_error_metres": 0.06200215746077209
+        }
+      ],
+      "span_metres": 6.5732521630629694
+    }
+  }
+}

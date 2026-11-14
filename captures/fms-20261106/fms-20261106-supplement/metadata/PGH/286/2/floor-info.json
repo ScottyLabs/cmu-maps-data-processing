@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "286       2",
+  "floorId": "B5A0AD9AC3",
+  "ymin": "195.317124315537",
+  "ymax": "1876.69666042511",
+  "xmin": "-6326.81729470342",
+  "xmax": "-403.752352414067",
+  "areaUnit": "SF",
+  "svgFile": "mill19-2-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "307       1",
+  "floorId": "015F620208",
+  "ymin": "4813.65279931903",
+  "ymax": "5061.15824293314",
+  "xmin": "1060.27671225495",
+  "xmax": "1545.61962405738",
+  "areaUnit": "SF",
+  "svgFile": "mgh-a pavillion-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "false",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

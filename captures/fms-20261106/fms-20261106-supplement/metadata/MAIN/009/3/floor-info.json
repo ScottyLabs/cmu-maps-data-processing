@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "009       3",
+  "floorId": "4149942D2D",
+  "ymin": "-10.6339406059333",
+  "ymax": "2485.47462221741",
+  "xmin": "-224.929032292227",
+  "xmax": "1473.77286137132",
+  "areaUnit": "SF",
+  "svgFile": "hoa-3-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

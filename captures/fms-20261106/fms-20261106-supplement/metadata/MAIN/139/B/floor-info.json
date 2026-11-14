@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "139       B",
+  "floorId": "13DF181996",
+  "ymin": "324.857861981015",
+  "ymax": "2147.73875270629",
+  "xmin": "240.961459838868",
+  "xmax": "1801.10993367655",
+  "areaUnit": "SF",
+  "svgFile": "dithgarage-b-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

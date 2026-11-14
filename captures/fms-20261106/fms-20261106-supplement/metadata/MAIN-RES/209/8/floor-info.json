@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "209       8",
+  "floorId": "6657D2CF3C",
+  "ymin": "-0.65609824454441",
+  "ymax": "2156.5551934258",
+  "xmin": "-91.2551584086104",
+  "xmax": "2523.71980566964",
+  "areaUnit": "SF",
+  "svgFile": "fairfax-8-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "false",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "116       2",
+  "floorId": "B3694BB100",
+  "ymin": "134.446713482399",
+  "ymax": "1226.69755412609",
+  "xmin": "-232.824173472443",
+  "xmax": "954.942722867781",
+  "areaUnit": "SF",
+  "svgFile": "ansys-2-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

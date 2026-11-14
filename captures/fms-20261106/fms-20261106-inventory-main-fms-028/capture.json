@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "selection": {
+    "buildings": {
+      "FMS-028": "028"
+    },
+    "site": "MAIN",
+    "levels": [
+      "5"
+    ]
+  },
+  "floors": [
+    {
+      "source": {
+        "building": "FMS-028",
+        "fms_id": "028",
+        "level": "5",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=MAIN&bldgcode=028&floorcode=5"
+      },
+      "status": "missing",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS reports no drawing for this floor"
+    }
+  ]
+}

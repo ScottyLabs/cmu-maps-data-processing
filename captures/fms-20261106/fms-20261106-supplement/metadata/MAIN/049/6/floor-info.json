@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "049       6",
+  "floorId": "1E2EA2EB87",
+  "ymin": "2638.88879692426",
+  "ymax": "4475.51933057069",
+  "xmin": "-96.1378907965918",
+  "xmax": "2125.50319607875",
+  "areaUnit": "SF",
+  "svgFile": "scotthall-6-fmsystems.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

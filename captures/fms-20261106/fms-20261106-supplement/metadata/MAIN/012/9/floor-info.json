@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "012       9",
+  "floorId": "B06F349924",
+  "ymin": "2510.00979648671",
+  "ymax": "4011.47462801481",
+  "xmin": "-0.18299929683053",
+  "xmax": "4768.17440044892",
+  "areaUnit": "SF",
+  "svgFile": "weh-9-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

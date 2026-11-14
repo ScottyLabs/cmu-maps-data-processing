@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "selection": {
+    "buildings": {
+      "FMS-227": "227"
+    },
+    "site": "MAIN",
+    "levels": null
+  },
+  "floors": [
+    {
+      "source": {
+        "building": "FMS-227",
+        "fms_id": "227",
+        "level": "1",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?act_code=Q&file=WINTHROP4609-1-ESIM.DWF&sitecode=MAIN&bldgcode=227&floorcode=1"
+      },
+      "status": "captured",
+      "metadata": {
+        "floorId": "C66A84EED5",
+        "svgFile": "winthrop4609-1-esim.svg",
+        "isRevit": false,
+        "areaUnit": "SF",
+        "xmin": -471.757790359661,
+        "xmax": 1314.62499220685,
+        "ymin": -641.101988498565,
+        "ymax": 950.365831416474
+      },
+      "drawing": {
+        "viewBox": "0 0 13199 11759",
+        "layers": [
+          {
+            "layerName": "FMS_SELECT"
+          },
+          {
+            "layerName": "FMS-SVG-LEGEND"
+          },
+          {
+            "layerName": "WINTHROP4609-1-ARCH|A-WALL"
+          },
+          {
+            "layerName": "WINTHROP4609-1-ARCH|C-PRKG-OTLN"
+          },
+          {
+            "layerName": "WINTHROP4609-1-ARCH|ANNO-NOTE"
+          },
+          {
+            "layerName": "WINTHROP4609-1-ARCH|A-DOOR"
+          },
+          {
+            "layerName": "WINTHROP4609-1-ARCH|P-FIXT"
+          },
+          {
+            "layerName": "WINTHROP4609-1-ARCH|A-FLOR-STRS"
+          },
+          {
+            "layerName": "WINTHROP4609-1-ARCH|A-FLOR-HRAL"
+          },
+          {
+            "layerName": "WINTHROP4609-1-ARCH|A-GLAZ-FULL"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMNO"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMAR"
+          },
+          {
+            "layerName": "A-AREA"
+          },
+          {
+            "layerName": "A-SPAC-EXTR"
+          },
+          {
+            "layerName": "G-ANNO-NOTE"
+          },
+          {
+            "layerName": "A-SPAC-INTR"
+          },
+          {
+            "layerName": "A-AREA-IDEN"
+          }
+        ]
+      },
+      "default_layers": {
+        "RoomBoundaryLayer": "A-AREA",
+        "RoomTagLayer": "A-AREA-IDEN"
+      },
+      "captured_at": "2026-11-06T05:42:42.543157Z",
+      "artifacts": {
+        "raw/fms/FMS-227/1/default.svg": "2da5d5bdbd95f7f564405eb7ed12fafd38b44f28c5d742d9d6c4647b9be81a92",
+        "raw/fms/FMS-227/1/svg-info.json": "fc169cef1777c955151cbb82851782339e047df3cfd4222a8123da22b8768544",
+        "raw/fms/FMS-227/1/layer-catalog.json": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+        "raw/fms/FMS-227/1/layer-WINTHROP4609-1-ARCH%7CA-WALL.svg": "f462594457b6a04aec4d100390db89a37afafedab2e2a44cec75494a1c8af7c7",
+        "raw/fms/FMS-227/1/layer-WINTHROP4609-1-ARCH%7CC-PRKG-OTLN.svg": "5740f27a80bb400af2768bb003361b86381095618c74df132263aa29aa508de4",
+        "raw/fms/FMS-227/1/layer-WINTHROP4609-1-ARCH%7CANNO-NOTE.svg": "12226e855bcfd93eb32f46f4f1bd55942172a56a07b39782996a529ae4c71cbc",
+        "raw/fms/FMS-227/1/layer-WINTHROP4609-1-ARCH%7CA-DOOR.svg": "6ab43065d2583b2ef197de312cd3ebb98b81049292f9e2f4632b591767b1e9a8",
+        "raw/fms/FMS-227/1/layer-WINTHROP4609-1-ARCH%7CP-FIXT.svg": "41cfeb402c11c9fd58bfea8eb6180ea29ce9358dccd24b17652010f62c16c41c",
+        "raw/fms/FMS-227/1/layer-WINTHROP4609-1-ARCH%7CA-FLOR-STRS.svg": "85569e52234eb0b766aed9043a93de370a297f48a1f7e96d82088481e4c5b837",
+        "raw/fms/FMS-227/1/layer-WINTHROP4609-1-ARCH%7CA-FLOR-HRAL.svg": "6724945a8aaef9c151a19eb494295447fd837f1fffe7a2189890b833f88854e0",
+        "raw/fms/FMS-227/1/layer-WINTHROP4609-1-ARCH%7CA-GLAZ-FULL.svg": "7a49a10142968166e9217329fe97dda15ca5c1bee581f7ebd57c3e79f7f4b921",
+        "raw/fms/FMS-227/1/layer-A-SPAC-IDEN-RMNO.svg": "6d1bbd166b49fe552a3acbe2679224eafc878bc5f021453e99c088399b670abf",
+        "raw/fms/FMS-227/1/layer-A-SPAC-IDEN-RMAR.svg": "4b94a47f453c418e78cbdd0057a51d7241f48e0a6fabda36dbf3cd5e22148328",
+        "raw/fms/FMS-227/1/layer-A-SPAC-EXTR.svg": "9459032b01f03788b44a293c027d072c342c258992af4207f3a971d3de87f289",
+        "raw/fms/FMS-227/1/layer-G-ANNO-NOTE.svg": "6a603477a46156acd5e8eee0989cbb224083cbdbfac406710573880ac3a8d5cb",
+        "raw/fms/FMS-227/1/layer-A-SPAC-INTR.svg": "a76af8695512ce6e612e1ce473b6d2684ffd118097b97f5dfe67a053804947ba"
+      },
+      "warnings": [],
+      "error": null
+    }
+  ]
+}

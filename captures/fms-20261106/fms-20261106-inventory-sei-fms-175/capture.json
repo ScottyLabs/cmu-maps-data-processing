@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "selection": {
+    "buildings": {
+      "FMS-175": "175"
+    },
+    "site": "SEI",
+    "levels": [
+      "2",
+      "3"
+    ]
+  },
+  "floors": [
+    {
+      "source": {
+        "building": "FMS-175",
+        "fms_id": "175",
+        "level": "2",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=SEI&bldgcode=175&floorcode=2"
+      },
+      "status": "failed",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS denied access to the selected floor"
+    },
+    {
+      "source": {
+        "building": "FMS-175",
+        "fms_id": "175",
+        "level": "3",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=SEI&bldgcode=175&floorcode=3"
+      },
+      "status": "failed",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS denied access to the selected floor"
+    }
+  ]
+}

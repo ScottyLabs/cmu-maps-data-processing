@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "114       3",
+  "floorId": "DC469121B7",
+  "ymin": "-334.753120656939",
+  "ymax": "1233.96542474255",
+  "xmin": "-631.768119613288",
+  "xmax": "1804.45212612174",
+  "areaUnit": "SF",
+  "svgFile": "tcshall-3-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "308       1",
+  "floorId": "D5C88EA4C4",
+  "ymin": "-0.65609824454441",
+  "ymax": "1731.21644781345",
+  "xmin": "-0.65609824454441",
+  "xmax": "460.922256881513",
+  "areaUnit": "SF",
+  "svgFile": "fafannex-1-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "false",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "177       5",
+  "floorId": "D410DA1FFF",
+  "ymin": "-113.251536042805",
+  "ymax": "1736.90213469511",
+  "xmin": "-8.0295071841465",
+  "xmax": "1412.89912372034",
+  "areaUnit": "SF",
+  "svgFile": "100maryland ave-5-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "false",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

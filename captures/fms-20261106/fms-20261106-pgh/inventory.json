@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "site": "PGH",
+  "discovered_at": "2026-11-06T05:49:13.203213Z",
+  "aliases": {
+    "116": "AN"
+  },
+  "excluded": [],
+  "buildings": [
+    {
+      "fms_id": "187",
+      "name": "Bakery Square-Bldg 2 (187)",
+      "code": "FMS-187",
+      "workspace": "fms-20261106-pgh-fms-187",
+      "status": "captured",
+      "floors": {
+        "captured": 1
+      },
+      "error": null
+    },
+    {
+      "fms_id": "198",
+      "name": "Bakery Square-Bldg 3 (198)",
+      "code": "FMS-198",
+      "workspace": "fms-20261106-pgh-fms-198",
+      "status": "captured",
+      "floors": {
+        "captured": 1
+      },
+      "error": null
+    },
+    {
+      "fms_id": "294",
+      "name": "Etna Warehouse (294)",
+      "code": "FMS-294",
+      "workspace": "fms-20261106-pgh-fms-294",
+      "status": "captured",
+      "floors": {
+        "captured": 1
+      },
+      "error": null
+    },
+    {
+      "fms_id": "286",
+      "name": "Hazelwood Green-Mill 19 (286)",
+      "code": "FMS-286",
+      "workspace": "fms-20261106-pgh-fms-286",
+      "status": "captured",
+      "floors": {
+        "captured": 2
+      },
+      "error": null
+    },
+    {
+      "fms_id": "193",
+      "name": "Melwood 477 (193)",
+      "code": "FMS-193",
+      "workspace": "fms-20261106-pgh-fms-193",
+      "status": "captured",
+      "floors": {
+        "captured": 5
+      },
+      "error": null
+    },
+    {
+      "fms_id": "032",
+      "name": "Penn 6555 (032)",
+      "code": "FMS-032",
+      "workspace": "fms-20261106-pgh-fms-032",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "041",
+      "name": "Pittsburgh Technology Center (041)",
+      "code": "FMS-041",
+      "workspace": "fms-20261106-pgh-fms-041",
+      "status": "captured",
+      "floors": {
+        "captured": 6
+      },
+      "error": null
+    },
+    {
+      "fms_id": "168",
+      "name": "PPG Place 6 (168)",
+      "code": "FMS-168",
+      "workspace": "fms-20261106-pgh-fms-168",
+      "status": "captured",
+      "floors": {
+        "captured": 2
+      },
+      "error": null
+    },
+    {
+      "fms_id": "301",
+      "name": "Robotics Innovation Center (301)",
+      "code": "FMS-301",
+      "workspace": "fms-20261106-pgh-fms-301",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    }
+  ]
+}

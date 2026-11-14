@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "181       3",
+  "floorId": "29FA4D42E7",
+  "ymin": "2372.27127883653",
+  "ymax": "4187.19659621913",
+  "xmin": "3232.69143563315",
+  "xmax": "4317.58084181035",
+  "areaUnit": "SF",
+  "svgFile": "hallofstates-3-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "false",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

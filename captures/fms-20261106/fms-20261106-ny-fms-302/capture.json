@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "selection": {
+    "buildings": {
+      "FMS-302": "302"
+    },
+    "site": "NY",
+    "levels": null
+  },
+  "floors": [
+    {
+      "source": {
+        "building": "FMS-302",
+        "fms_id": "302",
+        "level": "12",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?act_code=Q&file=PINE88-FLR12-ESIM.DWF&sitecode=NY&bldgcode=302&floorcode=12"
+      },
+      "status": "captured",
+      "metadata": {
+        "floorId": "3FC1ACA11C",
+        "svgFile": "pine88-flr12-esim.svg",
+        "isRevit": false,
+        "areaUnit": "SF",
+        "xmin": -65.4279148583482,
+        "xmax": 2418.28735250469,
+        "ymin": -66.2163250505086,
+        "ymax": 1254.58062304371
+      },
+      "drawing": {
+        "viewBox": "0 0 8593 4568",
+        "layers": [
+          {
+            "layerName": "FMS_SELECT"
+          },
+          {
+            "layerName": "FMS-SVG-LEGEND"
+          },
+          {
+            "layerName": "G-ANNO-REFR"
+          },
+          {
+            "layerName": "ARCH|A-WALL-FULL-EXTR"
+          },
+          {
+            "layerName": "ARCH|G-ANNO-NOTE"
+          },
+          {
+            "layerName": "ARCH|S-COLS-PRIM"
+          },
+          {
+            "layerName": "ARCH|A-WALL-FULL-INTR"
+          },
+          {
+            "layerName": "ARCH|A-DOOR-FULL"
+          },
+          {
+            "layerName": "ARCH|A-GLAZ-FULL"
+          },
+          {
+            "layerName": "ARCH|A-FLOR-TPTN"
+          },
+          {
+            "layerName": "ARCH|A-EQPM-MOVE"
+          },
+          {
+            "layerName": "ARCH|A-AREA-IDEN-ESIM-RMNAME"
+          },
+          {
+            "layerName": "ARCH|A-FLOR-STRS"
+          },
+          {
+            "layerName": "ARCH|P-FIXT"
+          },
+          {
+            "layerName": "ARCH|A-FLOR-CSWK"
+          },
+          {
+            "layerName": "ARCH|I-FURN-FREE"
+          },
+          {
+            "layerName": "ARCH|I-EQPM-FIXD"
+          },
+          {
+            "layerName": "ARCH|A-EQPM-FIXD"
+          },
+          {
+            "layerName": "ARCH|A-FLOR-OVHD"
+          },
+          {
+            "layerName": "ARCH|A-WDWK"
+          },
+          {
+            "layerName": "ARCH|A-EQPM-FIRE"
+          },
+          {
+            "layerName": "ARCH|A-FLOR-TOIL-ACCS"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMNO"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMAR"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-LEDR"
+          },
+          {
+            "layerName": "A-AREA"
+          },
+          {
+            "layerName": "A-SPAC-EXTR"
+          },
+          {
+            "layerName": "G-ANNO-NOTE"
+          },
+          {
+            "layerName": "A-SPAC-INTR"
+          },
+          {
+            "layerName": "A-AREA-IDEN"
+          }
+        ]
+      },
+      "default_layers": {
+        "RoomBoundaryLayer": "A-AREA",
+        "RoomTagLayer": "A-AREA-IDEN"
+      },
+      "captured_at": "2026-11-06T05:50:45.124872Z",
+      "artifacts": {
+        "raw/fms/FMS-302/12/default.svg": "d5195b6d6e1eb0e1de64b53b1547a3afd6e6a227aabb39d37c786c3023dee812",
+        "raw/fms/FMS-302/12/svg-info.json": "e72ee708394724353dc56ccf2503c9bcf4660f1da9232a8f16742c52a9de276e",
+        "raw/fms/FMS-302/12/layer-catalog.json": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+        "raw/fms/FMS-302/12/layer-G-ANNO-REFR.svg": "ed041cc0ca4a8d286050e708408db060520933a8b4af3c25b1a91a44e46232f4",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-WALL-FULL-EXTR.svg": "427538ebb27a60ce65a29171057fa57e7b29a67dda6fac9e12dc2ac1fcb53c79",
+        "raw/fms/FMS-302/12/layer-ARCH%7CG-ANNO-NOTE.svg": "aefbde4d25c8edccfd0a9d270709b77fa0cb8ceb43db639d199e921008a44f82",
+        "raw/fms/FMS-302/12/layer-ARCH%7CS-COLS-PRIM.svg": "6fa14f31d6c0fa65fbb360a077b011016e8749e231b44ed92059a2bac5312a3e",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-WALL-FULL-INTR.svg": "a4b5856ee827d03054f00facf2e97f34c68cd8b5ed8947127457783c0ef49987",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-DOOR-FULL.svg": "033cce3a9ce69a5f8c935f50f417780425254b0c5dfc61059dfe5902309afc9d",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-GLAZ-FULL.svg": "02a8117dab4b5d33dc210020658178f2a78c0aef0f137cb0c93d7bca3bf4f7c1",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-FLOR-TPTN.svg": "36f21c518e33f13bc7c507c7c812afee30901a8049cd7a11c2265cd1cdafc44a",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-EQPM-MOVE.svg": "a5cb767910829c291739ac5546d9c91630daf36c97d86078a859a386ac3778b3",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-AREA-IDEN-ESIM-RMNAME.svg": "e3d80d2e4debfb7129b0377e360f0440f40457ebeb66372c06706963095ceeb5",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-FLOR-STRS.svg": "57d7ec231c2cbd7c9ad75c8feb39cff0735dba095c7a329e4a0ec43a61e57496",
+        "raw/fms/FMS-302/12/layer-ARCH%7CP-FIXT.svg": "1612e493d8652309386908a57f6e694d1a6dbc6b5079f4e3b101512d34bad4bc",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-FLOR-CSWK.svg": "8aa87875142cda3afa939ad5676f0e60a551baf268fce2d045676fe41b986219",
+        "raw/fms/FMS-302/12/layer-ARCH%7CI-FURN-FREE.svg": "9ea4f5f0e4fd66fedfc86fcfc6c24dc46ea69f9f966caac753f9db4cd8385e3e",
+        "raw/fms/FMS-302/12/layer-ARCH%7CI-EQPM-FIXD.svg": "6427d901e52799c8e73573b688041168e52754244273abb31e28501ab5f6a27e",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-EQPM-FIXD.svg": "524016d583a2de08309a8b3b56352f99af9e9e777d7fc5db1a51c5c2607c5a69",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-FLOR-OVHD.svg": "c26ee15e142308fe30aae4641bc0b13e12872c9f077014c913514ff2e1686716",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-WDWK.svg": "f121d5e0de991f9c4eb314e930b4bb72fa83e2f7844f4bdf2ca18ed4ac881c5e",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-EQPM-FIRE.svg": "b4c3062ef720ffe0501255bc9d688b1c5b168de6b39fc34cc5e0e7a6eff81b4f",
+        "raw/fms/FMS-302/12/layer-ARCH%7CA-FLOR-TOIL-ACCS.svg": "2820c9a0186264188f89ad1dd2a5a1c912c7700e0c653a3ea571d097252a40fa",
+        "raw/fms/FMS-302/12/layer-A-SPAC-IDEN-RMNO.svg": "f557cc81867f315cfac94a12dbd1474fb6965c72c6c7dbadebb4071d40edd8e2",
+        "raw/fms/FMS-302/12/layer-A-SPAC-IDEN-RMAR.svg": "fd45c78b7c855e082c4e1d0d0e00ccf08a34ac3067e2e0a2f540866465375eab",
+        "raw/fms/FMS-302/12/layer-A-SPAC-IDEN-LEDR.svg": "f6e69c02a1a77079009a917e9fc6798e8b40b5036d50abe89bdea4193bc6f9ee",
+        "raw/fms/FMS-302/12/layer-A-SPAC-EXTR.svg": "7dd15e404f0c466510e44f93c53cdafcb796450c51c4b7b48565903ba63142d9",
+        "raw/fms/FMS-302/12/layer-G-ANNO-NOTE.svg": "9b890682d7bcd7772c1e91be2c2f041d818c51e8a7d40162fe2069b103e2e46f",
+        "raw/fms/FMS-302/12/layer-A-SPAC-INTR.svg": "280a050e5ba16c4f589659b223a5acc67b46c7e4d60893680361a6812bfedc34"
+      },
+      "warnings": [],
+      "error": null
+    }
+  ]
+}

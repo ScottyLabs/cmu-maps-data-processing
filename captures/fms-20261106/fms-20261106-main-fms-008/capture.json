@@ -1,0 +1,420 @@
+{
+  "version": 1,
+  "selection": {
+    "buildings": {
+      "FMS-008": "008"
+    },
+    "site": "MAIN",
+    "levels": null
+  },
+  "floors": [
+    {
+      "source": {
+        "building": "FMS-008",
+        "fms_id": "008",
+        "level": "1",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?act_code=Q&file=HUNT-1-ESIM.DWF&sitecode=MAIN&bldgcode=008&floorcode=1"
+      },
+      "status": "captured",
+      "metadata": {
+        "floorId": "BAE57B100E",
+        "svgFile": "hunt-1-esim.svg",
+        "isRevit": false,
+        "areaUnit": "SF",
+        "xmin": -1.02522886370025,
+        "xmax": 2256.13837706079,
+        "ymin": -0.0250554174599529,
+        "ymax": 1395.20810331588
+      },
+      "drawing": {
+        "viewBox": "0 0 8593 5311",
+        "layers": [
+          {
+            "layerName": "FMS_SELECT"
+          },
+          {
+            "layerName": "FMS-SVG-LEGEND"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-LEDR"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMNO"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMAR"
+          },
+          {
+            "layerName": "A-SPAC-EXTR"
+          },
+          {
+            "layerName": "G-ANNO-NOTE"
+          },
+          {
+            "layerName": "A-AREA"
+          },
+          {
+            "layerName": "A-AREA-IDEN"
+          }
+        ]
+      },
+      "default_layers": {
+        "RoomBoundaryLayer": "A-AREA",
+        "RoomTagLayer": "A-AREA-IDEN"
+      },
+      "captured_at": "2026-11-06T05:40:54.962260Z",
+      "artifacts": {
+        "raw/fms/FMS-008/1/default.svg": "efbe5f5bb1e1af7b66a2c7dbc011f8eeda5e87e973c30e53fea82b9652f7dc3c",
+        "raw/fms/FMS-008/1/svg-info.json": "4074f00281aade38e1eea465b414656cae05d4558cf14d470bde398ace400f56",
+        "raw/fms/FMS-008/1/layer-catalog.json": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+        "raw/fms/FMS-008/1/layer-A-SPAC-IDEN-LEDR.svg": "97e587c24c011ea9f6520bbdda16cb40652a3796ec536f51fd66bc79948d2567",
+        "raw/fms/FMS-008/1/layer-A-SPAC-IDEN-RMNO.svg": "05681aca4ee32ac03b4e69f3c3e9122447c4e69afe408e598571e6399e711c9b",
+        "raw/fms/FMS-008/1/layer-A-SPAC-IDEN-RMAR.svg": "6d657273878381a345a928dc5ba2a34f3e348391fdc562d45244bc86a47bdf6d",
+        "raw/fms/FMS-008/1/layer-A-SPAC-EXTR.svg": "4145751e04a910a7048a297b87b70d524b4552f4320a1ab890526b5d69857807",
+        "raw/fms/FMS-008/1/layer-G-ANNO-NOTE.svg": "e1512e898a003616900e72341cf795ef5d36dc3cf8446d12c79030307f4fc1c6"
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "source": {
+        "building": "FMS-008",
+        "fms_id": "008",
+        "level": "2",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?act_code=Q&file=HUNT-2-ESIM.DWF&sitecode=MAIN&bldgcode=008&floorcode=2"
+      },
+      "status": "captured",
+      "metadata": {
+        "floorId": "9A5FEB827F",
+        "svgFile": "hunt-2-esim.svg",
+        "isRevit": false,
+        "areaUnit": "SF",
+        "xmin": -4.06246849956005,
+        "xmax": 2256.03449265811,
+        "ymin": -0.0215603780284255,
+        "ymax": 1413.99504228834
+      },
+      "drawing": {
+        "viewBox": "0 0 8593 5375",
+        "layers": [
+          {
+            "layerName": "FMS_SELECT"
+          },
+          {
+            "layerName": "FMS-SVG-LEGEND"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-LEDR"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMNO"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMAR"
+          },
+          {
+            "layerName": "A-SPAC-EXTR"
+          },
+          {
+            "layerName": "G-ANNO-NOTE"
+          },
+          {
+            "layerName": "A-AREA-IDEN"
+          },
+          {
+            "layerName": "A-AREA"
+          }
+        ]
+      },
+      "default_layers": {
+        "RoomBoundaryLayer": "A-AREA",
+        "RoomTagLayer": "A-AREA-IDEN"
+      },
+      "captured_at": "2026-11-06T05:40:55.218679Z",
+      "artifacts": {
+        "raw/fms/FMS-008/2/default.svg": "038415f64f177ffd0fecda7c7c691d2f13f3288e3a2060665b2d5c3cf2701d8b",
+        "raw/fms/FMS-008/2/svg-info.json": "489ab55a3834a249c477aea0fe815e47bb92557bd235ed05238f6b31cdf30ce3",
+        "raw/fms/FMS-008/2/layer-catalog.json": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+        "raw/fms/FMS-008/2/layer-A-SPAC-IDEN-LEDR.svg": "fae9aed90c83cd3917b74c867081bb2f426be0929156ebbff78eea333631dd6a",
+        "raw/fms/FMS-008/2/layer-A-SPAC-IDEN-RMNO.svg": "fefa01706702a4600e28d349929e56794e5fa91b5e10bd976a5570b4aa44e2a2",
+        "raw/fms/FMS-008/2/layer-A-SPAC-IDEN-RMAR.svg": "554465d10ddd5730c5aecf6555dcf6e0853ca2967ed303dac2e63e23c6bbfcb5",
+        "raw/fms/FMS-008/2/layer-A-SPAC-EXTR.svg": "05a78fcbbd60fcb7d90f8c5dd33d4465c8f67661c92fba28385ae3a2321ee942",
+        "raw/fms/FMS-008/2/layer-G-ANNO-NOTE.svg": "94d851de70dcb61f5354ca581a7df7695b03d6f722344f5ba62efbd29f5a3237"
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "source": {
+        "building": "FMS-008",
+        "fms_id": "008",
+        "level": "3",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?act_code=Q&file=HUNT-3-ESIM.DWF&sitecode=MAIN&bldgcode=008&floorcode=3"
+      },
+      "status": "captured",
+      "metadata": {
+        "floorId": "957E973828",
+        "svgFile": "hunt-3-esim.svg",
+        "isRevit": false,
+        "areaUnit": "SF",
+        "xmin": -0.722944512859613,
+        "xmax": 2256.03440754526,
+        "ymin": -0.0143610298018757,
+        "ymax": 1350.09870780563
+      },
+      "drawing": {
+        "viewBox": "0 0 8593 5140",
+        "layers": [
+          {
+            "layerName": "FMS_SELECT"
+          },
+          {
+            "layerName": "FMS-SVG-LEGEND"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-LEDR"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMNO"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMAR"
+          },
+          {
+            "layerName": "A-SPAC-EXTR"
+          },
+          {
+            "layerName": "G-ANNO-NOTE"
+          },
+          {
+            "layerName": "A-AREA"
+          },
+          {
+            "layerName": "A-AREA-IDEN"
+          }
+        ]
+      },
+      "default_layers": {
+        "RoomBoundaryLayer": "A-AREA",
+        "RoomTagLayer": "A-AREA-IDEN"
+      },
+      "captured_at": "2026-11-06T05:40:55.455050Z",
+      "artifacts": {
+        "raw/fms/FMS-008/3/default.svg": "324fc48ca6c907e3f7af9396c1d27c6cfbc79bd2bb3a1d7cf0a7d92544619f64",
+        "raw/fms/FMS-008/3/svg-info.json": "54f4808c74ef1ddb5430b9d8a2096ee2c70dbe23a3a1cce2d35748e61adeecac",
+        "raw/fms/FMS-008/3/layer-catalog.json": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+        "raw/fms/FMS-008/3/layer-A-SPAC-IDEN-LEDR.svg": "98a32367004923077ad21266755e46f73cd4e6e851cd89e0aaa6edf72afc9ed5",
+        "raw/fms/FMS-008/3/layer-A-SPAC-IDEN-RMNO.svg": "eb89b3c5311d0b60dc1dea3dd74fa49070356b47d21f1e79ec1e1eddc4e26800",
+        "raw/fms/FMS-008/3/layer-A-SPAC-IDEN-RMAR.svg": "bf0621a0225781255d3bd35fd2a0222470e7b77f1a257c39863143ad44faba9c",
+        "raw/fms/FMS-008/3/layer-A-SPAC-EXTR.svg": "93de6140f08317bd84211d10ae1dd06696f2b01641a72c38b71962c5b352530e",
+        "raw/fms/FMS-008/3/layer-G-ANNO-NOTE.svg": "6b887786e28fbc92cee955049109d02fef0aef4c7e41760348e66eb0fedb2b62"
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "source": {
+        "building": "FMS-008",
+        "fms_id": "008",
+        "level": "4",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?act_code=Q&file=HUNT-4-ESIM.DWF&sitecode=MAIN&bldgcode=008&floorcode=4"
+      },
+      "status": "captured",
+      "metadata": {
+        "floorId": "004AD7D8E3",
+        "svgFile": "hunt-4-esim.svg",
+        "isRevit": false,
+        "areaUnit": "SF",
+        "xmin": -0.0343996645860898,
+        "xmax": 2256.03443118247,
+        "ymin": -0.0137333226571172,
+        "ymax": 1363.70684750299
+      },
+      "drawing": {
+        "viewBox": "0 0 8593 5193",
+        "layers": [
+          {
+            "layerName": "FMS_SELECT"
+          },
+          {
+            "layerName": "FMS-SVG-LEGEND"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-LEDR"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMNO"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMAR"
+          },
+          {
+            "layerName": "A-SPAC-EXTR"
+          },
+          {
+            "layerName": "G-ANNO-NOTE"
+          },
+          {
+            "layerName": "A-AREA"
+          },
+          {
+            "layerName": "A-AREA-IDEN"
+          }
+        ]
+      },
+      "default_layers": {
+        "RoomBoundaryLayer": "A-AREA",
+        "RoomTagLayer": "A-AREA-IDEN"
+      },
+      "captured_at": "2026-11-06T05:40:55.708723Z",
+      "artifacts": {
+        "raw/fms/FMS-008/4/default.svg": "85165e0274dd86ee501f6b0d6f06b4c873a4c4929afeeace1c032b450d977cb8",
+        "raw/fms/FMS-008/4/svg-info.json": "9238648a189cc2a81c496d89e1888e18f4ce3e93d1f2a4ddfe277379b261395f",
+        "raw/fms/FMS-008/4/layer-catalog.json": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+        "raw/fms/FMS-008/4/layer-A-SPAC-IDEN-LEDR.svg": "6ff62bd9491704e25c6d314e062fa53b452a686753ad0272fb6e69cd4e355fd2",
+        "raw/fms/FMS-008/4/layer-A-SPAC-IDEN-RMNO.svg": "94e64fda48327030d37a85e8755e8bda1d2dda948c4263f5c4b6fcc5c690fe1d",
+        "raw/fms/FMS-008/4/layer-A-SPAC-IDEN-RMAR.svg": "69cfacb894feaacc38e5677912d9ac76c856ee272bd4cfb3740d66874ed45518",
+        "raw/fms/FMS-008/4/layer-A-SPAC-EXTR.svg": "2717a519a77288936e6a1e7f7eb93ccff3d062b2ed6bc989db5e07c11e5493b7",
+        "raw/fms/FMS-008/4/layer-G-ANNO-NOTE.svg": "2a4d2ab3d39c7281211cda0243bf0934708d893731703f0afeb2960b964feadf"
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "source": {
+        "building": "FMS-008",
+        "fms_id": "008",
+        "level": "5",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?act_code=Q&file=HUNT-5-ESIM.DWF&sitecode=MAIN&bldgcode=008&floorcode=5"
+      },
+      "status": "captured",
+      "metadata": {
+        "floorId": "0D6BD92765",
+        "svgFile": "hunt-5-esim.svg",
+        "isRevit": false,
+        "areaUnit": "SF",
+        "xmin": -35.1865241848336,
+        "xmax": 2178.76186066872,
+        "ymin": 225.923201001081,
+        "ymax": 1405.62279824925
+      },
+      "drawing": {
+        "viewBox": "0 0 8593 4578",
+        "layers": [
+          {
+            "layerName": "FMS_SELECT"
+          },
+          {
+            "layerName": "FMS-SVG-LEGEND"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-LEDR"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMNO"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMAR"
+          },
+          {
+            "layerName": "A-SPAC-EXTR"
+          },
+          {
+            "layerName": "G-ANNO-NOTE"
+          },
+          {
+            "layerName": "A-AREA"
+          },
+          {
+            "layerName": "A-AREA-IDEN"
+          }
+        ]
+      },
+      "default_layers": {
+        "RoomBoundaryLayer": "A-AREA",
+        "RoomTagLayer": "A-AREA-IDEN"
+      },
+      "captured_at": "2026-11-06T05:40:55.972210Z",
+      "artifacts": {
+        "raw/fms/FMS-008/5/default.svg": "094f6f2a0260e12b827cf1f10daa93636cc2ab29a526e5aa66d02158562d50f8",
+        "raw/fms/FMS-008/5/svg-info.json": "72381efe5b18d7681bdc2f99415177ae69e3282778414f66a8fb61e99c93f063",
+        "raw/fms/FMS-008/5/layer-catalog.json": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+        "raw/fms/FMS-008/5/layer-A-SPAC-IDEN-LEDR.svg": "bbcf1f4693b21d03a3a9bdda2b05ba3b1f5fbc7a5aeeae4bb6c8ab2e3d20200d",
+        "raw/fms/FMS-008/5/layer-A-SPAC-IDEN-RMNO.svg": "a55cab464ef6b15a080f0c499f159f00940a2119dd03a711e6b5d715a6b66c9a",
+        "raw/fms/FMS-008/5/layer-A-SPAC-IDEN-RMAR.svg": "404aff380d88d87fa48ca78d2714ff6f8864b7cf2bb4a446977c1c796f1b9ea2",
+        "raw/fms/FMS-008/5/layer-A-SPAC-EXTR.svg": "cee10e527786e31c105c4b830972ee15d17c19617dabc6428b91847d0740be79",
+        "raw/fms/FMS-008/5/layer-G-ANNO-NOTE.svg": "3f07e6364f9f72196e36a0ac6da47cf974bfd37079b535f3bdac85cb21963e19"
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "source": {
+        "building": "FMS-008",
+        "fms_id": "008",
+        "level": "A",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?act_code=Q&file=HUNT-A-ESIM.DWF&sitecode=MAIN&bldgcode=008&floorcode=A"
+      },
+      "status": "captured",
+      "metadata": {
+        "floorId": "77DD12FE34",
+        "svgFile": "hunt-a-esim.svg",
+        "isRevit": false,
+        "areaUnit": "SF",
+        "xmin": -143.564822096419,
+        "xmax": 2393.67435909709,
+        "ymin": -0.0126004823268886,
+        "ymax": 1643.6436880123
+      },
+      "drawing": {
+        "viewBox": "0 0 8593 5566",
+        "layers": [
+          {
+            "layerName": "FMS_SELECT"
+          },
+          {
+            "layerName": "FMS-SVG-LEGEND"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-LEDR"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMNO"
+          },
+          {
+            "layerName": "A-SPAC-IDEN-RMAR"
+          },
+          {
+            "layerName": "A-SPAC-EXTR"
+          },
+          {
+            "layerName": "G-ANNO-NOTE"
+          },
+          {
+            "layerName": "A-AREA-IDEN"
+          },
+          {
+            "layerName": "A-AREA"
+          }
+        ]
+      },
+      "default_layers": {
+        "RoomBoundaryLayer": "A-AREA",
+        "RoomTagLayer": "A-AREA-IDEN"
+      },
+      "captured_at": "2026-11-06T05:40:56.272063Z",
+      "artifacts": {
+        "raw/fms/FMS-008/A/default.svg": "f2654f70648a05872c356faedec1585cb5cff2109a49c521f08448f991c443da",
+        "raw/fms/FMS-008/A/svg-info.json": "37fa76c04688971b3d35945ff854fa9f2b89547a7c02e533a555e4c0faf9079b",
+        "raw/fms/FMS-008/A/layer-catalog.json": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+        "raw/fms/FMS-008/A/layer-A-SPAC-IDEN-LEDR.svg": "87b1c311afda47e464e05f433ff23c24fac07b8ead9ec77131f2067d4c3222cf",
+        "raw/fms/FMS-008/A/layer-A-SPAC-IDEN-RMNO.svg": "ed7984d513cc8f268787edf8e8f64d6130a394fcf22fa55f85256cb789640d2b",
+        "raw/fms/FMS-008/A/layer-A-SPAC-IDEN-RMAR.svg": "906b226583abdb70671bf5e7819c9f9e73799441485868a094f4844d23904076",
+        "raw/fms/FMS-008/A/layer-A-SPAC-EXTR.svg": "e6babdc858683bce013ba32bc0890a6324ef557e3c4ccc2858d989b4e7d9f3dc",
+        "raw/fms/FMS-008/A/layer-G-ANNO-NOTE.svg": "22d9d12b5b8a012740ecee46a6d2f40830ef49dc4194a452d387d3c65c953685"
+      },
+      "warnings": [],
+      "error": null
+    }
+  ]
+}

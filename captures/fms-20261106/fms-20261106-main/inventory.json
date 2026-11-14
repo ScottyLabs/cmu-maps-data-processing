@@ -1,0 +1,563 @@
+{
+  "version": 1,
+  "site": "MAIN",
+  "discovered_at": "2026-11-06T05:39:39.040522Z",
+  "aliases": {
+    "116": "AN"
+  },
+  "excluded": [],
+  "buildings": [
+    {
+      "fms_id": "016",
+      "name": "Alumni House (016)",
+      "code": "FMS-016",
+      "workspace": "fms-20261106-main-fms-016",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "116",
+      "name": "ANSYS Hall (116)",
+      "code": "AN",
+      "workspace": "fms-20261106-main-fms-116",
+      "status": "captured",
+      "floors": {
+        "captured": 6
+      },
+      "error": null
+    },
+    {
+      "fms_id": "003",
+      "name": "Baker-Porter Hall (003)",
+      "code": "FMS-003",
+      "workspace": "fms-20261106-main-fms-003",
+      "status": "captured",
+      "floors": {
+        "captured": 8
+      },
+      "error": null
+    },
+    {
+      "fms_id": "027",
+      "name": "Bramer House & Garage (027)",
+      "code": "FMS-027",
+      "workspace": "fms-20261106-main-fms-027",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "080",
+      "name": "Cohon University Center (080)",
+      "code": "FMS-080",
+      "workspace": "fms-20261106-main-fms-080",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "007",
+      "name": "College of Fine Arts (007)",
+      "code": "FMS-007",
+      "workspace": "fms-20261106-main-fms-007",
+      "status": "captured",
+      "floors": {
+        "captured": 7
+      },
+      "error": null
+    },
+    {
+      "fms_id": "013",
+      "name": "Cyert Hall (013)",
+      "code": "FMS-013",
+      "workspace": "fms-20261106-main-fms-013",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "139",
+      "name": "Dithridge Street Garage (139)",
+      "code": "FMS-139",
+      "workspace": "fms-20261106-main-fms-139",
+      "status": "captured",
+      "floors": {
+        "captured": 8
+      },
+      "error": null
+    },
+    {
+      "fms_id": "004",
+      "name": "Doherty Hall (004)",
+      "code": "FMS-004",
+      "workspace": "fms-20261106-main-fms-004",
+      "status": "captured",
+      "floors": {
+        "captured": 14
+      },
+      "error": null
+    },
+    {
+      "fms_id": "023",
+      "name": "East Campus Garage (023)",
+      "code": "FMS-023",
+      "workspace": "fms-20261106-main-fms-023",
+      "status": "captured",
+      "floors": {
+        "captured": 5
+      },
+      "error": null
+    },
+    {
+      "fms_id": "018",
+      "name": "Elliot Dunlap Smith Hall (018)",
+      "code": "FMS-018",
+      "workspace": "fms-20261106-main-fms-018",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "040",
+      "name": "Facilities Management Services (040)",
+      "code": "FMS-040",
+      "workspace": "fms-20261106-main-fms-040",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "256",
+      "name": "Fifth 4721 (256)",
+      "code": "FMS-256",
+      "workspace": "fms-20261106-main-fms-256",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "144",
+      "name": "Fifth 4802 (WQED) (144)",
+      "code": "FMS-144",
+      "workspace": "fms-20261106-main-fms-144",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "038",
+      "name": "Forbes 4615 (038)",
+      "code": "FMS-038",
+      "workspace": "fms-20261106-main-fms-038",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "110",
+      "name": "Gates and Hillman Centers & Garage (110)",
+      "code": "FMS-110",
+      "workspace": "fms-20261106-main-fms-110",
+      "status": "captured",
+      "floors": {
+        "captured": 9
+      },
+      "error": null
+    },
+    {
+      "fms_id": "043",
+      "name": "Gesling Stadium (043)",
+      "code": "FMS-043",
+      "workspace": "fms-20261106-main-fms-043",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "009",
+      "name": "Hall of the Arts (009)",
+      "code": "FMS-009",
+      "workspace": "fms-20261106-main-fms-009",
+      "status": "partial",
+      "floors": {
+        "captured": 4,
+        "missing": 1
+      },
+      "error": null
+    },
+    {
+      "fms_id": "017",
+      "name": "Hamburg Hall (017)",
+      "code": "FMS-017",
+      "workspace": "fms-20261106-main-fms-017",
+      "status": "captured",
+      "floors": {
+        "captured": 5
+      },
+      "error": null
+    },
+    {
+      "fms_id": "002",
+      "name": "Hamerschlag Hall (002)",
+      "code": "FMS-002",
+      "workspace": "fms-20261106-main-fms-002",
+      "status": "captured",
+      "floors": {
+        "captured": 11
+      },
+      "error": null
+    },
+    {
+      "fms_id": "225",
+      "name": "Henry 4616 (225)",
+      "code": "FMS-225",
+      "workspace": "fms-20261106-main-fms-225",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "272",
+      "name": "Henry 4618 (272)",
+      "code": "FMS-272",
+      "workspace": "fms-20261106-main-fms-272",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "238",
+      "name": "Henry 4620 (238)",
+      "code": "FMS-238",
+      "workspace": "fms-20261106-main-fms-238",
+      "status": "captured",
+      "floors": {
+        "captured": 2
+      },
+      "error": null
+    },
+    {
+      "fms_id": "303",
+      "name": "Highmark Center (303)",
+      "code": "FMS-303",
+      "workspace": "fms-20261106-main-fms-303",
+      "status": "captured",
+      "floors": {
+        "captured": 5
+      },
+      "error": null
+    },
+    {
+      "fms_id": "008",
+      "name": "Hunt Library (008)",
+      "code": "FMS-008",
+      "workspace": "fms-20261106-main-fms-008",
+      "status": "captured",
+      "floors": {
+        "captured": 6
+      },
+      "error": null
+    },
+    {
+      "fms_id": "190",
+      "name": "Landscape Support (190)",
+      "code": "FMS-190",
+      "workspace": "fms-20261106-main-fms-190",
+      "status": "captured",
+      "floors": {
+        "captured": 2
+      },
+      "error": null
+    },
+    {
+      "fms_id": "011",
+      "name": "Margaret Morrison Carnegie Hall (011)",
+      "code": "FMS-011",
+      "workspace": "fms-20261106-main-fms-011",
+      "status": "captured",
+      "floors": {
+        "captured": 7
+      },
+      "error": null
+    },
+    {
+      "fms_id": "280",
+      "name": "Mehrabian Collaborative Innovation Center (280)",
+      "code": "FMS-280",
+      "workspace": "fms-20261106-main-fms-280",
+      "status": "captured",
+      "floors": {
+        "captured": 9
+      },
+      "error": null
+    },
+    {
+      "fms_id": "014",
+      "name": "Mellon Institute (014)",
+      "code": "FMS-014",
+      "workspace": "fms-20261106-main-fms-014",
+      "status": "captured",
+      "floors": {
+        "captured": 11
+      },
+      "error": null
+    },
+    {
+      "fms_id": "028",
+      "name": "Newell Simon Hall (028)",
+      "code": "FMS-028",
+      "workspace": "fms-20261106-main-fms-028",
+      "status": "captured",
+      "floors": {
+        "captured": 6
+      },
+      "error": null
+    },
+    {
+      "fms_id": "036",
+      "name": "Posner Center (036)",
+      "code": "FMS-036",
+      "workspace": "fms-20261106-main-fms-036",
+      "status": "captured",
+      "floors": {
+        "captured": 1
+      },
+      "error": null
+    },
+    {
+      "fms_id": "195",
+      "name": "Posner Hall (195)",
+      "code": "FMS-195",
+      "workspace": "fms-20261106-main-fms-195",
+      "status": "partial",
+      "floors": {
+        "captured": 5,
+        "missing": 1
+      },
+      "error": null
+    },
+    {
+      "fms_id": "034",
+      "name": "Purnell Center for the Arts (034)",
+      "code": "FMS-034",
+      "workspace": "fms-20261106-main-fms-034",
+      "status": "captured",
+      "floors": {
+        "captured": 9
+      },
+      "error": null
+    },
+    {
+      "fms_id": "033",
+      "name": "Roberts Engineering Hall (033)",
+      "code": "FMS-033",
+      "workspace": "fms-20261106-main-fms-033",
+      "status": "captured",
+      "floors": {
+        "captured": 5
+      },
+      "error": null
+    },
+    {
+      "fms_id": "073",
+      "name": "Scaife Hall (073)",
+      "code": "FMS-073",
+      "workspace": "fms-20261106-main-fms-073",
+      "status": "captured",
+      "floors": {
+        "captured": 6
+      },
+      "error": null
+    },
+    {
+      "fms_id": "049",
+      "name": "Scott Hall (049)",
+      "code": "FMS-049",
+      "workspace": "fms-20261106-main-fms-049",
+      "status": "captured",
+      "floors": {
+        "captured": 7
+      },
+      "error": null
+    },
+    {
+      "fms_id": "290",
+      "name": "South Craig 203 (290)",
+      "code": "FMS-290",
+      "workspace": "fms-20261106-main-fms-290",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "252",
+      "name": "South Craig 205 (252)",
+      "code": "FMS-252",
+      "workspace": "fms-20261106-main-fms-252",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "140",
+      "name": "South Craig 300 (140)",
+      "code": "FMS-140",
+      "workspace": "fms-20261106-main-fms-140",
+      "status": "captured",
+      "floors": {
+        "captured": 6
+      },
+      "error": null
+    },
+    {
+      "fms_id": "226",
+      "name": "South Craig 311 (226)",
+      "code": "FMS-226",
+      "workspace": "fms-20261106-main-fms-226",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "236",
+      "name": "South Craig 319 (236)",
+      "code": "FMS-236",
+      "workspace": "fms-20261106-main-fms-236",
+      "status": "captured",
+      "floors": {
+        "captured": 2
+      },
+      "error": null
+    },
+    {
+      "fms_id": "025",
+      "name": "South Craig 407 (025)",
+      "code": "FMS-025",
+      "workspace": "fms-20261106-main-fms-025",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "141",
+      "name": "South Craig 417 (141)",
+      "code": "FMS-141",
+      "workspace": "fms-20261106-main-fms-141",
+      "status": "captured",
+      "floors": {
+        "captured": 2
+      },
+      "error": null
+    },
+    {
+      "fms_id": "197",
+      "name": "South Neville Lot (197)",
+      "code": "FMS-197",
+      "workspace": "fms-20261106-main-fms-197",
+      "status": "captured",
+      "floors": {
+        "captured": 1
+      },
+      "error": null
+    },
+    {
+      "fms_id": "114",
+      "name": "TCS Hall & Garage (114)",
+      "code": "FMS-114",
+      "workspace": "fms-20261106-main-fms-114",
+      "status": "captured",
+      "floors": {
+        "captured": 6
+      },
+      "error": null
+    },
+    {
+      "fms_id": "112",
+      "name": "Tepper Building & Garage (112)",
+      "code": "FMS-112",
+      "workspace": "fms-20261106-main-fms-112",
+      "status": "captured",
+      "floors": {
+        "captured": 9
+      },
+      "error": null
+    },
+    {
+      "fms_id": "037",
+      "name": "University Technology Development Center (037)",
+      "code": "FMS-037",
+      "workspace": "fms-20261106-main-fms-037",
+      "status": "captured",
+      "floors": {
+        "captured": 6
+      },
+      "error": null
+    },
+    {
+      "fms_id": "005",
+      "name": "Warner Hall (005)",
+      "code": "FMS-005",
+      "workspace": "fms-20261106-main-fms-005",
+      "status": "captured",
+      "floors": {
+        "captured": 8
+      },
+      "error": null
+    },
+    {
+      "fms_id": "012",
+      "name": "Wean Hall (012)",
+      "code": "FMS-012",
+      "workspace": "fms-20261106-main-fms-012",
+      "status": "captured",
+      "floors": {
+        "captured": 9
+      },
+      "error": null
+    },
+    {
+      "fms_id": "227",
+      "name": "Winthrop 4609 (227)",
+      "code": "FMS-227",
+      "workspace": "fms-20261106-main-fms-227",
+      "status": "captured",
+      "floors": {
+        "captured": 1
+      },
+      "error": null
+    }
+  ]
+}

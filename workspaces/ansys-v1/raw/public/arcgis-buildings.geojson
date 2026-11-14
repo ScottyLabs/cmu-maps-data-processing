@@ -1,0 +1,161 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 77,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -79.9465133486641,
+              40.4419973190892
+            ],
+            [
+              -79.9465565969331,
+              40.4418812366223
+            ],
+            [
+              -79.946564853894,
+              40.4418832219361
+            ],
+            [
+              -79.9465961591386,
+              40.4417956770817
+            ],
+            [
+              -79.9466498846022,
+              40.4418068752025
+            ],
+            [
+              -79.9466575998681,
+              40.4417859248419
+            ],
+            [
+              -79.9466605851528,
+              40.441786607707
+            ],
+            [
+              -79.9467382588806,
+              40.4418046791082
+            ],
+            [
+              -79.9467383849043,
+              40.4418043127626
+            ],
+            [
+              -79.9467584242537,
+              40.4417463664712
+            ],
+            [
+              -79.9467729558856,
+              40.4417492801992
+            ],
+            [
+              -79.9468391136954,
+              40.4417625436108
+            ],
+            [
+              -79.9468104556384,
+              40.4418470410329
+            ],
+            [
+              -79.9468512198066,
+              40.4418556432204
+            ],
+            [
+              -79.9468288349041,
+              40.4419218689354
+            ],
+            [
+              -79.9468069952055,
+              40.4419180130997
+            ],
+            [
+              -79.9467605168362,
+              40.4420467385677
+            ],
+            [
+              -79.9467480599599,
+              40.4420442475419
+            ],
+            [
+              -79.9466963316098,
+              40.4421924395974
+            ],
+            [
+              -79.9465354940079,
+              40.4421587396754
+            ],
+            [
+              -79.9465636313804,
+              40.4420790583532
+            ],
+            [
+              -79.946503344437,
+              40.4420650471798
+            ],
+            [
+              -79.9465266991915,
+              40.441999988642
+            ],
+            [
+              -79.9465133486641,
+              40.4419973190892
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "Status": "Active",
+        "Ownership": "Owned/Land & Bldg",
+        "Building_ID": "116",
+        "Building_Zone": "West",
+        "Primary_Use": "Academic",
+        "Long_Name": "ANSYS Hall",
+        "Short_Name": "ANSYS",
+        "BlockandLo": "53-B-100",
+        "Sign_Abbrev": "AH",
+        "Building_Address": "4815 Frew St.",
+        "Building_Address_911": null,
+        "Operating_Hours": null,
+        "Floor_Count": 2,
+        "Building_Area": 40249,
+        "Building_Height": 0,
+        "Building_Footprint_AreaAC": 0.21481049709110886,
+        "Building_Footprint_AreaFT": 9357.145253288698,
+        "Date_Constructed": 1546300800000,
+        "Date_Aquired": null,
+        "CMU_Notes": "campus-map_october-2021",
+        "Country": "United States",
+        "City": "Pittsburgh",
+        "State": "PA",
+        "Zip": 15213,
+        "Ward": "14th Ward - PITTSBURGH",
+        "Neighborhood": "Squirrel Hill North",
+        "CMU_Data_Source_1": "https://www.aeriehub.com/Map/Area?mapAreaId=3632&mapViewId=611&docs=0&designationId=165",
+        "CMU_Data_Source_2": null,
+        "CMU_Data_Source_3": null,
+        "CMU_Data_Source_4": null,
+        "CMU_Data_Source_5": null,
+        "OBJECTID": 77,
+        "GlobalID": "13a13777-ecf4-40d8-9786-7d07b2cce8ee",
+        "Sub_Surface": 2,
+        "created_user": "akidane@andrew.cmu.edu_CMU_ESIM",
+        "created_date": 1738874430847,
+        "last_edited_user": "akidane@andrew.cmu.edu_CMU_ESIM",
+        "last_edited_date": 1789664103814,
+        "Shape__Area": 1502.578125,
+        "Shape__Length": 191.18019136858283,
+        "BuildingID_Numeric_2": 116
+      }
+    }
+  ]
+}

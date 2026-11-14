@@ -1,0 +1,3551 @@
+{
+  "report_counts": {
+    "buildings": 122,
+    "floors": 544,
+    "rooms": 30321
+  },
+  "label_metrics": {
+    "captured_unique_floors": 490,
+    "inventory_rooms_on_captured_floors": 27148,
+    "inventory_room_numbers_in_default_text": 19747,
+    "inventory_room_numbers_in_default_or_RMNO_text": 25658,
+    "floors_with_RMNO_text": 468,
+    "floors_with_no_default_or_RMNO_text": 5
+  },
+  "floor_label_coverage": [
+    {
+      "site": "NY",
+      "building_id": "302",
+      "floor": "12",
+      "inventory_rooms": 31,
+      "matched_default_or_RMNO": 29
+    },
+    {
+      "site": "PGH",
+      "building_id": "026",
+      "floor": "1",
+      "inventory_rooms": 75,
+      "matched_default_or_RMNO": 73
+    },
+    {
+      "site": "PGH",
+      "building_id": "026",
+      "floor": "2",
+      "inventory_rooms": 123,
+      "matched_default_or_RMNO": 121
+    },
+    {
+      "site": "PGH",
+      "building_id": "026",
+      "floor": "3",
+      "inventory_rooms": 8,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "PGH",
+      "building_id": "297",
+      "floor": "1",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "PGH",
+      "building_id": "297",
+      "floor": "2",
+      "inventory_rooms": 24,
+      "matched_default_or_RMNO": 22
+    },
+    {
+      "site": "UNASSIGNED",
+      "building_id": "165",
+      "floor": "1",
+      "inventory_rooms": 43,
+      "matched_default_or_RMNO": 42
+    },
+    {
+      "site": "UNASSIGNED",
+      "building_id": "165",
+      "floor": "2",
+      "inventory_rooms": 3,
+      "matched_default_or_RMNO": 1
+    },
+    {
+      "site": "UNASSIGNED",
+      "building_id": "306",
+      "floor": "1",
+      "inventory_rooms": 201,
+      "matched_default_or_RMNO": 199
+    },
+    {
+      "site": "UNASSIGNED",
+      "building_id": "306",
+      "floor": "2",
+      "inventory_rooms": 186,
+      "matched_default_or_RMNO": 184
+    },
+    {
+      "site": "UNASSIGNED",
+      "building_id": "306",
+      "floor": "3",
+      "inventory_rooms": 186,
+      "matched_default_or_RMNO": 184
+    },
+    {
+      "site": "UNASSIGNED",
+      "building_id": "306",
+      "floor": "A",
+      "inventory_rooms": 22,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN",
+      "building_id": "002",
+      "floor": "1",
+      "inventory_rooms": 67,
+      "matched_default_or_RMNO": 65
+    },
+    {
+      "site": "MAIN",
+      "building_id": "002",
+      "floor": "2",
+      "inventory_rooms": 47,
+      "matched_default_or_RMNO": 45
+    },
+    {
+      "site": "MAIN",
+      "building_id": "002",
+      "floor": "3",
+      "inventory_rooms": 31,
+      "matched_default_or_RMNO": 29
+    },
+    {
+      "site": "MAIN",
+      "building_id": "002",
+      "floor": "4",
+      "inventory_rooms": 8,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "002",
+      "floor": "A",
+      "inventory_rooms": 46,
+      "matched_default_or_RMNO": 44
+    },
+    {
+      "site": "MAIN",
+      "building_id": "002",
+      "floor": "B",
+      "inventory_rooms": 93,
+      "matched_default_or_RMNO": 91
+    },
+    {
+      "site": "MAIN",
+      "building_id": "002",
+      "floor": "BM",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 12
+    },
+    {
+      "site": "MAIN",
+      "building_id": "002",
+      "floor": "C",
+      "inventory_rooms": 41,
+      "matched_default_or_RMNO": 39
+    },
+    {
+      "site": "MAIN",
+      "building_id": "002",
+      "floor": "D",
+      "inventory_rooms": 41,
+      "matched_default_or_RMNO": 39
+    },
+    {
+      "site": "MAIN",
+      "building_id": "002",
+      "floor": "E",
+      "inventory_rooms": 13,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN",
+      "building_id": "002",
+      "floor": "F",
+      "inventory_rooms": 32,
+      "matched_default_or_RMNO": 30
+    },
+    {
+      "site": "MAIN",
+      "building_id": "003",
+      "floor": "1",
+      "inventory_rooms": 260,
+      "matched_default_or_RMNO": 258
+    },
+    {
+      "site": "MAIN",
+      "building_id": "003",
+      "floor": "2",
+      "inventory_rooms": 262,
+      "matched_default_or_RMNO": 260
+    },
+    {
+      "site": "MAIN",
+      "building_id": "003",
+      "floor": "3",
+      "inventory_rooms": 228,
+      "matched_default_or_RMNO": 222
+    },
+    {
+      "site": "MAIN",
+      "building_id": "003",
+      "floor": "4",
+      "inventory_rooms": 49,
+      "matched_default_or_RMNO": 47
+    },
+    {
+      "site": "MAIN",
+      "building_id": "003",
+      "floor": "A",
+      "inventory_rooms": 156,
+      "matched_default_or_RMNO": 154
+    },
+    {
+      "site": "MAIN",
+      "building_id": "003",
+      "floor": "B",
+      "inventory_rooms": 52,
+      "matched_default_or_RMNO": 50
+    },
+    {
+      "site": "MAIN",
+      "building_id": "003",
+      "floor": "B.5",
+      "inventory_rooms": 9,
+      "matched_default_or_RMNO": 7
+    },
+    {
+      "site": "MAIN",
+      "building_id": "003",
+      "floor": "C",
+      "inventory_rooms": 8,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "1",
+      "inventory_rooms": 134,
+      "matched_default_or_RMNO": 132
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "1M",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "2",
+      "inventory_rooms": 95,
+      "matched_default_or_RMNO": 93
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "3",
+      "inventory_rooms": 89,
+      "matched_default_or_RMNO": 87
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "4",
+      "inventory_rooms": 65,
+      "matched_default_or_RMNO": 63
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "A",
+      "inventory_rooms": 163,
+      "matched_default_or_RMNO": 161
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "AM",
+      "inventory_rooms": 43,
+      "matched_default_or_RMNO": 40
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "B",
+      "inventory_rooms": 142,
+      "matched_default_or_RMNO": 140
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "BM",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 9
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "C",
+      "inventory_rooms": 70,
+      "matched_default_or_RMNO": 68
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "CM",
+      "inventory_rooms": 4,
+      "matched_default_or_RMNO": 2
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "D",
+      "inventory_rooms": 49,
+      "matched_default_or_RMNO": 47
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "E",
+      "inventory_rooms": 7,
+      "matched_default_or_RMNO": 5
+    },
+    {
+      "site": "MAIN",
+      "building_id": "004",
+      "floor": "F",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 4
+    },
+    {
+      "site": "MAIN",
+      "building_id": "005",
+      "floor": "1",
+      "inventory_rooms": 34,
+      "matched_default_or_RMNO": 32
+    },
+    {
+      "site": "MAIN",
+      "building_id": "005",
+      "floor": "2",
+      "inventory_rooms": 59,
+      "matched_default_or_RMNO": 57
+    },
+    {
+      "site": "MAIN",
+      "building_id": "005",
+      "floor": "3",
+      "inventory_rooms": 49,
+      "matched_default_or_RMNO": 47
+    },
+    {
+      "site": "MAIN",
+      "building_id": "005",
+      "floor": "4",
+      "inventory_rooms": 67,
+      "matched_default_or_RMNO": 65
+    },
+    {
+      "site": "MAIN",
+      "building_id": "005",
+      "floor": "5",
+      "inventory_rooms": 60,
+      "matched_default_or_RMNO": 58
+    },
+    {
+      "site": "MAIN",
+      "building_id": "005",
+      "floor": "6",
+      "inventory_rooms": 52,
+      "matched_default_or_RMNO": 50
+    },
+    {
+      "site": "MAIN",
+      "building_id": "005",
+      "floor": "7",
+      "inventory_rooms": 5,
+      "matched_default_or_RMNO": 3
+    },
+    {
+      "site": "MAIN",
+      "building_id": "005",
+      "floor": "A",
+      "inventory_rooms": 80,
+      "matched_default_or_RMNO": 78
+    },
+    {
+      "site": "MAIN",
+      "building_id": "007",
+      "floor": "1",
+      "inventory_rooms": 88,
+      "matched_default_or_RMNO": 87
+    },
+    {
+      "site": "MAIN",
+      "building_id": "007",
+      "floor": "2",
+      "inventory_rooms": 41,
+      "matched_default_or_RMNO": 40
+    },
+    {
+      "site": "MAIN",
+      "building_id": "007",
+      "floor": "3",
+      "inventory_rooms": 60,
+      "matched_default_or_RMNO": 59
+    },
+    {
+      "site": "MAIN",
+      "building_id": "007",
+      "floor": "4",
+      "inventory_rooms": 58,
+      "matched_default_or_RMNO": 57
+    },
+    {
+      "site": "MAIN",
+      "building_id": "007",
+      "floor": "A",
+      "inventory_rooms": 88,
+      "matched_default_or_RMNO": 86
+    },
+    {
+      "site": "MAIN",
+      "building_id": "007",
+      "floor": "AM",
+      "inventory_rooms": 8,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "007",
+      "floor": "M",
+      "inventory_rooms": 223,
+      "matched_default_or_RMNO": 102
+    },
+    {
+      "site": "MAIN",
+      "building_id": "008",
+      "floor": "1",
+      "inventory_rooms": 51,
+      "matched_default_or_RMNO": 50
+    },
+    {
+      "site": "MAIN",
+      "building_id": "008",
+      "floor": "2",
+      "inventory_rooms": 36,
+      "matched_default_or_RMNO": 35
+    },
+    {
+      "site": "MAIN",
+      "building_id": "008",
+      "floor": "3",
+      "inventory_rooms": 31,
+      "matched_default_or_RMNO": 30
+    },
+    {
+      "site": "MAIN",
+      "building_id": "008",
+      "floor": "4",
+      "inventory_rooms": 32,
+      "matched_default_or_RMNO": 31
+    },
+    {
+      "site": "MAIN",
+      "building_id": "008",
+      "floor": "5",
+      "inventory_rooms": 33,
+      "matched_default_or_RMNO": 32
+    },
+    {
+      "site": "MAIN",
+      "building_id": "008",
+      "floor": "A",
+      "inventory_rooms": 44,
+      "matched_default_or_RMNO": 43
+    },
+    {
+      "site": "MAIN",
+      "building_id": "009",
+      "floor": "1",
+      "inventory_rooms": 52,
+      "matched_default_or_RMNO": 51
+    },
+    {
+      "site": "MAIN",
+      "building_id": "009",
+      "floor": "2",
+      "inventory_rooms": 51,
+      "matched_default_or_RMNO": 50
+    },
+    {
+      "site": "MAIN",
+      "building_id": "009",
+      "floor": "3",
+      "inventory_rooms": 43,
+      "matched_default_or_RMNO": 42
+    },
+    {
+      "site": "MAIN",
+      "building_id": "009",
+      "floor": "A",
+      "inventory_rooms": 46,
+      "matched_default_or_RMNO": 45
+    },
+    {
+      "site": "MAIN",
+      "building_id": "011",
+      "floor": "1",
+      "inventory_rooms": 65,
+      "matched_default_or_RMNO": 45
+    },
+    {
+      "site": "MAIN",
+      "building_id": "011",
+      "floor": "2",
+      "inventory_rooms": 52,
+      "matched_default_or_RMNO": 50
+    },
+    {
+      "site": "MAIN",
+      "building_id": "011",
+      "floor": "3",
+      "inventory_rooms": 37,
+      "matched_default_or_RMNO": 35
+    },
+    {
+      "site": "MAIN",
+      "building_id": "011",
+      "floor": "4",
+      "inventory_rooms": 38,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN",
+      "building_id": "011",
+      "floor": "A",
+      "inventory_rooms": 82,
+      "matched_default_or_RMNO": 80
+    },
+    {
+      "site": "MAIN",
+      "building_id": "011",
+      "floor": "B",
+      "inventory_rooms": 48,
+      "matched_default_or_RMNO": 46
+    },
+    {
+      "site": "MAIN",
+      "building_id": "011",
+      "floor": "C",
+      "inventory_rooms": 26,
+      "matched_default_or_RMNO": 24
+    },
+    {
+      "site": "MAIN",
+      "building_id": "012",
+      "floor": "1",
+      "inventory_rooms": 55,
+      "matched_default_or_RMNO": 0
+    },
+    {
+      "site": "MAIN",
+      "building_id": "012",
+      "floor": "2",
+      "inventory_rooms": 64,
+      "matched_default_or_RMNO": 0
+    },
+    {
+      "site": "MAIN",
+      "building_id": "012",
+      "floor": "3",
+      "inventory_rooms": 198,
+      "matched_default_or_RMNO": 196
+    },
+    {
+      "site": "MAIN",
+      "building_id": "012",
+      "floor": "4",
+      "inventory_rooms": 178,
+      "matched_default_or_RMNO": 176
+    },
+    {
+      "site": "MAIN",
+      "building_id": "012",
+      "floor": "5",
+      "inventory_rooms": 105,
+      "matched_default_or_RMNO": 103
+    },
+    {
+      "site": "MAIN",
+      "building_id": "012",
+      "floor": "6",
+      "inventory_rooms": 133,
+      "matched_default_or_RMNO": 131
+    },
+    {
+      "site": "MAIN",
+      "building_id": "012",
+      "floor": "7",
+      "inventory_rooms": 138,
+      "matched_default_or_RMNO": 3
+    },
+    {
+      "site": "MAIN",
+      "building_id": "012",
+      "floor": "8",
+      "inventory_rooms": 131,
+      "matched_default_or_RMNO": 0
+    },
+    {
+      "site": "MAIN",
+      "building_id": "012",
+      "floor": "9",
+      "inventory_rooms": 22,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN",
+      "building_id": "013",
+      "floor": "1",
+      "inventory_rooms": 127,
+      "matched_default_or_RMNO": 125
+    },
+    {
+      "site": "MAIN",
+      "building_id": "013",
+      "floor": "2",
+      "inventory_rooms": 93,
+      "matched_default_or_RMNO": 91
+    },
+    {
+      "site": "MAIN",
+      "building_id": "013",
+      "floor": "A",
+      "inventory_rooms": 65,
+      "matched_default_or_RMNO": 63
+    },
+    {
+      "site": "MAIN",
+      "building_id": "013",
+      "floor": "B",
+      "inventory_rooms": 54,
+      "matched_default_or_RMNO": 52
+    },
+    {
+      "site": "MAIN",
+      "building_id": "014",
+      "floor": "1",
+      "inventory_rooms": 332,
+      "matched_default_or_RMNO": 330
+    },
+    {
+      "site": "MAIN",
+      "building_id": "014",
+      "floor": "2",
+      "inventory_rooms": 374,
+      "matched_default_or_RMNO": 372
+    },
+    {
+      "site": "MAIN",
+      "building_id": "014",
+      "floor": "3",
+      "inventory_rooms": 300,
+      "matched_default_or_RMNO": 297
+    },
+    {
+      "site": "MAIN",
+      "building_id": "014",
+      "floor": "4",
+      "inventory_rooms": 250,
+      "matched_default_or_RMNO": 249
+    },
+    {
+      "site": "MAIN",
+      "building_id": "014",
+      "floor": "4M",
+      "inventory_rooms": 8,
+      "matched_default_or_RMNO": 7
+    },
+    {
+      "site": "MAIN",
+      "building_id": "014",
+      "floor": "5",
+      "inventory_rooms": 216,
+      "matched_default_or_RMNO": 214
+    },
+    {
+      "site": "MAIN",
+      "building_id": "014",
+      "floor": "6",
+      "inventory_rooms": 245,
+      "matched_default_or_RMNO": 243
+    },
+    {
+      "site": "MAIN",
+      "building_id": "014",
+      "floor": "7",
+      "inventory_rooms": 247,
+      "matched_default_or_RMNO": 245
+    },
+    {
+      "site": "MAIN",
+      "building_id": "014",
+      "floor": "8",
+      "inventory_rooms": 193,
+      "matched_default_or_RMNO": 191
+    },
+    {
+      "site": "MAIN",
+      "building_id": "014",
+      "floor": "9",
+      "inventory_rooms": 26,
+      "matched_default_or_RMNO": 24
+    },
+    {
+      "site": "MAIN",
+      "building_id": "014",
+      "floor": "A",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 4
+    },
+    {
+      "site": "MAIN",
+      "building_id": "016",
+      "floor": "1",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 14
+    },
+    {
+      "site": "MAIN",
+      "building_id": "016",
+      "floor": "2",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 14
+    },
+    {
+      "site": "MAIN",
+      "building_id": "016",
+      "floor": "3",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 10
+    },
+    {
+      "site": "MAIN",
+      "building_id": "016",
+      "floor": "A",
+      "inventory_rooms": 11,
+      "matched_default_or_RMNO": 9
+    },
+    {
+      "site": "MAIN",
+      "building_id": "017",
+      "floor": "1",
+      "inventory_rooms": 116,
+      "matched_default_or_RMNO": 114
+    },
+    {
+      "site": "MAIN",
+      "building_id": "017",
+      "floor": "2",
+      "inventory_rooms": 145,
+      "matched_default_or_RMNO": 143
+    },
+    {
+      "site": "MAIN",
+      "building_id": "017",
+      "floor": "3",
+      "inventory_rooms": 97,
+      "matched_default_or_RMNO": 95
+    },
+    {
+      "site": "MAIN",
+      "building_id": "017",
+      "floor": "A",
+      "inventory_rooms": 152,
+      "matched_default_or_RMNO": 150
+    },
+    {
+      "site": "MAIN",
+      "building_id": "017",
+      "floor": "B",
+      "inventory_rooms": 5,
+      "matched_default_or_RMNO": 3
+    },
+    {
+      "site": "MAIN",
+      "building_id": "018",
+      "floor": "1",
+      "inventory_rooms": 40,
+      "matched_default_or_RMNO": 38
+    },
+    {
+      "site": "MAIN",
+      "building_id": "018",
+      "floor": "2",
+      "inventory_rooms": 44,
+      "matched_default_or_RMNO": 42
+    },
+    {
+      "site": "MAIN",
+      "building_id": "018",
+      "floor": "3",
+      "inventory_rooms": 4,
+      "matched_default_or_RMNO": 2
+    },
+    {
+      "site": "MAIN",
+      "building_id": "023",
+      "floor": "1",
+      "inventory_rooms": 14,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "MAIN",
+      "building_id": "023",
+      "floor": "2",
+      "inventory_rooms": 10,
+      "matched_default_or_RMNO": 9
+    },
+    {
+      "site": "MAIN",
+      "building_id": "023",
+      "floor": "3",
+      "inventory_rooms": 10,
+      "matched_default_or_RMNO": 9
+    },
+    {
+      "site": "MAIN",
+      "building_id": "023",
+      "floor": "4",
+      "inventory_rooms": 11,
+      "matched_default_or_RMNO": 9
+    },
+    {
+      "site": "MAIN",
+      "building_id": "023",
+      "floor": "A",
+      "inventory_rooms": 7,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "025",
+      "floor": "1",
+      "inventory_rooms": 20,
+      "matched_default_or_RMNO": 17
+    },
+    {
+      "site": "MAIN",
+      "building_id": "025",
+      "floor": "2",
+      "inventory_rooms": 29,
+      "matched_default_or_RMNO": 27
+    },
+    {
+      "site": "MAIN",
+      "building_id": "025",
+      "floor": "A",
+      "inventory_rooms": 4,
+      "matched_default_or_RMNO": 2
+    },
+    {
+      "site": "MAIN",
+      "building_id": "027",
+      "floor": "1",
+      "inventory_rooms": 13,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN",
+      "building_id": "027",
+      "floor": "2",
+      "inventory_rooms": 13,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN",
+      "building_id": "027",
+      "floor": "3",
+      "inventory_rooms": 8,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "027",
+      "floor": "A",
+      "inventory_rooms": 10,
+      "matched_default_or_RMNO": 8
+    },
+    {
+      "site": "MAIN",
+      "building_id": "028",
+      "floor": "1",
+      "inventory_rooms": 91,
+      "matched_default_or_RMNO": 89
+    },
+    {
+      "site": "MAIN",
+      "building_id": "028",
+      "floor": "2",
+      "inventory_rooms": 92,
+      "matched_default_or_RMNO": 90
+    },
+    {
+      "site": "MAIN",
+      "building_id": "028",
+      "floor": "3",
+      "inventory_rooms": 117,
+      "matched_default_or_RMNO": 115
+    },
+    {
+      "site": "MAIN",
+      "building_id": "028",
+      "floor": "4",
+      "inventory_rooms": 122,
+      "matched_default_or_RMNO": 120
+    },
+    {
+      "site": "MAIN",
+      "building_id": "028",
+      "floor": "A",
+      "inventory_rooms": 56,
+      "matched_default_or_RMNO": 54
+    },
+    {
+      "site": "MAIN",
+      "building_id": "028",
+      "floor": "B",
+      "inventory_rooms": 32,
+      "matched_default_or_RMNO": 30
+    },
+    {
+      "site": "MAIN",
+      "building_id": "033",
+      "floor": "1",
+      "inventory_rooms": 79,
+      "matched_default_or_RMNO": 77
+    },
+    {
+      "site": "MAIN",
+      "building_id": "033",
+      "floor": "2",
+      "inventory_rooms": 85,
+      "matched_default_or_RMNO": 83
+    },
+    {
+      "site": "MAIN",
+      "building_id": "033",
+      "floor": "3",
+      "inventory_rooms": 81,
+      "matched_default_or_RMNO": 79
+    },
+    {
+      "site": "MAIN",
+      "building_id": "033",
+      "floor": "4",
+      "inventory_rooms": 37,
+      "matched_default_or_RMNO": 35
+    },
+    {
+      "site": "MAIN",
+      "building_id": "033",
+      "floor": "A",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 10
+    },
+    {
+      "site": "MAIN",
+      "building_id": "034",
+      "floor": "1",
+      "inventory_rooms": 67,
+      "matched_default_or_RMNO": 66
+    },
+    {
+      "site": "MAIN",
+      "building_id": "034",
+      "floor": "1M",
+      "inventory_rooms": 11,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "034",
+      "floor": "2",
+      "inventory_rooms": 88,
+      "matched_default_or_RMNO": 78
+    },
+    {
+      "site": "MAIN",
+      "building_id": "034",
+      "floor": "2M",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 8
+    },
+    {
+      "site": "MAIN",
+      "building_id": "034",
+      "floor": "3",
+      "inventory_rooms": 110,
+      "matched_default_or_RMNO": 108
+    },
+    {
+      "site": "MAIN",
+      "building_id": "034",
+      "floor": "3M",
+      "inventory_rooms": 5,
+      "matched_default_or_RMNO": 2
+    },
+    {
+      "site": "MAIN",
+      "building_id": "034",
+      "floor": "4",
+      "inventory_rooms": 4,
+      "matched_default_or_RMNO": 3
+    },
+    {
+      "site": "MAIN",
+      "building_id": "034",
+      "floor": "A",
+      "inventory_rooms": 66,
+      "matched_default_or_RMNO": 64
+    },
+    {
+      "site": "MAIN",
+      "building_id": "034",
+      "floor": "AM",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 5
+    },
+    {
+      "site": "MAIN",
+      "building_id": "036",
+      "floor": "1",
+      "inventory_rooms": 24,
+      "matched_default_or_RMNO": 22
+    },
+    {
+      "site": "MAIN",
+      "building_id": "037",
+      "floor": "1",
+      "inventory_rooms": 45,
+      "matched_default_or_RMNO": 43
+    },
+    {
+      "site": "MAIN",
+      "building_id": "037",
+      "floor": "2",
+      "inventory_rooms": 56,
+      "matched_default_or_RMNO": 55
+    },
+    {
+      "site": "MAIN",
+      "building_id": "037",
+      "floor": "3",
+      "inventory_rooms": 55,
+      "matched_default_or_RMNO": 53
+    },
+    {
+      "site": "MAIN",
+      "building_id": "037",
+      "floor": "4",
+      "inventory_rooms": 47,
+      "matched_default_or_RMNO": 45
+    },
+    {
+      "site": "MAIN",
+      "building_id": "037",
+      "floor": "5",
+      "inventory_rooms": 49,
+      "matched_default_or_RMNO": 47
+    },
+    {
+      "site": "MAIN",
+      "building_id": "037",
+      "floor": "A",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 4
+    },
+    {
+      "site": "MAIN",
+      "building_id": "038",
+      "floor": "1",
+      "inventory_rooms": 53,
+      "matched_default_or_RMNO": 51
+    },
+    {
+      "site": "MAIN",
+      "building_id": "038",
+      "floor": "2",
+      "inventory_rooms": 50,
+      "matched_default_or_RMNO": 48
+    },
+    {
+      "site": "MAIN",
+      "building_id": "038",
+      "floor": "3",
+      "inventory_rooms": 54,
+      "matched_default_or_RMNO": 52
+    },
+    {
+      "site": "MAIN",
+      "building_id": "038",
+      "floor": "4",
+      "inventory_rooms": 51,
+      "matched_default_or_RMNO": 49
+    },
+    {
+      "site": "MAIN",
+      "building_id": "040",
+      "floor": "1",
+      "inventory_rooms": 30,
+      "matched_default_or_RMNO": 29
+    },
+    {
+      "site": "MAIN",
+      "building_id": "040",
+      "floor": "2",
+      "inventory_rooms": 61,
+      "matched_default_or_RMNO": 59
+    },
+    {
+      "site": "MAIN",
+      "building_id": "040",
+      "floor": "3",
+      "inventory_rooms": 55,
+      "matched_default_or_RMNO": 53
+    },
+    {
+      "site": "MAIN",
+      "building_id": "040",
+      "floor": "3M",
+      "inventory_rooms": 5,
+      "matched_default_or_RMNO": 3
+    },
+    {
+      "site": "MAIN",
+      "building_id": "043",
+      "floor": "1",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN",
+      "building_id": "043",
+      "floor": "2",
+      "inventory_rooms": 8,
+      "matched_default_or_RMNO": 7
+    },
+    {
+      "site": "MAIN",
+      "building_id": "043",
+      "floor": "3",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 5
+    },
+    {
+      "site": "MAIN",
+      "building_id": "043",
+      "floor": "LL",
+      "inventory_rooms": 36,
+      "matched_default_or_RMNO": 35
+    },
+    {
+      "site": "MAIN",
+      "building_id": "049",
+      "floor": "3",
+      "inventory_rooms": 77,
+      "matched_default_or_RMNO": 75
+    },
+    {
+      "site": "MAIN",
+      "building_id": "049",
+      "floor": "4",
+      "inventory_rooms": 114,
+      "matched_default_or_RMNO": 112
+    },
+    {
+      "site": "MAIN",
+      "building_id": "049",
+      "floor": "5",
+      "inventory_rooms": 53,
+      "matched_default_or_RMNO": 51
+    },
+    {
+      "site": "MAIN",
+      "building_id": "049",
+      "floor": "6",
+      "inventory_rooms": 65,
+      "matched_default_or_RMNO": 63
+    },
+    {
+      "site": "MAIN",
+      "building_id": "049",
+      "floor": "EV",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 4
+    },
+    {
+      "site": "MAIN",
+      "building_id": "049",
+      "floor": "LL",
+      "inventory_rooms": 24,
+      "matched_default_or_RMNO": 22
+    },
+    {
+      "site": "MAIN",
+      "building_id": "049",
+      "floor": "PH",
+      "inventory_rooms": 9,
+      "matched_default_or_RMNO": 7
+    },
+    {
+      "site": "MAIN",
+      "building_id": "073",
+      "floor": "1",
+      "inventory_rooms": 26,
+      "matched_default_or_RMNO": 24
+    },
+    {
+      "site": "MAIN",
+      "building_id": "073",
+      "floor": "2",
+      "inventory_rooms": 42,
+      "matched_default_or_RMNO": 41
+    },
+    {
+      "site": "MAIN",
+      "building_id": "073",
+      "floor": "3",
+      "inventory_rooms": 58,
+      "matched_default_or_RMNO": 57
+    },
+    {
+      "site": "MAIN",
+      "building_id": "073",
+      "floor": "4",
+      "inventory_rooms": 31,
+      "matched_default_or_RMNO": 30
+    },
+    {
+      "site": "MAIN",
+      "building_id": "073",
+      "floor": "A",
+      "inventory_rooms": 37,
+      "matched_default_or_RMNO": 35
+    },
+    {
+      "site": "MAIN",
+      "building_id": "073",
+      "floor": "B",
+      "inventory_rooms": 34,
+      "matched_default_or_RMNO": 32
+    },
+    {
+      "site": "MAIN",
+      "building_id": "080",
+      "floor": "1",
+      "inventory_rooms": 165,
+      "matched_default_or_RMNO": 163
+    },
+    {
+      "site": "MAIN",
+      "building_id": "080",
+      "floor": "2",
+      "inventory_rooms": 139,
+      "matched_default_or_RMNO": 137
+    },
+    {
+      "site": "MAIN",
+      "building_id": "080",
+      "floor": "3",
+      "inventory_rooms": 79,
+      "matched_default_or_RMNO": 78
+    },
+    {
+      "site": "MAIN",
+      "building_id": "080",
+      "floor": "LL",
+      "inventory_rooms": 235,
+      "matched_default_or_RMNO": 233
+    },
+    {
+      "site": "MAIN",
+      "building_id": "110",
+      "floor": "1",
+      "inventory_rooms": 26,
+      "matched_default_or_RMNO": 24
+    },
+    {
+      "site": "MAIN",
+      "building_id": "110",
+      "floor": "2",
+      "inventory_rooms": 30,
+      "matched_default_or_RMNO": 28
+    },
+    {
+      "site": "MAIN",
+      "building_id": "110",
+      "floor": "3",
+      "inventory_rooms": 35,
+      "matched_default_or_RMNO": 33
+    },
+    {
+      "site": "MAIN",
+      "building_id": "110",
+      "floor": "4",
+      "inventory_rooms": 82,
+      "matched_default_or_RMNO": 80
+    },
+    {
+      "site": "MAIN",
+      "building_id": "110",
+      "floor": "5",
+      "inventory_rooms": 114,
+      "matched_default_or_RMNO": 112
+    },
+    {
+      "site": "MAIN",
+      "building_id": "110",
+      "floor": "6",
+      "inventory_rooms": 129,
+      "matched_default_or_RMNO": 127
+    },
+    {
+      "site": "MAIN",
+      "building_id": "110",
+      "floor": "7",
+      "inventory_rooms": 140,
+      "matched_default_or_RMNO": 138
+    },
+    {
+      "site": "MAIN",
+      "building_id": "110",
+      "floor": "8",
+      "inventory_rooms": 90,
+      "matched_default_or_RMNO": 88
+    },
+    {
+      "site": "MAIN",
+      "building_id": "110",
+      "floor": "9",
+      "inventory_rooms": 87,
+      "matched_default_or_RMNO": 85
+    },
+    {
+      "site": "MAIN",
+      "building_id": "112",
+      "floor": "1",
+      "inventory_rooms": 161,
+      "matched_default_or_RMNO": 159
+    },
+    {
+      "site": "MAIN",
+      "building_id": "112",
+      "floor": "2",
+      "inventory_rooms": 155,
+      "matched_default_or_RMNO": 153
+    },
+    {
+      "site": "MAIN",
+      "building_id": "112",
+      "floor": "3",
+      "inventory_rooms": 153,
+      "matched_default_or_RMNO": 151
+    },
+    {
+      "site": "MAIN",
+      "building_id": "112",
+      "floor": "4",
+      "inventory_rooms": 167,
+      "matched_default_or_RMNO": 165
+    },
+    {
+      "site": "MAIN",
+      "building_id": "112",
+      "floor": "5",
+      "inventory_rooms": 187,
+      "matched_default_or_RMNO": 185
+    },
+    {
+      "site": "MAIN",
+      "building_id": "112",
+      "floor": "6",
+      "inventory_rooms": 19,
+      "matched_default_or_RMNO": 17
+    },
+    {
+      "site": "MAIN",
+      "building_id": "112",
+      "floor": "A",
+      "inventory_rooms": 35,
+      "matched_default_or_RMNO": 33
+    },
+    {
+      "site": "MAIN",
+      "building_id": "112",
+      "floor": "B",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 10
+    },
+    {
+      "site": "MAIN",
+      "building_id": "112",
+      "floor": "C",
+      "inventory_rooms": 19,
+      "matched_default_or_RMNO": 17
+    },
+    {
+      "site": "MAIN",
+      "building_id": "114",
+      "floor": "1",
+      "inventory_rooms": 36,
+      "matched_default_or_RMNO": 34
+    },
+    {
+      "site": "MAIN",
+      "building_id": "114",
+      "floor": "2",
+      "inventory_rooms": 64,
+      "matched_default_or_RMNO": 62
+    },
+    {
+      "site": "MAIN",
+      "building_id": "114",
+      "floor": "3",
+      "inventory_rooms": 64,
+      "matched_default_or_RMNO": 62
+    },
+    {
+      "site": "MAIN",
+      "building_id": "114",
+      "floor": "4",
+      "inventory_rooms": 67,
+      "matched_default_or_RMNO": 65
+    },
+    {
+      "site": "MAIN",
+      "building_id": "114",
+      "floor": "5",
+      "inventory_rooms": 39,
+      "matched_default_or_RMNO": 37
+    },
+    {
+      "site": "MAIN",
+      "building_id": "114",
+      "floor": "A",
+      "inventory_rooms": 24,
+      "matched_default_or_RMNO": 22
+    },
+    {
+      "site": "MAIN",
+      "building_id": "116",
+      "floor": "1",
+      "inventory_rooms": 23,
+      "matched_default_or_RMNO": 21
+    },
+    {
+      "site": "MAIN",
+      "building_id": "116",
+      "floor": "2",
+      "inventory_rooms": 44,
+      "matched_default_or_RMNO": 42
+    },
+    {
+      "site": "MAIN",
+      "building_id": "116",
+      "floor": "A",
+      "inventory_rooms": 29,
+      "matched_default_or_RMNO": 27
+    },
+    {
+      "site": "MAIN",
+      "building_id": "116",
+      "floor": "B",
+      "inventory_rooms": 22,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN",
+      "building_id": "116",
+      "floor": "C",
+      "inventory_rooms": 28,
+      "matched_default_or_RMNO": 26
+    },
+    {
+      "site": "MAIN",
+      "building_id": "116",
+      "floor": "D",
+      "inventory_rooms": 21,
+      "matched_default_or_RMNO": 19
+    },
+    {
+      "site": "MAIN",
+      "building_id": "139",
+      "floor": "1",
+      "inventory_rooms": 11,
+      "matched_default_or_RMNO": 10
+    },
+    {
+      "site": "MAIN",
+      "building_id": "139",
+      "floor": "2",
+      "inventory_rooms": 7,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "139",
+      "floor": "3",
+      "inventory_rooms": 7,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "139",
+      "floor": "4",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 5
+    },
+    {
+      "site": "MAIN",
+      "building_id": "139",
+      "floor": "5",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 5
+    },
+    {
+      "site": "MAIN",
+      "building_id": "139",
+      "floor": "6",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 5
+    },
+    {
+      "site": "MAIN",
+      "building_id": "139",
+      "floor": "7",
+      "inventory_rooms": 7,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "139",
+      "floor": "B",
+      "inventory_rooms": 8,
+      "matched_default_or_RMNO": 7
+    },
+    {
+      "site": "MAIN",
+      "building_id": "140",
+      "floor": "1",
+      "inventory_rooms": 65,
+      "matched_default_or_RMNO": 0
+    },
+    {
+      "site": "MAIN",
+      "building_id": "140",
+      "floor": "2",
+      "inventory_rooms": 79,
+      "matched_default_or_RMNO": 77
+    },
+    {
+      "site": "MAIN",
+      "building_id": "140",
+      "floor": "3",
+      "inventory_rooms": 91,
+      "matched_default_or_RMNO": 89
+    },
+    {
+      "site": "MAIN",
+      "building_id": "140",
+      "floor": "4",
+      "inventory_rooms": 55,
+      "matched_default_or_RMNO": 53
+    },
+    {
+      "site": "MAIN",
+      "building_id": "140",
+      "floor": "5",
+      "inventory_rooms": 8,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "140",
+      "floor": "A",
+      "inventory_rooms": 37,
+      "matched_default_or_RMNO": 35
+    },
+    {
+      "site": "MAIN",
+      "building_id": "141",
+      "floor": "2",
+      "inventory_rooms": 28,
+      "matched_default_or_RMNO": 26
+    },
+    {
+      "site": "MAIN",
+      "building_id": "141",
+      "floor": "3",
+      "inventory_rooms": 17,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "MAIN",
+      "building_id": "144",
+      "floor": "1",
+      "inventory_rooms": 49,
+      "matched_default_or_RMNO": 47
+    },
+    {
+      "site": "MAIN",
+      "building_id": "144",
+      "floor": "2",
+      "inventory_rooms": 22,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN",
+      "building_id": "144",
+      "floor": "3",
+      "inventory_rooms": 17,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "MAIN",
+      "building_id": "190",
+      "floor": "1",
+      "inventory_rooms": 9,
+      "matched_default_or_RMNO": 8
+    },
+    {
+      "site": "MAIN",
+      "building_id": "190",
+      "floor": "2",
+      "inventory_rooms": 8,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "195",
+      "floor": "1",
+      "inventory_rooms": 60,
+      "matched_default_or_RMNO": 59
+    },
+    {
+      "site": "MAIN",
+      "building_id": "195",
+      "floor": "2",
+      "inventory_rooms": 88,
+      "matched_default_or_RMNO": 87
+    },
+    {
+      "site": "MAIN",
+      "building_id": "195",
+      "floor": "3",
+      "inventory_rooms": 109,
+      "matched_default_or_RMNO": 108
+    },
+    {
+      "site": "MAIN",
+      "building_id": "195",
+      "floor": "3M",
+      "inventory_rooms": 2,
+      "matched_default_or_RMNO": 1
+    },
+    {
+      "site": "MAIN",
+      "building_id": "195",
+      "floor": "A",
+      "inventory_rooms": 41,
+      "matched_default_or_RMNO": 40
+    },
+    {
+      "site": "MAIN",
+      "building_id": "197",
+      "floor": "1",
+      "inventory_rooms": 4,
+      "matched_default_or_RMNO": 2
+    },
+    {
+      "site": "MAIN",
+      "building_id": "225",
+      "floor": "1",
+      "inventory_rooms": 56,
+      "matched_default_or_RMNO": 55
+    },
+    {
+      "site": "MAIN",
+      "building_id": "225",
+      "floor": "2",
+      "inventory_rooms": 21,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN",
+      "building_id": "225",
+      "floor": "A",
+      "inventory_rooms": 25,
+      "matched_default_or_RMNO": 24
+    },
+    {
+      "site": "MAIN",
+      "building_id": "225",
+      "floor": "B",
+      "inventory_rooms": 4,
+      "matched_default_or_RMNO": 3
+    },
+    {
+      "site": "MAIN",
+      "building_id": "226",
+      "floor": "1",
+      "inventory_rooms": 17,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "MAIN",
+      "building_id": "226",
+      "floor": "2",
+      "inventory_rooms": 30,
+      "matched_default_or_RMNO": 28
+    },
+    {
+      "site": "MAIN",
+      "building_id": "226",
+      "floor": "3",
+      "inventory_rooms": 25,
+      "matched_default_or_RMNO": 23
+    },
+    {
+      "site": "MAIN",
+      "building_id": "227",
+      "floor": "1",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 14
+    },
+    {
+      "site": "MAIN",
+      "building_id": "236",
+      "floor": "2",
+      "inventory_rooms": 21,
+      "matched_default_or_RMNO": 19
+    },
+    {
+      "site": "MAIN",
+      "building_id": "236",
+      "floor": "3",
+      "inventory_rooms": 18,
+      "matched_default_or_RMNO": 16
+    },
+    {
+      "site": "MAIN",
+      "building_id": "238",
+      "floor": "1",
+      "inventory_rooms": 10,
+      "matched_default_or_RMNO": 0
+    },
+    {
+      "site": "MAIN",
+      "building_id": "238",
+      "floor": "2",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 4
+    },
+    {
+      "site": "MAIN",
+      "building_id": "252",
+      "floor": "1",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "MAIN",
+      "building_id": "252",
+      "floor": "2",
+      "inventory_rooms": 19,
+      "matched_default_or_RMNO": 17
+    },
+    {
+      "site": "MAIN",
+      "building_id": "252",
+      "floor": "3",
+      "inventory_rooms": 10,
+      "matched_default_or_RMNO": 8
+    },
+    {
+      "site": "MAIN",
+      "building_id": "252",
+      "floor": "B",
+      "inventory_rooms": 14,
+      "matched_default_or_RMNO": 12
+    },
+    {
+      "site": "MAIN",
+      "building_id": "256",
+      "floor": "1",
+      "inventory_rooms": 27,
+      "matched_default_or_RMNO": 26
+    },
+    {
+      "site": "MAIN",
+      "building_id": "256",
+      "floor": "2",
+      "inventory_rooms": 24,
+      "matched_default_or_RMNO": 23
+    },
+    {
+      "site": "MAIN",
+      "building_id": "256",
+      "floor": "3",
+      "inventory_rooms": 32,
+      "matched_default_or_RMNO": 31
+    },
+    {
+      "site": "MAIN",
+      "building_id": "256",
+      "floor": "A",
+      "inventory_rooms": 40,
+      "matched_default_or_RMNO": 39
+    },
+    {
+      "site": "MAIN",
+      "building_id": "272",
+      "floor": "1",
+      "inventory_rooms": 8,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "272",
+      "floor": "2",
+      "inventory_rooms": 10,
+      "matched_default_or_RMNO": 8
+    },
+    {
+      "site": "MAIN",
+      "building_id": "272",
+      "floor": "3",
+      "inventory_rooms": 7,
+      "matched_default_or_RMNO": 6
+    },
+    {
+      "site": "MAIN",
+      "building_id": "280",
+      "floor": "2",
+      "inventory_rooms": 185,
+      "matched_default_or_RMNO": 183
+    },
+    {
+      "site": "MAIN",
+      "building_id": "280",
+      "floor": "3",
+      "inventory_rooms": 141,
+      "matched_default_or_RMNO": 139
+    },
+    {
+      "site": "MAIN",
+      "building_id": "280",
+      "floor": "4",
+      "inventory_rooms": 115,
+      "matched_default_or_RMNO": 113
+    },
+    {
+      "site": "MAIN",
+      "building_id": "280",
+      "floor": "G1",
+      "inventory_rooms": 19,
+      "matched_default_or_RMNO": 17
+    },
+    {
+      "site": "MAIN",
+      "building_id": "280",
+      "floor": "G2",
+      "inventory_rooms": 11,
+      "matched_default_or_RMNO": 9
+    },
+    {
+      "site": "MAIN",
+      "building_id": "280",
+      "floor": "G3",
+      "inventory_rooms": 11,
+      "matched_default_or_RMNO": 9
+    },
+    {
+      "site": "MAIN",
+      "building_id": "280",
+      "floor": "G4",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "MAIN",
+      "building_id": "280",
+      "floor": "L",
+      "inventory_rooms": 112,
+      "matched_default_or_RMNO": 110
+    },
+    {
+      "site": "MAIN",
+      "building_id": "280",
+      "floor": "LL",
+      "inventory_rooms": 89,
+      "matched_default_or_RMNO": 87
+    },
+    {
+      "site": "MAIN",
+      "building_id": "290",
+      "floor": "1",
+      "inventory_rooms": 11,
+      "matched_default_or_RMNO": 9
+    },
+    {
+      "site": "MAIN",
+      "building_id": "290",
+      "floor": "2",
+      "inventory_rooms": 11,
+      "matched_default_or_RMNO": 9
+    },
+    {
+      "site": "MAIN",
+      "building_id": "290",
+      "floor": "3",
+      "inventory_rooms": 10,
+      "matched_default_or_RMNO": 8
+    },
+    {
+      "site": "MAIN",
+      "building_id": "290",
+      "floor": "B",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 4
+    },
+    {
+      "site": "MAIN",
+      "building_id": "303",
+      "floor": "1",
+      "inventory_rooms": 100,
+      "matched_default_or_RMNO": 98
+    },
+    {
+      "site": "MAIN",
+      "building_id": "303",
+      "floor": "2",
+      "inventory_rooms": 107,
+      "matched_default_or_RMNO": 105
+    },
+    {
+      "site": "MAIN",
+      "building_id": "303",
+      "floor": "3",
+      "inventory_rooms": 91,
+      "matched_default_or_RMNO": 89
+    },
+    {
+      "site": "MAIN",
+      "building_id": "303",
+      "floor": "4",
+      "inventory_rooms": 59,
+      "matched_default_or_RMNO": 57
+    },
+    {
+      "site": "MAIN",
+      "building_id": "303",
+      "floor": "5R",
+      "inventory_rooms": 7,
+      "matched_default_or_RMNO": 5
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "050",
+      "floor": "1",
+      "inventory_rooms": 100,
+      "matched_default_or_RMNO": 99
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "050",
+      "floor": "2",
+      "inventory_rooms": 117,
+      "matched_default_or_RMNO": 116
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "050",
+      "floor": "3",
+      "inventory_rooms": 187,
+      "matched_default_or_RMNO": 186
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "050",
+      "floor": "A",
+      "inventory_rooms": 92,
+      "matched_default_or_RMNO": 91
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "051",
+      "floor": "1",
+      "inventory_rooms": 88,
+      "matched_default_or_RMNO": 87
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "051",
+      "floor": "2",
+      "inventory_rooms": 164,
+      "matched_default_or_RMNO": 154
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "051",
+      "floor": "3",
+      "inventory_rooms": 165,
+      "matched_default_or_RMNO": 156
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "051",
+      "floor": "4",
+      "inventory_rooms": 164,
+      "matched_default_or_RMNO": 154
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "051",
+      "floor": "5",
+      "inventory_rooms": 162,
+      "matched_default_or_RMNO": 153
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "051",
+      "floor": "6",
+      "inventory_rooms": 154,
+      "matched_default_or_RMNO": 153
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "051",
+      "floor": "7",
+      "inventory_rooms": 81,
+      "matched_default_or_RMNO": 80
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "051",
+      "floor": "A",
+      "inventory_rooms": 154,
+      "matched_default_or_RMNO": 153
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "051",
+      "floor": "B",
+      "inventory_rooms": 20,
+      "matched_default_or_RMNO": 18
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "052",
+      "floor": "1",
+      "inventory_rooms": 56,
+      "matched_default_or_RMNO": 55
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "052",
+      "floor": "2",
+      "inventory_rooms": 54,
+      "matched_default_or_RMNO": 53
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "052",
+      "floor": "3",
+      "inventory_rooms": 88,
+      "matched_default_or_RMNO": 87
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "052",
+      "floor": "4",
+      "inventory_rooms": 88,
+      "matched_default_or_RMNO": 87
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "052",
+      "floor": "5",
+      "inventory_rooms": 87,
+      "matched_default_or_RMNO": 86
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "052",
+      "floor": "6",
+      "inventory_rooms": 88,
+      "matched_default_or_RMNO": 87
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "052",
+      "floor": "7",
+      "inventory_rooms": 88,
+      "matched_default_or_RMNO": 87
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "052",
+      "floor": "8",
+      "inventory_rooms": 3,
+      "matched_default_or_RMNO": 2
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "052",
+      "floor": "8M",
+      "inventory_rooms": 3,
+      "matched_default_or_RMNO": 2
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "052",
+      "floor": "A",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "053",
+      "floor": "1",
+      "inventory_rooms": 38,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "053",
+      "floor": "2",
+      "inventory_rooms": 38,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "053",
+      "floor": "3",
+      "inventory_rooms": 38,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "053",
+      "floor": "B",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 14
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "054",
+      "floor": "1",
+      "inventory_rooms": 53,
+      "matched_default_or_RMNO": 51
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "054",
+      "floor": "2",
+      "inventory_rooms": 52,
+      "matched_default_or_RMNO": 50
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "054",
+      "floor": "3",
+      "inventory_rooms": 52,
+      "matched_default_or_RMNO": 50
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "054",
+      "floor": "A",
+      "inventory_rooms": 38,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "055",
+      "floor": "1",
+      "inventory_rooms": 26,
+      "matched_default_or_RMNO": 24
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "055",
+      "floor": "2",
+      "inventory_rooms": 25,
+      "matched_default_or_RMNO": 24
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "055",
+      "floor": "3",
+      "inventory_rooms": 26,
+      "matched_default_or_RMNO": 24
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "055",
+      "floor": "A",
+      "inventory_rooms": 20,
+      "matched_default_or_RMNO": 18
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "056",
+      "floor": "1",
+      "inventory_rooms": 47,
+      "matched_default_or_RMNO": 46
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "056",
+      "floor": "2",
+      "inventory_rooms": 47,
+      "matched_default_or_RMNO": 46
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "056",
+      "floor": "3",
+      "inventory_rooms": 48,
+      "matched_default_or_RMNO": 46
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "056",
+      "floor": "A",
+      "inventory_rooms": 21,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "057",
+      "floor": "1",
+      "inventory_rooms": 50,
+      "matched_default_or_RMNO": 48
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "057",
+      "floor": "2",
+      "inventory_rooms": 50,
+      "matched_default_or_RMNO": 48
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "057",
+      "floor": "3",
+      "inventory_rooms": 50,
+      "matched_default_or_RMNO": 48
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "057",
+      "floor": "G",
+      "inventory_rooms": 34,
+      "matched_default_or_RMNO": 33
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "058",
+      "floor": "1",
+      "inventory_rooms": 38,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "058",
+      "floor": "2",
+      "inventory_rooms": 38,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "058",
+      "floor": "3",
+      "inventory_rooms": 38,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "058",
+      "floor": "B",
+      "inventory_rooms": 17,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "059",
+      "floor": "1",
+      "inventory_rooms": 13,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "059",
+      "floor": "2",
+      "inventory_rooms": 13,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "059",
+      "floor": "3",
+      "inventory_rooms": 9,
+      "matched_default_or_RMNO": 7
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "059",
+      "floor": "A",
+      "inventory_rooms": 7,
+      "matched_default_or_RMNO": 5
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "062",
+      "floor": "1",
+      "inventory_rooms": 55,
+      "matched_default_or_RMNO": 53
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "062",
+      "floor": "2",
+      "inventory_rooms": 46,
+      "matched_default_or_RMNO": 44
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "062",
+      "floor": "3",
+      "inventory_rooms": 46,
+      "matched_default_or_RMNO": 44
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "062",
+      "floor": "A",
+      "inventory_rooms": 79,
+      "matched_default_or_RMNO": 77
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "062",
+      "floor": "B",
+      "inventory_rooms": 35,
+      "matched_default_or_RMNO": 33
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "063",
+      "floor": "1",
+      "inventory_rooms": 29,
+      "matched_default_or_RMNO": 27
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "063",
+      "floor": "2",
+      "inventory_rooms": 41,
+      "matched_default_or_RMNO": 39
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "063",
+      "floor": "3",
+      "inventory_rooms": 39,
+      "matched_default_or_RMNO": 37
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "063",
+      "floor": "A",
+      "inventory_rooms": 38,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "064",
+      "floor": "1",
+      "inventory_rooms": 21,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "064",
+      "floor": "2",
+      "inventory_rooms": 37,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "064",
+      "floor": "A",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "065",
+      "floor": "1",
+      "inventory_rooms": 21,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "065",
+      "floor": "2",
+      "inventory_rooms": 37,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "065",
+      "floor": "A",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "066",
+      "floor": "1",
+      "inventory_rooms": 21,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "066",
+      "floor": "2",
+      "inventory_rooms": 37,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "066",
+      "floor": "A",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "067",
+      "floor": "1",
+      "inventory_rooms": 11,
+      "matched_default_or_RMNO": 10
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "067",
+      "floor": "2",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 10
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "067",
+      "floor": "A",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 4
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "068",
+      "floor": "1",
+      "inventory_rooms": 32,
+      "matched_default_or_RMNO": 30
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "068",
+      "floor": "2",
+      "inventory_rooms": 52,
+      "matched_default_or_RMNO": 50
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "069",
+      "floor": "1",
+      "inventory_rooms": 14,
+      "matched_default_or_RMNO": 12
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "069",
+      "floor": "2",
+      "inventory_rooms": 22,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "069",
+      "floor": "3",
+      "inventory_rooms": 25,
+      "matched_default_or_RMNO": 23
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "070",
+      "floor": "1",
+      "inventory_rooms": 6,
+      "matched_default_or_RMNO": 5
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "070",
+      "floor": "2",
+      "inventory_rooms": 46,
+      "matched_default_or_RMNO": 45
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "070",
+      "floor": "3",
+      "inventory_rooms": 46,
+      "matched_default_or_RMNO": 45
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "070",
+      "floor": "A",
+      "inventory_rooms": 30,
+      "matched_default_or_RMNO": 29
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "070",
+      "floor": "M",
+      "inventory_rooms": 10,
+      "matched_default_or_RMNO": 9
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "072",
+      "floor": "1",
+      "inventory_rooms": 73,
+      "matched_default_or_RMNO": 68
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "072",
+      "floor": "2",
+      "inventory_rooms": 85,
+      "matched_default_or_RMNO": 80
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "072",
+      "floor": "3",
+      "inventory_rooms": 85,
+      "matched_default_or_RMNO": 80
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "072",
+      "floor": "4",
+      "inventory_rooms": 84,
+      "matched_default_or_RMNO": 79
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "072",
+      "floor": "5",
+      "inventory_rooms": 85,
+      "matched_default_or_RMNO": 80
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "072",
+      "floor": "6",
+      "inventory_rooms": 83,
+      "matched_default_or_RMNO": 80
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "072",
+      "floor": "A",
+      "inventory_rooms": 26,
+      "matched_default_or_RMNO": 24
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "072",
+      "floor": "AM",
+      "inventory_rooms": 7,
+      "matched_default_or_RMNO": 4
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "072",
+      "floor": "R",
+      "inventory_rooms": 5,
+      "matched_default_or_RMNO": 3
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "081",
+      "floor": "1",
+      "inventory_rooms": 46,
+      "matched_default_or_RMNO": 45
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "081",
+      "floor": "2",
+      "inventory_rooms": 132,
+      "matched_default_or_RMNO": 131
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "081",
+      "floor": "3",
+      "inventory_rooms": 131,
+      "matched_default_or_RMNO": 130
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "081",
+      "floor": "4",
+      "inventory_rooms": 157,
+      "matched_default_or_RMNO": 156
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "081",
+      "floor": "5",
+      "inventory_rooms": 130,
+      "matched_default_or_RMNO": 129
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "081",
+      "floor": "A",
+      "inventory_rooms": 56,
+      "matched_default_or_RMNO": 56
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "082",
+      "floor": "1",
+      "inventory_rooms": 53,
+      "matched_default_or_RMNO": 51
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "082",
+      "floor": "2",
+      "inventory_rooms": 99,
+      "matched_default_or_RMNO": 97
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "082",
+      "floor": "3",
+      "inventory_rooms": 112,
+      "matched_default_or_RMNO": 110
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "082",
+      "floor": "4",
+      "inventory_rooms": 110,
+      "matched_default_or_RMNO": 108
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "082",
+      "floor": "5",
+      "inventory_rooms": 88,
+      "matched_default_or_RMNO": 86
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "082",
+      "floor": "6",
+      "inventory_rooms": 5,
+      "matched_default_or_RMNO": 3
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "082",
+      "floor": "A",
+      "inventory_rooms": 34,
+      "matched_default_or_RMNO": 32
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "083",
+      "floor": "1",
+      "inventory_rooms": 14,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "083",
+      "floor": "2",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 14
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "083",
+      "floor": "3",
+      "inventory_rooms": 17,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "083",
+      "floor": "A",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "084",
+      "floor": "1",
+      "inventory_rooms": 14,
+      "matched_default_or_RMNO": 12
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "084",
+      "floor": "2",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 14
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "084",
+      "floor": "3",
+      "inventory_rooms": 19,
+      "matched_default_or_RMNO": 17
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "084",
+      "floor": "A",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "085",
+      "floor": "1",
+      "inventory_rooms": 13,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "085",
+      "floor": "2",
+      "inventory_rooms": 14,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "085",
+      "floor": "3",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "085",
+      "floor": "A",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "086",
+      "floor": "1",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 14
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "086",
+      "floor": "2",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "086",
+      "floor": "3",
+      "inventory_rooms": 17,
+      "matched_default_or_RMNO": 16
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "086",
+      "floor": "A",
+      "inventory_rooms": 17,
+      "matched_default_or_RMNO": 16
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "087",
+      "floor": "1",
+      "inventory_rooms": 14,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "087",
+      "floor": "2",
+      "inventory_rooms": 14,
+      "matched_default_or_RMNO": 14
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "087",
+      "floor": "3",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 14
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "087",
+      "floor": "A",
+      "inventory_rooms": 14,
+      "matched_default_or_RMNO": 12
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "088",
+      "floor": "1",
+      "inventory_rooms": 13,
+      "matched_default_or_RMNO": 10
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "088",
+      "floor": "2",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 14
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "088",
+      "floor": "3",
+      "inventory_rooms": 18,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "088",
+      "floor": "A",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "089",
+      "floor": "1",
+      "inventory_rooms": 10,
+      "matched_default_or_RMNO": 9
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "089",
+      "floor": "2",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 14
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "089",
+      "floor": "3",
+      "inventory_rooms": 14,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "089",
+      "floor": "B",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "090",
+      "floor": "1",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "090",
+      "floor": "2",
+      "inventory_rooms": 17,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "090",
+      "floor": "3",
+      "inventory_rooms": 18,
+      "matched_default_or_RMNO": 16
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "090",
+      "floor": "B",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "091",
+      "floor": "1",
+      "inventory_rooms": 19,
+      "matched_default_or_RMNO": 18
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "091",
+      "floor": "2",
+      "inventory_rooms": 20,
+      "matched_default_or_RMNO": 19
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "091",
+      "floor": "3",
+      "inventory_rooms": 21,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "092",
+      "floor": "1",
+      "inventory_rooms": 19,
+      "matched_default_or_RMNO": 18
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "092",
+      "floor": "2",
+      "inventory_rooms": 17,
+      "matched_default_or_RMNO": 16
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "092",
+      "floor": "3",
+      "inventory_rooms": 18,
+      "matched_default_or_RMNO": 17
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "093",
+      "floor": "1",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "093",
+      "floor": "2",
+      "inventory_rooms": 21,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "093",
+      "floor": "3",
+      "inventory_rooms": 21,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "094",
+      "floor": "1",
+      "inventory_rooms": 12,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "094",
+      "floor": "2",
+      "inventory_rooms": 19,
+      "matched_default_or_RMNO": 18
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "094",
+      "floor": "3",
+      "inventory_rooms": 20,
+      "matched_default_or_RMNO": 19
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "095",
+      "floor": "1",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "096",
+      "floor": "1",
+      "inventory_rooms": 50,
+      "matched_default_or_RMNO": 49
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "096",
+      "floor": "2",
+      "inventory_rooms": 68,
+      "matched_default_or_RMNO": 67
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "096",
+      "floor": "3",
+      "inventory_rooms": 68,
+      "matched_default_or_RMNO": 67
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "096",
+      "floor": "4",
+      "inventory_rooms": 68,
+      "matched_default_or_RMNO": 67
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "096",
+      "floor": "5",
+      "inventory_rooms": 68,
+      "matched_default_or_RMNO": 67
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "096",
+      "floor": "B",
+      "inventory_rooms": 31,
+      "matched_default_or_RMNO": 30
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "097",
+      "floor": "1",
+      "inventory_rooms": 37,
+      "matched_default_or_RMNO": 35
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "097",
+      "floor": "2",
+      "inventory_rooms": 76,
+      "matched_default_or_RMNO": 74
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "097",
+      "floor": "3",
+      "inventory_rooms": 83,
+      "matched_default_or_RMNO": 81
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "097",
+      "floor": "4",
+      "inventory_rooms": 89,
+      "matched_default_or_RMNO": 87
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "097",
+      "floor": "5",
+      "inventory_rooms": 83,
+      "matched_default_or_RMNO": 81
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "097",
+      "floor": "A",
+      "inventory_rooms": 22,
+      "matched_default_or_RMNO": 20
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "097",
+      "floor": "M",
+      "inventory_rooms": 23,
+      "matched_default_or_RMNO": 21
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "118",
+      "floor": "1",
+      "inventory_rooms": 38,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "118",
+      "floor": "2",
+      "inventory_rooms": 197,
+      "matched_default_or_RMNO": 195
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "118",
+      "floor": "3",
+      "inventory_rooms": 189,
+      "matched_default_or_RMNO": 183
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "118",
+      "floor": "4",
+      "inventory_rooms": 179,
+      "matched_default_or_RMNO": 177
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "118",
+      "floor": "5",
+      "inventory_rooms": 9,
+      "matched_default_or_RMNO": 7
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "209",
+      "floor": "1",
+      "inventory_rooms": 83,
+      "matched_default_or_RMNO": 81
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "258",
+      "floor": "1",
+      "inventory_rooms": 20,
+      "matched_default_or_RMNO": 18
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "258",
+      "floor": "2",
+      "inventory_rooms": 19,
+      "matched_default_or_RMNO": 17
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "258",
+      "floor": "3",
+      "inventory_rooms": 15,
+      "matched_default_or_RMNO": 13
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "258",
+      "floor": "B",
+      "inventory_rooms": 13,
+      "matched_default_or_RMNO": 11
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "273",
+      "floor": "1",
+      "inventory_rooms": 33,
+      "matched_default_or_RMNO": 31
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "273",
+      "floor": "2",
+      "inventory_rooms": 38,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "273",
+      "floor": "3",
+      "inventory_rooms": 38,
+      "matched_default_or_RMNO": 36
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "273",
+      "floor": "B",
+      "inventory_rooms": 16,
+      "matched_default_or_RMNO": 14
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "289",
+      "floor": "1",
+      "inventory_rooms": 86,
+      "matched_default_or_RMNO": 84
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "289",
+      "floor": "2",
+      "inventory_rooms": 85,
+      "matched_default_or_RMNO": 83
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "289",
+      "floor": "3",
+      "inventory_rooms": 84,
+      "matched_default_or_RMNO": 82
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "289",
+      "floor": "4",
+      "inventory_rooms": 88,
+      "matched_default_or_RMNO": 86
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "289",
+      "floor": "5",
+      "inventory_rooms": 84,
+      "matched_default_or_RMNO": 82
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "289",
+      "floor": "6",
+      "inventory_rooms": 86,
+      "matched_default_or_RMNO": 84
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "289",
+      "floor": "A",
+      "inventory_rooms": 32,
+      "matched_default_or_RMNO": 30
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "292",
+      "floor": "1",
+      "inventory_rooms": 32,
+      "matched_default_or_RMNO": 30
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "292",
+      "floor": "2",
+      "inventory_rooms": 31,
+      "matched_default_or_RMNO": 29
+    },
+    {
+      "site": "MAIN-RES",
+      "building_id": "292",
+      "floor": "A",
+      "inventory_rooms": 4,
+      "matched_default_or_RMNO": 2
+    },
+    {
+      "site": "PGH",
+      "building_id": "032",
+      "floor": "1",
+      "inventory_rooms": 84,
+      "matched_default_or_RMNO": 83
+    },
+    {
+      "site": "PGH",
+      "building_id": "032",
+      "floor": "1M",
+      "inventory_rooms": 9,
+      "matched_default_or_RMNO": 7
+    },
+    {
+      "site": "PGH",
+      "building_id": "032",
+      "floor": "2",
+      "inventory_rooms": 48,
+      "matched_default_or_RMNO": 47
+    },
+    {
+      "site": "PGH",
+      "building_id": "041",
+      "floor": "1",
+      "inventory_rooms": 41,
+      "matched_default_or_RMNO": 39
+    },
+    {
+      "site": "PGH",
+      "building_id": "041",
+      "floor": "2",
+      "inventory_rooms": 65,
+      "matched_default_or_RMNO": 65
+    },
+    {
+      "site": "PGH",
+      "building_id": "041",
+      "floor": "3",
+      "inventory_rooms": 77,
+      "matched_default_or_RMNO": 75
+    },
+    {
+      "site": "PGH",
+      "building_id": "041",
+      "floor": "4",
+      "inventory_rooms": 76,
+      "matched_default_or_RMNO": 76
+    },
+    {
+      "site": "PGH",
+      "building_id": "041",
+      "floor": "5",
+      "inventory_rooms": 56,
+      "matched_default_or_RMNO": 54
+    },
+    {
+      "site": "PGH",
+      "building_id": "041",
+      "floor": "6",
+      "inventory_rooms": 5,
+      "matched_default_or_RMNO": 5
+    },
+    {
+      "site": "PGH",
+      "building_id": "168",
+      "floor": "11",
+      "inventory_rooms": 56,
+      "matched_default_or_RMNO": 54
+    },
+    {
+      "site": "PGH",
+      "building_id": "168",
+      "floor": "14",
+      "inventory_rooms": 129,
+      "matched_default_or_RMNO": 127
+    },
+    {
+      "site": "PGH",
+      "building_id": "187",
+      "floor": "1",
+      "inventory_rooms": 159,
+      "matched_default_or_RMNO": 159
+    },
+    {
+      "site": "PGH",
+      "building_id": "193",
+      "floor": "1",
+      "inventory_rooms": 82,
+      "matched_default_or_RMNO": 81
+    },
+    {
+      "site": "PGH",
+      "building_id": "193",
+      "floor": "1M",
+      "inventory_rooms": 2,
+      "matched_default_or_RMNO": 1
+    },
+    {
+      "site": "PGH",
+      "building_id": "193",
+      "floor": "2",
+      "inventory_rooms": 66,
+      "matched_default_or_RMNO": 65
+    },
+    {
+      "site": "PGH",
+      "building_id": "193",
+      "floor": "A",
+      "inventory_rooms": 4,
+      "matched_default_or_RMNO": 3
+    },
+    {
+      "site": "PGH",
+      "building_id": "193",
+      "floor": "M",
+      "inventory_rooms": 24,
+      "matched_default_or_RMNO": 23
+    },
+    {
+      "site": "PGH",
+      "building_id": "198",
+      "floor": "4",
+      "inventory_rooms": 112,
+      "matched_default_or_RMNO": 110
+    },
+    {
+      "site": "PGH",
+      "building_id": "286",
+      "floor": "1",
+      "inventory_rooms": 34,
+      "matched_default_or_RMNO": 33
+    },
+    {
+      "site": "PGH",
+      "building_id": "286",
+      "floor": "2",
+      "inventory_rooms": 66,
+      "matched_default_or_RMNO": 65
+    },
+    {
+      "site": "PGH",
+      "building_id": "294",
+      "floor": "1",
+      "inventory_rooms": 34,
+      "matched_default_or_RMNO": 32
+    },
+    {
+      "site": "PGH",
+      "building_id": "301",
+      "floor": "1",
+      "inventory_rooms": 115,
+      "matched_default_or_RMNO": 114
+    },
+    {
+      "site": "PGH",
+      "building_id": "301",
+      "floor": "2",
+      "inventory_rooms": 71,
+      "matched_default_or_RMNO": 69
+    },
+    {
+      "site": "PGH",
+      "building_id": "301",
+      "floor": "3",
+      "inventory_rooms": 17,
+      "matched_default_or_RMNO": 15
+    },
+    {
+      "site": "PGH",
+      "building_id": "301",
+      "floor": "M",
+      "inventory_rooms": 5,
+      "matched_default_or_RMNO": 3
+    }
+  ],
+  "space_use_descriptions": {
+    "Public Rest Room": 539,
+    "Lounge": 267,
+    "Public Corridor": 2827,
+    "Office": 5302,
+    "Conference Room": 452,
+    "Class Laboratory": 244,
+    "Class Laboratory Service": 107,
+    "Utility/Mechanical Space": 3273,
+    "Public Waiting": 8,
+    "Central Storage": 352,
+    "Unit Storage": 103,
+    "Janitor Room": 488,
+    "Research/Nonclass Laboratory": 1004,
+    "Research/Nonclass Laboratory Service": 232,
+    "Office Service": 1133,
+    "Shop": 44,
+    "Inactive Area (CMU DOES NOT USE)": 889,
+    "Office-Workspace": 676,
+    "Central Computer/Telecommunications": 379,
+    "Lounge Service": 54,
+    "Media Production": 21,
+    "Classroom": 322,
+    "Office-Workspace Service": 46,
+    "Meeting Room": 205,
+    "Study Room": 92,
+    "Stairway": 336,
+    "Open Laboratory": 67,
+    "": 651,
+    "Shaft": 837,
+    "Study Room-Computer Cluster": 32,
+    "Study Service": 62,
+    "Merchandising": 28,
+    "Food Facility": 56,
+    "Classroom Service": 142,
+    "Open Stack Study Room": 19,
+    "Central Computer/Telecommunications Service": 41,
+    "Diagnostic Service Laboratory": 27,
+    "Custodial Supply Closet": 31,
+    "Shop Service": 24,
+    "Open Laboratory Service": 25,
+    "Unfinished Area": 48,
+    "Central Supplies": 1,
+    "Conference Room Service": 77,
+    "Exhibition": 14,
+    "Unfinished Area-Open To Below": 150,
+    "Other (All Purpose)": 15,
+    "Other-Lactation Room": 26,
+    "Elevator": 161,
+    "Public Rest Room-Private": 2,
+    "Assembly Service": 83,
+    "Central Storage Service": 9,
+    "Assembly": 29,
+    "Food Facility Service": 78,
+    "Processing Room": 13,
+    "Stack": 17,
+    "Exhibition Service": 19,
+    "Day Care Service": 29,
+    "Meeting Room Service": 12,
+    "Animal Facilities": 18,
+    "Animal Facilities Service": 3,
+    "Hazardous Waste Service": 1,
+    "Utility/Mechanical Space-Electrical Vault": 24,
+    "Toilet/Bath": 469,
+    "Public Rest Room-Lockers": 30,
+    "Loading Dock": 16,
+    "Vehicle Storage": 26,
+    "Loading Dock-Lift": 1,
+    "Research/Nonclass Laboratory-Workspace": 7,
+    "Lobby": 52,
+    "Hazardous Materials Storage": 2,
+    "Day Care": 40,
+    "Recreation": 26,
+    "Armory": 1,
+    "Merchandising Service": 9,
+    "Athletic Facilities Spectator Seating": 15,
+    "Apartment": 1402,
+    "Sleep/Study Service": 1130,
+    "Sleep/Study With Toilet or Bath": 2343,
+    "Staff On-Call Facility Service": 25,
+    "Staff On-Call Facility": 44,
+    "Sleep/Study W/out Toilet or Bath": 1011,
+    "Athletic or Physical Education": 24,
+    "Athletic or Physical Education Service": 68,
+    "Recreation Service": 19,
+    "Public Rest Room-Restricted": 8,
+    "Apartment Service": 111,
+    "Apartment Service-Stairway": 52,
+    "Apt. Service-Kitchen": 272,
+    "Apt. Service-Closet": 432,
+    "Apt. Service-Corridor": 73,
+    "Central Service": 4,
+    "Trash Room": 12,
+    "Media Production Service": 1,
+    "Assembly Service-Media Room": 1,
+    "Alteration or Conversion Area (CMU DOES NOT USE)": 1,
+    "Sleep/Study Service-Closet": 265,
+    "Escalator": 1,
+    "Treatment/Examination Clinic": 31,
+    "Treatment/Examination Clinic Service": 3,
+    "Nurse Station": 1,
+    "Greenhouse": 25,
+    "Recreation-Prayer Room": 2
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "selection": {
+    "buildings": {
+      "FMS-308": "308"
+    },
+    "site": "MAIN-RES",
+    "levels": [
+      "1",
+      "2",
+      "3",
+      "A"
+    ]
+  },
+  "floors": [
+    {
+      "source": {
+        "building": "FMS-308",
+        "fms_id": "308",
+        "level": "1",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=MAIN-RES&bldgcode=308&floorcode=1"
+      },
+      "status": "failed",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS denied access to the selected floor"
+    },
+    {
+      "source": {
+        "building": "FMS-308",
+        "fms_id": "308",
+        "level": "2",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=MAIN-RES&bldgcode=308&floorcode=2"
+      },
+      "status": "failed",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS denied access to the selected floor"
+    },
+    {
+      "source": {
+        "building": "FMS-308",
+        "fms_id": "308",
+        "level": "3",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=MAIN-RES&bldgcode=308&floorcode=3"
+      },
+      "status": "failed",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS denied access to the selected floor"
+    },
+    {
+      "source": {
+        "building": "FMS-308",
+        "fms_id": "308",
+        "level": "A",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=MAIN-RES&bldgcode=308&floorcode=A"
+      },
+      "status": "missing",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS reports no drawing for this floor"
+    }
+  ]
+}

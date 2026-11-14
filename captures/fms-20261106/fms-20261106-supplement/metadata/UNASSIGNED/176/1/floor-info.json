@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "176       1",
+  "floorId": "DAF4A184FC",
+  "ymin": "150.504221206638",
+  "ymax": "1834.78653134262",
+  "xmin": "-82.9174725770863",
+  "xmax": "827.657764279242",
+  "areaUnit": "SF",
+  "svgFile": "4640 lankershim-1-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "false",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

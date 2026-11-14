@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "site": "NY",
+  "discovered_at": "2026-11-06T05:50:35.051615Z",
+  "aliases": {
+    "116": "AN"
+  },
+  "excluded": [],
+  "buildings": [
+    {
+      "fms_id": "302",
+      "name": "Pine 88 (302)",
+      "code": "FMS-302",
+      "workspace": "fms-20261106-ny-fms-302",
+      "status": "captured",
+      "floors": {
+        "captured": 1
+      },
+      "error": null
+    }
+  ]
+}

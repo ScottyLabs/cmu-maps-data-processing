@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "074       1",
+  "floorId": "09BE91F285",
+  "ymin": "-0.128974531183303",
+  "ymax": "2799.118953188",
+  "xmin": "-145.841311157213",
+  "xmax": "1656.23749206736",
+  "areaUnit": "SF",
+  "svgFile": "pennave6543-1-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "false",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

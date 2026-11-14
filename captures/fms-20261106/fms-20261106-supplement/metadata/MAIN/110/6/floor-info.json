@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "110       6",
+  "floorId": "11E735ECB0",
+  "ymin": "-1432.17508422032",
+  "ymax": "3254.81892813271",
+  "xmin": "753.807842801088",
+  "xmax": "3137.85739319035",
+  "areaUnit": "SF",
+  "svgFile": "gates-6-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

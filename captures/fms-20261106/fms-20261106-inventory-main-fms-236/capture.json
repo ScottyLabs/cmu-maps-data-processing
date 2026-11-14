@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "selection": {
+    "buildings": {
+      "FMS-236": "236"
+    },
+    "site": "MAIN",
+    "levels": [
+      "1",
+      "A"
+    ]
+  },
+  "floors": [
+    {
+      "source": {
+        "building": "FMS-236",
+        "fms_id": "236",
+        "level": "1",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=MAIN&bldgcode=236&floorcode=1"
+      },
+      "status": "failed",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS denied access to the selected floor"
+    },
+    {
+      "source": {
+        "building": "FMS-236",
+        "fms_id": "236",
+        "level": "A",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=MAIN&bldgcode=236&floorcode=A"
+      },
+      "status": "failed",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS denied access to the selected floor"
+    }
+  ]
+}

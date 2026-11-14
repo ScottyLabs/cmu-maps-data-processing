@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "302       12",
+  "floorId": "3FC1ACA11C",
+  "ymin": "-66.2163250505086",
+  "ymax": "1254.58062304371",
+  "xmin": "-65.4279148583482",
+  "xmax": "2418.28735250469",
+  "areaUnit": "SF",
+  "svgFile": "pine88-flr12-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

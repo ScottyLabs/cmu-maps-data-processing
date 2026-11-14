@@ -1,0 +1,302 @@
+{
+  "counts": {
+    "buildings": 1,
+    "captured_floors": 6,
+    "edges": 2114,
+    "floors": 5,
+    "nodes": 1155,
+    "pois": 34,
+    "rooms": 145
+  },
+  "limitations": [
+    "ANSYS Hall only: six floors captured, five aligned/generated; D excluded",
+    "145 source pieces are not a verified count of physical rooms",
+    "Indoor graph nodes remain isolated; edges are outdoor only",
+    "FMS room inventory is not yet captured or joined"
+  ],
+  "objects": {
+    "floorplans/all-graph.json": {
+      "sha256": "be7c635c9dacbc7cbb41b209f3aa631a2f0df7694b56dd66c106e37d400b0542",
+      "size": 422923
+    },
+    "floorplans/buildings.json": {
+      "sha256": "0d4fd481a564d61ca57074dc0eab6f4216eb820f4de58f11ae40585a19cbd034",
+      "size": 1819
+    },
+    "floorplans/floorplans.json": {
+      "sha256": "0863b6d7824e11b5c6e357a31b66be629433cd820d23b6a761be488f04ec3018",
+      "size": 211379
+    },
+    "floorplans/osm-pois.json": {
+      "sha256": "249e8095a18dd83f0bac2b38af4f98a16c672ab412f2db82f01d90ffa8bac5be",
+      "size": 5856
+    },
+    "floorplans/placements.json": {
+      "sha256": "f093ce3cec30b06a682c285e53438c62c500f2de8e57f65eedb79268585693be",
+      "size": 879
+    },
+    "workspaces/ansys-v1/capture.json": {
+      "sha256": "f59b59409f5446d7f6b8f4138b60a97c2689845b87dd7f0353441470a062885b",
+      "size": 15341
+    },
+    "workspaces/ansys-v1/generated.json": {
+      "sha256": "cbb9d2af14f9ac43de26b021370fbec859cbab5d3552091f3db26f36bb76cc32",
+      "size": 21162
+    },
+    "workspaces/ansys-v1/generated/e053b4ff24f1b72f1632b09ee9bfea2c95ec0f3ef56c69d9d994fadd8613fb87/floorplans/all-graph.json": {
+      "sha256": "be7c635c9dacbc7cbb41b209f3aa631a2f0df7694b56dd66c106e37d400b0542",
+      "size": 422923
+    },
+    "workspaces/ansys-v1/generated/e053b4ff24f1b72f1632b09ee9bfea2c95ec0f3ef56c69d9d994fadd8613fb87/floorplans/buildings.json": {
+      "sha256": "0d4fd481a564d61ca57074dc0eab6f4216eb820f4de58f11ae40585a19cbd034",
+      "size": 1819
+    },
+    "workspaces/ansys-v1/generated/e053b4ff24f1b72f1632b09ee9bfea2c95ec0f3ef56c69d9d994fadd8613fb87/floorplans/floorplans.json": {
+      "sha256": "0863b6d7824e11b5c6e357a31b66be629433cd820d23b6a761be488f04ec3018",
+      "size": 211379
+    },
+    "workspaces/ansys-v1/generated/e053b4ff24f1b72f1632b09ee9bfea2c95ec0f3ef56c69d9d994fadd8613fb87/floorplans/osm-pois.json": {
+      "sha256": "249e8095a18dd83f0bac2b38af4f98a16c672ab412f2db82f01d90ffa8bac5be",
+      "size": 5856
+    },
+    "workspaces/ansys-v1/generated/e053b4ff24f1b72f1632b09ee9bfea2c95ec0f3ef56c69d9d994fadd8613fb87/floorplans/placements.json": {
+      "sha256": "f093ce3cec30b06a682c285e53438c62c500f2de8e57f65eedb79268585693be",
+      "size": 879
+    },
+    "workspaces/ansys-v1/generated/e053b4ff24f1b72f1632b09ee9bfea2c95ec0f3ef56c69d9d994fadd8613fb87/report.json": {
+      "sha256": "cbb9d2af14f9ac43de26b021370fbec859cbab5d3552091f3db26f36bb76cc32",
+      "size": 21162
+    },
+    "workspaces/ansys-v1/raw/fms/AN/1/default.svg": {
+      "sha256": "4893d872aa465c925f5de96a60b81acabf08f3c2bb656ab6055f3690ca44068e",
+      "size": 22130
+    },
+    "workspaces/ansys-v1/raw/fms/AN/1/layer-A-SPAC-EXTR.svg": {
+      "sha256": "282054a23a7c03f1801459539cc0522ff7e0686c06221faa76f6e11884885238",
+      "size": 587
+    },
+    "workspaces/ansys-v1/raw/fms/AN/1/layer-A-SPAC-IDEN-LEDR.svg": {
+      "sha256": "5778d9ce2ff8f9dbb6940b3a032b3c6d2eb42c8c55b15c679ede5441ff8d4e01",
+      "size": 2929
+    },
+    "workspaces/ansys-v1/raw/fms/AN/1/layer-A-SPAC-IDEN-RMAR.svg": {
+      "sha256": "067eaba7e6eebb4be121e70ccdabb9e0afbd7c6486b7e444775138d5ad1a46da",
+      "size": 1517
+    },
+    "workspaces/ansys-v1/raw/fms/AN/1/layer-A-SPAC-IDEN-RMNO.svg": {
+      "sha256": "644dc2012405816ecf6c83c0f7cea79ae048c39702a2aaba04285f005258a4ba",
+      "size": 2741
+    },
+    "workspaces/ansys-v1/raw/fms/AN/1/layer-A-SPAC-INTR.svg": {
+      "sha256": "abfa527b36c13f7156f6a8ad4bd9eec17b0686b60ce5d4c0407de689ca8e062f",
+      "size": 1372
+    },
+    "workspaces/ansys-v1/raw/fms/AN/1/layer-G-ANNO-NOTE.svg": {
+      "sha256": "41bd324a376d4841ec5940705370817736f55f050ca4ad397ede9cf4770f4ec3",
+      "size": 5577
+    },
+    "workspaces/ansys-v1/raw/fms/AN/1/layer-catalog.json": {
+      "sha256": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+      "size": 22143
+    },
+    "workspaces/ansys-v1/raw/fms/AN/1/svg-info.json": {
+      "sha256": "4a77fd9d49c3e53835d2673abff95d28d4715bcffff08b2a804805deb59ce563",
+      "size": 473
+    },
+    "workspaces/ansys-v1/raw/fms/AN/2/default.svg": {
+      "sha256": "afc1067f1e699155b0e3f8cc68db34d8bfeb9526facc211693b2fc8cd264aa05",
+      "size": 40362
+    },
+    "workspaces/ansys-v1/raw/fms/AN/2/layer-A-SPAC-IDEN-RMAR.svg": {
+      "sha256": "790c40b8ebccac831d002db7bbf4c89b1491084bdaa02a56d475e4e8cd4cd527",
+      "size": 2817
+    },
+    "workspaces/ansys-v1/raw/fms/AN/2/layer-A-SPAC-IDEN-RMNO.svg": {
+      "sha256": "a63380db059ec7846e32007183342c1c059e04598eb2ae3048e65e2843292919",
+      "size": 5139
+    },
+    "workspaces/ansys-v1/raw/fms/AN/2/layer-catalog.json": {
+      "sha256": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+      "size": 22143
+    },
+    "workspaces/ansys-v1/raw/fms/AN/2/svg-info.json": {
+      "sha256": "6e18c4fc8c40e7049f3392f979f0d87eb8b2a679c7ccb8ea4a6bf57d77a939cf",
+      "size": 256
+    },
+    "workspaces/ansys-v1/raw/fms/AN/A/default.svg": {
+      "sha256": "2c588ec18af3fdd66a7d85d5a6d76a33f7977bd17d7a4566b45d408fd7174766",
+      "size": 25215
+    },
+    "workspaces/ansys-v1/raw/fms/AN/A/layer-A-SPAC-EXTR.svg": {
+      "sha256": "45bb12272c83d07a3ca89a45813357f0b7e0c9a057034247af995945bc270359",
+      "size": 640
+    },
+    "workspaces/ansys-v1/raw/fms/AN/A/layer-A-SPAC-IDEN-LEDR.svg": {
+      "sha256": "10f4be79e98c72ffc4f933c66faaa8f0b3ad88b46ee5caf468d976c7f1f99aa7",
+      "size": 3976
+    },
+    "workspaces/ansys-v1/raw/fms/AN/A/layer-A-SPAC-IDEN-RMAR.svg": {
+      "sha256": "2cf05cbaa80822559881ee5803c7cf0513432ab550d73803ec45589ab66d9c7c",
+      "size": 1920
+    },
+    "workspaces/ansys-v1/raw/fms/AN/A/layer-A-SPAC-IDEN-RMNO.svg": {
+      "sha256": "5507753c3dac231ffcae6ba3aac615b125f61d88bf8485f6e5926fafc532ce30",
+      "size": 3493
+    },
+    "workspaces/ansys-v1/raw/fms/AN/A/layer-A-SPAC-INTR.svg": {
+      "sha256": "22f5f047c94658b9c35acfc21f3b6a2cf2cc2d889292fb7e9243fed9fb3dec5a",
+      "size": 861
+    },
+    "workspaces/ansys-v1/raw/fms/AN/A/layer-G-ANNO-NOTE.svg": {
+      "sha256": "23979a78a3f437047e50093aecaaa6d1d0c7329288236442da1df8f6fe13c353",
+      "size": 5404
+    },
+    "workspaces/ansys-v1/raw/fms/AN/A/layer-catalog.json": {
+      "sha256": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+      "size": 22143
+    },
+    "workspaces/ansys-v1/raw/fms/AN/A/svg-info.json": {
+      "sha256": "9c309683d2eeee71c6c588a837ca51afce0717f5f75ab73fc38b368cdf04a318",
+      "size": 413
+    },
+    "workspaces/ansys-v1/raw/fms/AN/B/default.svg": {
+      "sha256": "b840a7e174c64d609637171bfd2cf3a95f8841ddf0f7fa79e4489cbc18ca9d72",
+      "size": 19606
+    },
+    "workspaces/ansys-v1/raw/fms/AN/B/layer-A-SPAC-EXTR.svg": {
+      "sha256": "3132a77543fd9f3f2e90e3d11a7f08fce716dcada33eaf43f8384b5c6269b395",
+      "size": 763
+    },
+    "workspaces/ansys-v1/raw/fms/AN/B/layer-A-SPAC-IDEN-LEDR.svg": {
+      "sha256": "92fd53aa6de0b0d00786821d4caa62ea8b575ea9174632ad454925d07a57c326",
+      "size": 2528
+    },
+    "workspaces/ansys-v1/raw/fms/AN/B/layer-A-SPAC-IDEN-RMAR.svg": {
+      "sha256": "75827131e6f072a885e99cf49e2ba5c602af1b9df8e4fbcfacd5ab984a2c459b",
+      "size": 1447
+    },
+    "workspaces/ansys-v1/raw/fms/AN/B/layer-A-SPAC-IDEN-RMNO.svg": {
+      "sha256": "fc53d9f0dc8e679741174bf0f7875758fd27bfb034ffd1f1a5f0d85db590cf1d",
+      "size": 2620
+    },
+    "workspaces/ansys-v1/raw/fms/AN/B/layer-A-SPAC-INTR.svg": {
+      "sha256": "1fee9798aae4389f70613e9d0cc47a37bd70b344826bfaae401531f32eef31c5",
+      "size": 1412
+    },
+    "workspaces/ansys-v1/raw/fms/AN/B/layer-G-ANNO-NOTE.svg": {
+      "sha256": "db53900e3464708e21ac298c92992eefbfed4525600efdfed11ffad71c60366d",
+      "size": 5161
+    },
+    "workspaces/ansys-v1/raw/fms/AN/B/layer-catalog.json": {
+      "sha256": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+      "size": 22143
+    },
+    "workspaces/ansys-v1/raw/fms/AN/B/svg-info.json": {
+      "sha256": "ebc57404f4cbe15ced1b27c30a95d5241edc00b385cabffb2c70848f5d13a30c",
+      "size": 413
+    },
+    "workspaces/ansys-v1/raw/fms/AN/C/default.svg": {
+      "sha256": "97d5987c96983b212f1c140e4c6d07582c28ca5186fdc742677de70ea3e17012",
+      "size": 31609
+    },
+    "workspaces/ansys-v1/raw/fms/AN/C/layer-A-FLOR-CSWK.svg": {
+      "sha256": "69a872bb7ece2013b37bb47060cca6f1d538bb8457508252f2c1e8538b29e39a",
+      "size": 432
+    },
+    "workspaces/ansys-v1/raw/fms/AN/C/layer-A-SPAC-EXTR.svg": {
+      "sha256": "eed47a2cdbe3d9cecbe2b07845787b3de870e9fc668e90dbd288b9d131e9e551",
+      "size": 1041
+    },
+    "workspaces/ansys-v1/raw/fms/AN/C/layer-A-SPAC-IDEN-LEDR.svg": {
+      "sha256": "781ca7b7d720a5441bc079d38cf28bfccfdc5c7a376e3c387da6f16d012b53be",
+      "size": 8497
+    },
+    "workspaces/ansys-v1/raw/fms/AN/C/layer-A-SPAC-IDEN-RMAR.svg": {
+      "sha256": "1fd6b6b4b25625608edb705be2f14db6c4891d156e231459868437f8f58b9f22",
+      "size": 1779
+    },
+    "workspaces/ansys-v1/raw/fms/AN/C/layer-A-SPAC-IDEN-RMNO.svg": {
+      "sha256": "d02fd72c4712842874316be53605bca2e64ce0108fe6a41475d57497bf62fb1b",
+      "size": 3281
+    },
+    "workspaces/ansys-v1/raw/fms/AN/C/layer-A-SPAC-INTR.svg": {
+      "sha256": "d3ebd8ab600cf02bfcd3bde583fddaabb1de976c623f3f5db5ea7c00cd5fa6cf",
+      "size": 2007
+    },
+    "workspaces/ansys-v1/raw/fms/AN/C/layer-G-ANNO-NOTE.svg": {
+      "sha256": "c7b2b5fb8424abfdc7a63f10a8b46a0107e5b58369d7b5fbe0fa68d6a1a48fe8",
+      "size": 5392
+    },
+    "workspaces/ansys-v1/raw/fms/AN/C/layer-catalog.json": {
+      "sha256": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+      "size": 22143
+    },
+    "workspaces/ansys-v1/raw/fms/AN/C/svg-info.json": {
+      "sha256": "ef01055e6739ae530b1efd28992201480515c7e51a0ac6963264c606f171c30d",
+      "size": 443
+    },
+    "workspaces/ansys-v1/raw/fms/AN/D/default.svg": {
+      "sha256": "a1ab39c19f12ff36de92bd7ce02be1456c777608409d4fb26d55499686e2316a",
+      "size": 24882
+    },
+    "workspaces/ansys-v1/raw/fms/AN/D/layer-A-SPAC-EXTR.svg": {
+      "sha256": "550b4a6ff0336ebebd11954ce6ffb42856c09fdc1b1b7e69fd738ad5f227328b",
+      "size": 474
+    },
+    "workspaces/ansys-v1/raw/fms/AN/D/layer-A-SPAC-IDEN-LEDR.svg": {
+      "sha256": "c81db8b39d41944eb5cf364b7b85de6eee4953b635ce4b976db980d026dbf261",
+      "size": 1457
+    },
+    "workspaces/ansys-v1/raw/fms/AN/D/layer-A-SPAC-IDEN-RMAR.svg": {
+      "sha256": "63ef9b6f719e65195cf8d5403a89622493315d639d493d237b3afb38bd7c5414",
+      "size": 1331
+    },
+    "workspaces/ansys-v1/raw/fms/AN/D/layer-A-SPAC-IDEN-RMNO.svg": {
+      "sha256": "c17f71836b20491a2faef103ba57f0070caf3c6c2b10f6bf5ef2565dcf159e03",
+      "size": 2448
+    },
+    "workspaces/ansys-v1/raw/fms/AN/D/layer-A-SPAC-INTR.svg": {
+      "sha256": "ea5feedb982eb679ee20486a8934652974cc3d39cbbecc9482e9db6bd29b768e",
+      "size": 1016
+    },
+    "workspaces/ansys-v1/raw/fms/AN/D/layer-G-ANNO-NOTE.svg": {
+      "sha256": "2ddc8d838ad76cd37d30328179521b695324e73288b03fc159b4663e51bfd7f8",
+      "size": 5535
+    },
+    "workspaces/ansys-v1/raw/fms/AN/D/layer-catalog.json": {
+      "sha256": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+      "size": 22143
+    },
+    "workspaces/ansys-v1/raw/fms/AN/D/svg-info.json": {
+      "sha256": "b55a9a4d64ad5b3240a89d36c08a439d7aa906a8a0273724f19d870992328e65",
+      "size": 413
+    },
+    "workspaces/ansys-v1/raw/public/arcgis-buildings.geojson": {
+      "sha256": "cff879f9cc307fe6c1c11990871601bd76519257d03631020fd31ca0980ff5f6",
+      "size": 4195
+    },
+    "workspaces/ansys-v1/raw/public/osm-3c72df7e1a21c4b7a318a8fdf6d5ba37166423ca5d8467926f3281c1c8415f63.json": {
+      "sha256": "3c72df7e1a21c4b7a318a8fdf6d5ba37166423ca5d8467926f3281c1c8415f63",
+      "size": 149172
+    },
+    "workspaces/ansys-v1/working.json": {
+      "sha256": "cc6569199604999dc677cf89e16ae11673f7e5ec2b9950f0ae594199e92e2ba2",
+      "size": 731976
+    }
+  },
+  "retention": "Current scrape, working edits and one generated revision only",
+  "revision": "e053b4ff24f1b72f1632b09ee9bfea2c95ec0f3ef56c69d9d994fadd8613fb87",
+  "serialized_rows": {
+    "Alias": 0,
+    "Building": 1,
+    "Edge": 2114,
+    "Floor": 5,
+    "Node": 1155,
+    "Poi": 34,
+    "Room": 145
+  },
+  "uploaded_at": "2026-10-24T18:10:36.786900+00:00",
+  "version": 1,
+  "working_revision": "cc6569199604999dc677cf89e16ae11673f7e5ec2b9950f0ae594199e92e2ba2",
+  "workspace": "ansys-v1"
+}

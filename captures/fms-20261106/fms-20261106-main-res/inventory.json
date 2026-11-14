@@ -1,0 +1,485 @@
+{
+  "version": 1,
+  "site": "MAIN-RES",
+  "discovered_at": "2026-11-06T05:42:43.523579Z",
+  "aliases": {
+    "116": "AN"
+  },
+  "excluded": [],
+  "buildings": [
+    {
+      "fms_id": "058",
+      "name": "Boss House (058)",
+      "code": "FMS-058",
+      "workspace": "fms-20261106-main-res-fms-058",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "258",
+      "name": "Clyde House (258)",
+      "code": "FMS-258",
+      "workspace": "fms-20261106-main-res-fms-258",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "062",
+      "name": "Donner House (062)",
+      "code": "FMS-062",
+      "workspace": "fms-20261106-main-res-fms-062",
+      "status": "captured",
+      "floors": {
+        "captured": 5
+      },
+      "error": null
+    },
+    {
+      "fms_id": "209",
+      "name": "Fairfax Apartments (209)",
+      "code": "FMS-209",
+      "workspace": "fms-20261106-main-res-fms-209",
+      "status": "captured",
+      "floors": {
+        "captured": 1
+      },
+      "error": null
+    },
+    {
+      "fms_id": "072",
+      "name": "Fifth & Clyde House (072)",
+      "code": "FMS-072",
+      "workspace": "fms-20261106-main-res-fms-072",
+      "status": "captured",
+      "floors": {
+        "captured": 9
+      },
+      "error": null
+    },
+    {
+      "fms_id": "289",
+      "name": "Fifth Neville Apartments (289)",
+      "code": "FMS-289",
+      "workspace": "fms-20261106-main-res-fms-289",
+      "status": "captured",
+      "floors": {
+        "captured": 7
+      },
+      "error": null
+    },
+    {
+      "fms_id": "090",
+      "name": "Forbes 5031 (090)",
+      "code": "FMS-090",
+      "workspace": "fms-20261106-main-res-fms-090",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "089",
+      "name": "Forbes 5033 (089)",
+      "code": "FMS-089",
+      "workspace": "fms-20261106-main-res-fms-089",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "118",
+      "name": "Forbes Beeler Apartments (118)",
+      "code": "FMS-118",
+      "workspace": "fms-20261106-main-res-fms-118",
+      "status": "captured",
+      "floors": {
+        "captured": 5
+      },
+      "error": null
+    },
+    {
+      "fms_id": "054",
+      "name": "Hamerschlag House (054)",
+      "code": "FMS-054",
+      "workspace": "fms-20261106-main-res-fms-054",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "055",
+      "name": "Henderson House (055)",
+      "code": "FMS-055",
+      "workspace": "fms-20261106-main-res-fms-055",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "273",
+      "name": "Highlands Apartments (273)",
+      "code": "FMS-273",
+      "workspace": "fms-20261106-main-res-fms-273",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "068",
+      "name": "Margaret Morrison Apartments A (068)",
+      "code": "FMS-068",
+      "workspace": "fms-20261106-main-res-fms-068",
+      "status": "partial",
+      "floors": {
+        "captured": 2,
+        "missing": 1
+      },
+      "error": null
+    },
+    {
+      "fms_id": "069",
+      "name": "Margaret Morrison Apartments B (069)",
+      "code": "FMS-069",
+      "workspace": "fms-20261106-main-res-fms-069",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "070",
+      "name": "Margaret Morrison Apartments C & Plaza (070)",
+      "code": "FMS-070",
+      "workspace": "fms-20261106-main-res-fms-070",
+      "status": "captured",
+      "floors": {
+        "captured": 5
+      },
+      "error": null
+    },
+    {
+      "fms_id": "053",
+      "name": "McGill House (053)",
+      "code": "FMS-053",
+      "workspace": "fms-20261106-main-res-fms-053",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "095",
+      "name": "Morewood  Garages & Workshops (095)",
+      "code": "FMS-095",
+      "workspace": "fms-20261106-main-res-fms-095",
+      "status": "captured",
+      "floors": {
+        "captured": 1
+      },
+      "error": null
+    },
+    {
+      "fms_id": "091",
+      "name": "Morewood 1055 (091)",
+      "code": "FMS-091",
+      "workspace": "fms-20261106-main-res-fms-091",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "092",
+      "name": "Morewood 1057 (092)",
+      "code": "FMS-092",
+      "workspace": "fms-20261106-main-res-fms-092",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "093",
+      "name": "Morewood 1063 (093)",
+      "code": "FMS-093",
+      "workspace": "fms-20261106-main-res-fms-093",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "094",
+      "name": "Morewood 1065 (094)",
+      "code": "FMS-094",
+      "workspace": "fms-20261106-main-res-fms-094",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "088",
+      "name": "Morewood 1069 (088)",
+      "code": "FMS-088",
+      "workspace": "fms-20261106-main-res-fms-088",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "087",
+      "name": "Morewood 1071 (087)",
+      "code": "FMS-087",
+      "workspace": "fms-20261106-main-res-fms-087",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "086",
+      "name": "Morewood 1077 (086)",
+      "code": "FMS-086",
+      "workspace": "fms-20261106-main-res-fms-086",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "085",
+      "name": "Morewood 1079 (085)",
+      "code": "FMS-085",
+      "workspace": "fms-20261106-main-res-fms-085",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "084",
+      "name": "Morewood 1085 (084)",
+      "code": "FMS-084",
+      "workspace": "fms-20261106-main-res-fms-084",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "083",
+      "name": "Morewood 1091 (083)",
+      "code": "FMS-083",
+      "workspace": "fms-20261106-main-res-fms-083",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "052",
+      "name": "Morewood E-Tower (052)",
+      "code": "FMS-052",
+      "workspace": "fms-20261106-main-res-fms-052",
+      "status": "captured",
+      "floors": {
+        "captured": 10
+      },
+      "error": null
+    },
+    {
+      "fms_id": "051",
+      "name": "Morewood Gardens (051)",
+      "code": "FMS-051",
+      "workspace": "fms-20261106-main-res-fms-051",
+      "status": "captured",
+      "floors": {
+        "captured": 9
+      },
+      "error": null
+    },
+    {
+      "fms_id": "050",
+      "name": "Mudge House (050)",
+      "code": "FMS-050",
+      "workspace": "fms-20261106-main-res-fms-050",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "292",
+      "name": "Neville Apartments (292)",
+      "code": "FMS-292",
+      "workspace": "fms-20261106-main-res-fms-292",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "097",
+      "name": "Residence on Fifth (097)",
+      "code": "FMS-097",
+      "workspace": "fms-20261106-main-res-fms-097",
+      "status": "captured",
+      "floors": {
+        "captured": 7
+      },
+      "error": null
+    },
+    {
+      "fms_id": "081",
+      "name": "Resnik House (081)",
+      "code": "FMS-081",
+      "workspace": "fms-20261106-main-res-fms-081",
+      "status": "captured",
+      "floors": {
+        "captured": 6
+      },
+      "error": null
+    },
+    {
+      "fms_id": "067",
+      "name": "Roselawn House-15 (067)",
+      "code": "FMS-067",
+      "workspace": "fms-20261106-main-res-fms-067",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "064",
+      "name": "Roselawn Houses-1,3,5,7 (064)",
+      "code": "FMS-064",
+      "workspace": "fms-20261106-main-res-fms-064",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "066",
+      "name": "Roselawn Houses-10,12,14,16 (066)",
+      "code": "FMS-066",
+      "workspace": "fms-20261106-main-res-fms-066",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "065",
+      "name": "Roselawn Houses-2,4,6,8 (065)",
+      "code": "FMS-065",
+      "workspace": "fms-20261106-main-res-fms-065",
+      "status": "captured",
+      "floors": {
+        "captured": 3
+      },
+      "error": null
+    },
+    {
+      "fms_id": "057",
+      "name": "Scobell House (057)",
+      "code": "FMS-057",
+      "workspace": "fms-20261106-main-res-fms-057",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "059",
+      "name": "Spirit House (059)",
+      "code": "FMS-059",
+      "workspace": "fms-20261106-main-res-fms-059",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "096",
+      "name": "Stever House (096)",
+      "code": "FMS-096",
+      "workspace": "fms-20261106-main-res-fms-096",
+      "status": "captured",
+      "floors": {
+        "captured": 6
+      },
+      "error": null
+    },
+    {
+      "fms_id": "056",
+      "name": "Welch House (056)",
+      "code": "FMS-056",
+      "workspace": "fms-20261106-main-res-fms-056",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    },
+    {
+      "fms_id": "082",
+      "name": "West Wing (082)",
+      "code": "FMS-082",
+      "workspace": "fms-20261106-main-res-fms-082",
+      "status": "captured",
+      "floors": {
+        "captured": 7
+      },
+      "error": null
+    },
+    {
+      "fms_id": "063",
+      "name": "Woodlawn Apartments (063)",
+      "code": "FMS-063",
+      "workspace": "fms-20261106-main-res-fms-063",
+      "status": "captured",
+      "floors": {
+        "captured": 4
+      },
+      "error": null
+    }
+  ]
+}

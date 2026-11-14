@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "034       3M",
+  "floorId": "7E403FBA7B",
+  "ymin": "658.056008478439",
+  "ymax": "2494.65955305477",
+  "xmin": "653.619674904157",
+  "xmax": "1816.67901977089",
+  "areaUnit": "SF",
+  "svgFile": "pca-3m-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "true",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

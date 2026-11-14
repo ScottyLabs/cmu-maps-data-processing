@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "selection": {
+    "buildings": {
+      "FMS-192": "192"
+    },
+    "site": "MAIN",
+    "levels": [
+      "1"
+    ]
+  },
+  "floors": [
+    {
+      "source": {
+        "building": "FMS-192",
+        "fms_id": "192",
+        "level": "1",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?sitecode=MAIN&bldgcode=192&floorcode=1"
+      },
+      "status": "failed",
+      "metadata": null,
+      "drawing": null,
+      "default_layers": null,
+      "captured_at": null,
+      "artifacts": {},
+      "warnings": [],
+      "error": "FMS denied access to the selected floor"
+    }
+  ]
+}

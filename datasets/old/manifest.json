@@ -1,0 +1,61 @@
+{
+  "correction_note": "Removed only five dangling neighbor references from the import graph; exact original graph retained. Other three files are byte-identical to provided originals. No historical POI source was supplied.",
+  "corrections": [
+    {
+      "missing_neighbor": "b0874de2-da7c-4b09-9d6c-6d806cc2601b",
+      "node": "e6b2379f-3ecf-48ff-ba94-be206fcb6823"
+    },
+    {
+      "missing_neighbor": "cf78fd2e-ee93-49d0-8690-55568a71b303",
+      "node": "496e87c3-a4fa-4c85-9d8a-ee4984082f2b"
+    },
+    {
+      "missing_neighbor": "7d7ff556-acd4-4c68-9ca1-d7a73bfebf87",
+      "node": "8fdac286-b97c-43c7-9ff2-10fefd558a6a"
+    },
+    {
+      "missing_neighbor": "98fb4562-0767-4638-8c47-c2b10af9c89e",
+      "node": "a5b6ac0d-00a3-4566-9a8a-4826c0baed9e"
+    },
+    {
+      "missing_neighbor": "af3fda08-4872-453d-b006-7ed754b2d526",
+      "node": "121ac360-d475-4f05-98b5-1f82688451a3"
+    }
+  ],
+  "dataset": "old",
+  "description": "Historical campus snapshot",
+  "has_pois": false,
+  "objects": {
+    "datasets/old/floorplans/all-graph.json": {
+      "sha256": "539f5f5c81b9a632b7d78acae372c124a060368d4ed7ce0b1867b83d20214650",
+      "size": 11473021
+    },
+    "datasets/old/floorplans/buildings.json": {
+      "sha256": "ed4897134aabe397e6bbfe9268f252dccd667fce2c5cf3d0ab40238ed3d9908a",
+      "size": 207889
+    },
+    "datasets/old/floorplans/floorplans.json": {
+      "sha256": "7fdc4cd932b3bd110ddc45062c7166687c4e79bfb8deff35a1d5d53cff039308",
+      "size": 43520467
+    },
+    "datasets/old/floorplans/placements.json": {
+      "sha256": "55b1998d60a6fc3523bf1d672b1468d049a159ad046e1bc3dae1d8294a0569a6",
+      "size": 45171
+    },
+    "datasets/old/original/all-graph.json": {
+      "sha256": "ae6b9c0a2464ee596c0887e737acc823f16bd6b8274fe90ca211cfa2dd748834",
+      "size": 18322777
+    }
+  },
+  "rows": {
+    "Alias": 353,
+    "Building": 74,
+    "Edge": 59962,
+    "Floor": 130,
+    "Node": 26526,
+    "Poi": 0,
+    "Room": 9779
+  },
+  "uploaded_at": "2026-10-24T18:57:36.483126+00:00",
+  "version": 1
+}

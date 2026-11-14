@@ -1,0 +1,19 @@
+{
+  "isRevit": "false",
+  "bldgfloor": "192       1",
+  "floorId": "26D3A28925",
+  "ymin": "-0.0399151648862244",
+  "ymax": "654.039921255922",
+  "xmin": "-0.0394879383507032",
+  "xmax": "647.039493964192",
+  "areaUnit": "SF",
+  "svgFile": "salt2-1-esim.svg",
+  "drawingExist": "true",
+  "visibilitySet": "",
+  "allowed": "false",
+  "isLayerOff": "false",
+  "lineOff": "false",
+  "tagFont": "Verdana",
+  "tagFontSize": "6",
+  "rvtVersion": ""
+}

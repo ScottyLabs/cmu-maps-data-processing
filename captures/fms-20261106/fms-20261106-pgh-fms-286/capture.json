@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "selection": {
+    "buildings": {
+      "FMS-286": "286"
+    },
+    "site": "PGH",
+    "levels": null
+  },
+  "floors": [
+    {
+      "source": {
+        "building": "FMS-286",
+        "fms_id": "286",
+        "level": "1",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?act_code=Q&file=MILL19-1-ESIM.DWF&sitecode=PGH&bldgcode=286&floorcode=1"
+      },
+      "status": "captured",
+      "metadata": {
+        "floorId": "F48AF7B491",
+        "svgFile": "mill19-1-esim.svg",
+        "isRevit": false,
+        "areaUnit": "SF",
+        "xmin": -6324.91010156674,
+        "xmax": -843.888127944287,
+        "ymin": 279.870543343694,
+        "ymax": 1284.15917699348
+      },
+      "drawing": {
+        "viewBox": "0 0 8593 1573",
+        "layers": [
+          {
+            "layerName": "FMS_SELECT"
+          },
+          {
+            "layerName": "FMS-SVG-LEGEND"
+          },
+          {
+            "layerName": "A-AREA-IDEN"
+          },
+          {
+            "layerName": "A-SPAC-EXTR"
+          },
+          {
+            "layerName": "G-ANNO-NOTE"
+          },
+          {
+            "layerName": "A-AREA"
+          }
+        ]
+      },
+      "default_layers": {
+        "RoomBoundaryLayer": "A-AREA",
+        "RoomTagLayer": "A-AREA-IDEN"
+      },
+      "captured_at": "2026-11-06T05:49:24.583839Z",
+      "artifacts": {
+        "raw/fms/FMS-286/1/default.svg": "6d8ba2aafa26ca970228b3d3f7584f6eec2c8cb7bbce814ce669e64413443a25",
+        "raw/fms/FMS-286/1/svg-info.json": "683f3842575a9cdb5c5381d3a6a56be88539c1df296ce9e0b59966de80eef320",
+        "raw/fms/FMS-286/1/layer-catalog.json": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+        "raw/fms/FMS-286/1/layer-A-SPAC-EXTR.svg": "a535814e3e5985131424fe6d73c9b9ca928ef96069cdc944a34745044af6ab8c",
+        "raw/fms/FMS-286/1/layer-G-ANNO-NOTE.svg": "e39437dca953f89a3e1d25c78c1b4aa48e30a5db7e209465fb200b01ef3b7226"
+      },
+      "warnings": [],
+      "error": null
+    },
+    {
+      "source": {
+        "building": "FMS-286",
+        "fms_id": "286",
+        "level": "2",
+        "url": "https://fmsystems.cmu.edu/FMInteract/ShowDrawing.aspx?act_code=Q&file=MILL19-2-ESIM.DWF&sitecode=PGH&bldgcode=286&floorcode=2"
+      },
+      "status": "captured",
+      "metadata": {
+        "floorId": "B5A0AD9AC3",
+        "svgFile": "mill19-2-esim.svg",
+        "isRevit": false,
+        "areaUnit": "SF",
+        "xmin": -6326.81729470342,
+        "xmax": -403.752352414067,
+        "ymin": 195.317124315537,
+        "ymax": 1876.69666042511
+      },
+      "drawing": {
+        "viewBox": "0 0 8593 2438",
+        "layers": [
+          {
+            "layerName": "FMS_SELECT"
+          },
+          {
+            "layerName": "FMS-SVG-LEGEND"
+          },
+          {
+            "layerName": "A-AREA-IDEN"
+          },
+          {
+            "layerName": "A-SPAC-EXTR"
+          },
+          {
+            "layerName": "G-ANNO-NOTE"
+          },
+          {
+            "layerName": "A-AREA"
+          }
+        ]
+      },
+      "default_layers": {
+        "RoomBoundaryLayer": "A-AREA",
+        "RoomTagLayer": "A-AREA-IDEN"
+      },
+      "captured_at": "2026-11-06T05:49:24.750051Z",
+      "artifacts": {
+        "raw/fms/FMS-286/2/default.svg": "db3dce6bf68872bbd2b7f9e06672c3ffd17a630fb1740d57c7abc1fe021b7ca5",
+        "raw/fms/FMS-286/2/svg-info.json": "db70f2c0647dc63ac1429d6a659a7867756320b055358aa10cd6f9cabe748a4a",
+        "raw/fms/FMS-286/2/layer-catalog.json": "1177ba4ad0375d0edddfc4cb56bd0918f88fb2a692f92fe7f4986ed41894b29f",
+        "raw/fms/FMS-286/2/layer-A-SPAC-EXTR.svg": "e4487f185ee546d71e505053762501967f6c21a6ef8fd5e33aceea226ba11158",
+        "raw/fms/FMS-286/2/layer-G-ANNO-NOTE.svg": "5d537f1ede31efa8f0c6759d08353528f93415fce4593d8ec9c35db49017e7fe"
+      },
+      "warnings": [],
+      "error": null
+    }
+  ]
+}
