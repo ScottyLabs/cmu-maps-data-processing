@@ -1,0 +1,13 @@
+{
+  "_comment": "Alumni House 1, from the summary: 121 is the central hall, 122 the rear corridor (open to 121 on its right), 120 the entry vestibule. 107 has no door cluster from 122; assume an opening at 122's east end. Known gap: 121's centreline should also extend up around the stairs to reach 104's door.",
+  "corridors": {
+    "121": [[2776, -3085], [3600, -3085], [3600, -3480], [4700, -3480]],
+    "122": [[4700, -3480], [5997, -3480]]
+  },
+  "junctions": [[4700, -3480]],
+  "extra_doors": [
+    {"center": [5997, -3480], "near_rooms": ["122", "107"]},
+    {"center": [2776, -3085], "near_rooms": ["121", "120"]}
+  ],
+  "skip_rooms": ["CK01"]
+}

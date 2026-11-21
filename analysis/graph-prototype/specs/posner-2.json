@@ -1,0 +1,19 @@
+{
+  "_comment": "Posner 2, from the summary. 294 = main spine (its centreline steps because room rows intrude from above/below); 290 = NW corridor; 293 = NE corridor; 291/296/295 = vertical connectors; OTB2-3 = assumed open atrium between 294 and 293 (turned out to cross 8 walls: wrong); 290 and 293 meet through lounge 234 (doors on both sides). 283 is the elevator, adjacent to 294's east end.",
+  "corridors": {
+    "294": [[950, -1750], [2400, -1740], [2500, -1660], [4200, -1640], [4300, -1510], [7000, -1480], [7100, -1780], [10400, -1800], [10450, -1580], [11440, -1580]],
+    "290": [[950, -3960], [5800, -3960]],
+    "293": [[5400, -3240], [11410, -3240]],
+    "291": [[1000, -3900], [1000, -1800]],
+    "296": [[4100, -3900], [4100, -1700]],
+    "295": [[10700, -3200], [10700, -1850]],
+    "OTB2-3": [[8900, -3200], [8900, -1850]]
+  },
+  "junctions": [[1000, -3960], [1000, -1750], [4100, -3960], [4100, -1640], [10700, -3240], [10700, -1800], [8900, -3240], [8900, -1800]],
+  "extra_doors": [
+    {"center": [11450, -1550], "near_rooms": ["294", "283"]},
+    {"center": [4288, -2600], "near_rooms": ["296", "OTB2-2"]},
+    {"center": [1180, -2700], "near_rooms": ["291", "OTB2-1"]}
+  ],
+  "skip_rooms": []
+}
