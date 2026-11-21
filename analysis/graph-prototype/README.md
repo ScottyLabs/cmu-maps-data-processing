@@ -45,6 +45,26 @@ The crossing counts for Posner 1 are lower than in the spec doc (11 vs 23, 36 vs
 because the checker now exempts crossings near paired door openings; the doc's numbers
 came from an earlier single-jamb summary.
 
+## Centrelines from geometry (Voronoi medial axis)
+
+Hand-written centrelines drift off-centre and off-angle. `scripts/skeleton.py` replaces
+them: sample the corridor polygon's boundary every 25 units, build the Voronoi diagram
+(shapely), keep the edges inside the polygon (the medial axis), collapse vertices closer
+than 0.35 x corridor width (removes knots around columns), prune leaf branches shorter
+than 2 x width (door recesses, corners), then Ramer-Douglas-Peucker each branch at
+0.25 x width. The model's input shrinks to an *intent* file naming the corridor rooms
+(`specs/*.intent.json`); the script writes the full spec (`specs/*.skeleton.json`).
+
+| Floor | Hand-written centrelines | Voronoi centrelines |
+| --- | --- | --- |
+| Gates 4 | 34 / 314 edges crossing (11%) | 14 / 365 (4%) |
+| Posner 1 | 11 / 157 (7%) | 15 / 290 (5%) |
+
+Overlays: `overlays/gates-4-skeleton.png`, `overlays/posner-1-skeleton.png`. Remaining
+spurs are real alcoves of the corridor polygon; wide lobbies still produce branchy
+skeletons and may want a different rule. Needs shapely, so run it from the dataflow
+environment.
+
 ## Capture finding
 
 Only 118 of 484 captured floors (24%) have a door layer, and 25% a wall layer; 99% have

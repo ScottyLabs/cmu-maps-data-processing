@@ -89,10 +89,12 @@ def room_node(name):
     return rid
 
 
-# 1. junctions
+# 1. junctions: link the polylines that pass through each junction point
+JUNCTION_TOL = spec.get("junction_tol", 400)  # hand-written specs are approximate; skeletons exact
 for p in spec.get("junctions", []):
-    hs = [hall_node(c, p) for c in corridors]
-    hs = [h for h in hs if h and math.dist((nodes[h]["x"], nodes[h]["y"]), p) < 400]
+    keys = [c for c in corridors if project(corridors[c], p)[0] <= JUNCTION_TOL]
+    hs = [hall_node(c, p) for c in keys]
+    hs = [h for h in hs if h]
     for a in hs:
         for b in hs:
             link(a, b)

@@ -1,0 +1,7 @@
+{
+  "_comment": "Model's job only: which rooms are corridors. Centrelines come from skeleton.py.",
+  "corridors": ["4100", "4200", "4000", "4300", "4400"],
+  "links": [],
+  "extra_doors": [],
+  "skip_rooms": []
+}

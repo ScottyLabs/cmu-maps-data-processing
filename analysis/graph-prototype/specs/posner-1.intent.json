@@ -1,0 +1,10 @@
+{
+  "_comment": "Model's job only: which rooms are corridors. 183 = main corridor, 182 = vertical corridor east, 148 = corridor between the 148 rows. Centrelines come from skeleton.py.",
+  "corridors": ["183", "182", "148"],
+  "links": [],
+  "extra_doors": [
+    {"center": [7470, -1020], "near_rooms": ["182", "159"]},
+    {"center": [7465, -1589], "near_rooms": ["182", "OTB1-1"]}
+  ],
+  "skip_rooms": []
+}
