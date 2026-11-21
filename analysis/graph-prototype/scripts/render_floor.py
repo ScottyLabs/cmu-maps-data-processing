@@ -61,6 +61,18 @@ def main() -> None:
 
     parts = []
     used = []
+    # room polygons (FMS_SELECT group of default.svg): the floor plan itself on floors
+    # that have no wall layer, and a useful outline on those that do
+    default = (floor / "default.svg").read_text()
+    m = re.search(r'<svg:g[^>]*id="FMS_SELECT"', default)
+    if m:
+        rest = default[m.end():]
+        nxt = re.search(r'<svg:g[^>]*id="', rest)
+        body = rest[: nxt.start()] if nxt else rest
+        body = re.sub(r'\s+(stroke|stroke-width|fill)="[^"]*"', "", body.replace("svg:", ""))
+        body = re.sub(r"<g[^>]*>|</g>", "", body)
+        parts.append(f'<g stroke="#777" stroke-width="4" fill="none">{body}</g>')
+        used.append("FMS_SELECT rooms")
     for f, style in select_layers(floor):
         if args.no_labels and "RMNO" in f.name:
             continue
