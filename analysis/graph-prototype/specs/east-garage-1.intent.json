@@ -1,0 +1,7 @@
+{
+  "_comment": "East Campus Garage 1: the deck itself is not a room; the 13 rooms are stairs, elevators and offices along the edges. Walkable space = exterior outline minus rooms (__OPEN__).",
+  "corridors": ["__OPEN__"],
+  "links": [],
+  "extra_doors": [],
+  "skip_rooms": []
+}

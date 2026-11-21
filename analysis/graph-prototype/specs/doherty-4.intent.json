@@ -1,0 +1,7 @@
+{
+  "_comment": "Doherty 4, from the summary (door layer present, but it yields doors for few rooms, so openings are also inferred). x00/x50 rooms are the corridors on Doherty: 4100 (east lobby/corridor), 4200, 4250, 4350. 4310 (1.4M) is a lab, not circulation.",
+  "corridors": ["4100", "4200", "4250", "4350"],
+  "links": [],
+  "extra_doors": [],
+  "skip_rooms": []
+}

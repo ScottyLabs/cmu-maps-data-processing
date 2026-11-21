@@ -102,7 +102,8 @@ for p in spec.get("junctions", []):
 # 2. doors
 unplaced = []
 for d in doors:
-    near = [r for r in d.get("near_rooms", []) if r in rooms and r not in skip]
+    # corridor keys may name non-room space ("__OPEN__", "BRIDGE"); keep those too
+    near = [r for r in d.get("near_rooms", []) if (r in rooms or r in corridor_names) and r not in skip]
     cs = [r for r in near if r in corridor_names]
     rs = [r for r in near if r not in corridor_names]
     p = tuple(d["center"])

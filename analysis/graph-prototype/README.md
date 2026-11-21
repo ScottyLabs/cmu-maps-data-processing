@@ -59,6 +59,15 @@ than 2 x width (door recesses, corners), then Ramer-Douglas-Peucker each branch 
 | --- | --- | --- |
 | Gates 4 | 34 / 314 edges crossing (11%) | 14 / 365 (4%) |
 | Posner 1 | 11 / 157 (7%) | 15 / 290 (5%) |
+| Doherty 4 (door layer; 112 of 139 openings inferred) | - | 9 / 252 (4%), 3 components = 3 disconnected wings on the drawing |
+| NSH 4 (120 rooms) | - | 10 / 647 (2%), connected, 95 of 111 rooms |
+| East Campus Garage 1 (no corridor rooms) | - | 8 / 119 (7%), all 13 rooms, one drive-aisle centreline |
+
+Two more rules came out of these floors. A room the door layer gives no door for gets
+inferred openings anyway (Doherty 4's and NSH 4's door layers covered only ~25 rooms
+each). And when circulation is not drawn as a room at all (the garage deck), the intent
+can name `__OPEN__`: the exterior outline minus every room polygon, skeletonized like a
+corridor, with each room's longest free boundary as its opening.
 
 Overlays: `overlays/gates-4-skeleton.png`, `overlays/posner-1-skeleton.png`. Remaining
 spurs are real alcoves of the corridor polygon; wide lobbies still produce branchy

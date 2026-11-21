@@ -1,0 +1,7 @@
+{
+  "_comment": "NSH 4, from the summary. The x00 spaces are circulation/open areas: 4000, 4000A, 4000B, 4100.1, 4200.1, 4300, 4500, 4600, 4700. Some of these (4000A, 4500, 4600 at 1.3-1.6M) may be open office areas rather than corridors; treated as corridors here and left for the overlay to judge.",
+  "corridors": ["4000", "4000A", "4000B", "4100.1", "4200.1", "4300", "4500", "4600", "4700"],
+  "links": [],
+  "extra_doors": [],
+  "skip_rooms": []
+}
