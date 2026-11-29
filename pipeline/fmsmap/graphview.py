@@ -324,7 +324,7 @@ def render(code, level, out_path, graph=None, rooms=None, kinds=None):
     ax.plot([x0 + 2, x0 + 12], [y0 + 2, y0 + 2], color="black", lw=2)
     ax.text(x0 + 7, y0 + 3, "10 m", ha="center", fontsize=8)
     fig.tight_layout()
-    fig.savefig(out_path, dpi=110)
+    fig.savefig(out_path, dpi=110, bbox_inches="tight", pad_inches=0.15)   # no blank margins
     plt.close(fig)
     return {"nodes": len(nodes), "edges": len(edges), "kinds": dict(kc), "wall_crossings": len(bad) if walls else None,
             "unattached": len(unattached), "route_m": round(route[1], 1) if route else None}
@@ -506,7 +506,7 @@ def render_route(code, level, out_path, style, graph, rooms, kinds, segments, a_
     ax.plot([x0 + 2, x0 + 12], [y0 + 2, y0 + 2], color="black", lw=2)
     ax.text(x0 + 7, y0 + 3, "10 m", ha="center", fontsize=8)
     fig.tight_layout()
-    fig.savefig(out_path, dpi=110)
+    fig.savefig(out_path, dpi=110, bbox_inches="tight", pad_inches=0.15)   # no blank margins
     plt.close(fig)
     return {"from": name_of.get(path[0]), "to": name_of.get(path[-1]), "metres": round(total, 1),
             "steps": [s["text"] for s in steps], "segments_used": len(used)}

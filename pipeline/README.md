@@ -20,6 +20,7 @@ Contents:
 9. [Tools that need network access](#9-tools-that-need-network-access)
 10. [Application import test](#10-application-import-test)
 11. [Known contract notes](#11-known-contract-notes)
+12. [Decisions and caveats](#12-decisions-and-caveats)
 
 ## 1. Reproducing the dataset
 
@@ -517,3 +518,46 @@ Result for this graph:
   and `NavHeader.tsx` should print "m".
 - Floor codes are the FMS codes (`A`, `1M`, `LL`, `B.5`, …).
 - All 74 historical buildings are kept; `WF` has no floors.
+
+## 12. Decisions and caveats
+
+### Decisions
+
+- **Tier C floors are exported** (`min_tier` stays `C`). These are 128 floors and 3,510
+  rooms in 42 buildings, including whole residence halls (Hamerschlag House, Boss,
+  McGill, Woodlawn) that would otherwise be missing. A tier C floor lies inside the
+  correct building outline, and all of a building's floors share one transform. A wrong
+  pose therefore turns the plan inside its outline. It does not move rooms to another
+  building, break floor-to-floor links, or change indoor routes or left and right turns
+  (a rotation keeps handedness).
+- **The eight unplaced buildings (21 floors) stay out.** None has a footprint to place
+  it on. Placing one needs a new outline (for example, the Robotics Innovation Center
+  once it is in OSM), added to `config/osm_footprints.json`.
+- **Partial placements are kept** for Dithridge Street Garage (inside the SEI
+  building), Melwood 477 and Murray 1723. Each is placed on the part of the outline its
+  drawing fits.
+- **Distances stay in metres.** Every dataset, old and new, stores metres, and the app's
+  time estimate already assumes metres. The app's "ft" label is the error; it belongs in
+  `NavCard.tsx` and `NavHeader.tsx`.
+
+### Caveats
+
+- **Tier C orientation is a best guess.** On the 21 buildings with a known pose, every
+  footprint fit below the confidence margin had the wrong pose ranked first (5 of 5).
+  Expect a share of the footprint-fit tier C buildings to be turned, usually by 180
+  degrees. For those floors, entrances and the outdoor links may attach to the wrong
+  side. They are listed in `reports/placement.json`. Fix one with
+  `python -m fmsmap.decide` once it has been checked against an aerial photo or on site.
+- **Shaft-check downgrades** (23 floors) are single floors of otherwise placed buildings
+  (for example Doherty Hall's mezzanines and Tepper C). Their likely error is a few
+  metres, not a turn.
+- **Inferred connections are guesses.** On floors without a door layer (337 of 451),
+  doorways are inferred from where spaces touch. Suites and decks also use inferred
+  doors. Routes through them are plausible but not surveyed.
+- **Stairs and elevators** are classifier-labelled on 669 spaces (82% accuracy held out
+  by building). A mislabel can add or miss a floor link.
+- **Corridor-network routes are about 10% longer than the shortest walk**, because they
+  keep to the corridor's middle. This is by design; the shown length is the length
+  walked along the drawn route.
+- **Off-campus buildings** have indoor routes but no outdoor network, so they cannot be
+  reached from campus.
