@@ -1,0 +1,4 @@
+{
+ "_comment": "min_tier: worst placement tier exported (A historical control, B clear footprint fit, C orientation unconfirmed). Set to B for a conservative export without unconfirmed buildings.",
+ "min_tier": "C"
+}

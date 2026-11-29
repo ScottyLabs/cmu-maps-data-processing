@@ -1,0 +1,28 @@
+{
+ "_comment": "FICM space-use code -> application RoomType. Exact code first, then the code without its decimal suffix, then 'default'. Service rooms (xx5) are staff support space and map to Operational unless listed.",
+ "default": "Default",
+ "codes": {
+  "050": "Inaccessible", "060": "Inaccessible", "070": "Inaccessible", "070.1": "Inaccessible",
+  "110": "Classroom", "115": "Operational",
+  "210": "Laboratory", "215": "Laboratory", "220": "Laboratory", "225": "Laboratory",
+  "250": "Laboratory", "250.1": "Laboratory", "255": "Laboratory",
+  "310": "Office", "310.1": "Office", "315": "Operational", "315.1": "Operational",
+  "350": "Conference", "355": "Operational",
+  "410": "Study", "410.1": "Computer Lab", "420": "Library", "430": "Library", "440": "Operational", "455": "Operational",
+  "510": "Default", "520": "Sport", "523": "Sport", "525": "Sport",
+  "530": "Studio", "535": "Operational", "570": "Operational", "575": "Operational", "580": "Default",
+  "590": "Default", "590.1": "Default",
+  "610": "Auditorium", "615": "Operational", "615.1": "Operational", "620": "Default", "625": "Operational",
+  "630": "Dining", "635": "Operational", "640": "Default", "645": "Operational",
+  "650": "Study", "655": "Operational", "660": "Store", "665": "Operational",
+  "670": "Sport", "670.1": "Default", "675": "Operational", "680": "Conference", "685": "Operational",
+  "710": "Operational", "715": "Operational", "720": "Workshop", "725": "Operational",
+  "730": "Storage", "735": "Storage", "740": "Parking", "750": "Operational", "760": "Storage", "775": "Operational", "780": "Storage",
+  "830": "Default", "850": "Default", "855": "Operational", "860": "Laboratory", "870": "Storage", "880": "Default", "890": "Default", "895": "Operational",
+  "910": "Default", "919": "Restroom", "920": "Default", "935": "Default", "935.1": "Storage",
+  "950": "Default", "955": "Default", "955.1": "Corridor", "955.2": "Storage", "955.3": "Default", "955.4": "Stairs",
+  "W02": "Elevator", "W03": "Stairs", "W04": "Operational", "W04.1": "Operational", "W05": "Corridor", "W06": "Corridor", "W07": "Stairs",
+  "X01": "Operational", "X02": "Operational", "X03": "Restroom", "X03.1": "Restroom", "X03.2": "Restroom", "X03.3": "Restroom",
+  "X04": "Operational", "X04.1": "Operational", "Y03": "Inaccessible", "Y04": "Operational"
+ }
+}

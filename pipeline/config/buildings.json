@@ -1,0 +1,1521 @@
+{
+ "_comment": "Reviewed crosswalk from FMS source building IDs to application building codes. control=historical means the footprint, name and OSM identity come from the historical buildings.json.",
+ "buildings": [
+  {
+   "fms_id": "002",
+   "fms_name": "Hamerschlag Hall",
+   "fms_abbreviation": "HH",
+   "address": "425 Hamerschlag Dr.",
+   "city": "Pittsburgh",
+   "codes": [
+    "HH"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "003",
+   "fms_name": "Baker-Porter Hall",
+   "fms_abbreviation": "BPH",
+   "address": "4815/4825 Frew St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "BH",
+    "PH"
+   ],
+   "control": "historical",
+   "split": "footprint",
+   "note": "FMS combines Baker and Porter Halls; spaces are assigned to the historical building whose footprint contains them."
+  },
+  {
+   "fms_id": "004",
+   "fms_name": "Doherty Hall",
+   "fms_abbreviation": "DH",
+   "address": "281 Hamerschlag Dr.",
+   "city": "Pittsburgh",
+   "codes": [
+    "DH"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "005",
+   "fms_name": "Warner Hall",
+   "fms_abbreviation": "WH",
+   "address": "5000 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "WH"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "007",
+   "fms_name": "College of Fine Arts",
+   "fms_abbreviation": "CFA",
+   "address": "4919 Frew St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "CFA"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "008",
+   "fms_name": "Hunt Library",
+   "fms_abbreviation": "HL",
+   "address": "4909 Frew St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "HL"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "009",
+   "fms_name": "Hall of the Arts",
+   "fms_abbreviation": "HOA",
+   "address": "121 Tech St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "HOA"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "011",
+   "fms_name": "Margaret Morrison Carnegie Hall",
+   "fms_abbreviation": "MM",
+   "address": "5001 Margaret Morrison St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "MM"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "012",
+   "fms_name": "Wean Hall",
+   "fms_abbreviation": "WEH",
+   "address": "311 Hamerschlag Dr.",
+   "city": "Pittsburgh",
+   "codes": [
+    "WEH"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "013",
+   "fms_name": "Cyert Hall",
+   "fms_abbreviation": "CYH",
+   "address": "4910 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "CYH"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "014",
+   "fms_name": "Mellon Institute",
+   "fms_abbreviation": "MI",
+   "address": "4400 Fifth Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "MI"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "016",
+   "fms_name": "Alumni House",
+   "fms_abbreviation": "AH",
+   "address": "5017 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "AH"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "017",
+   "fms_name": "Hamburg Hall",
+   "fms_abbreviation": "HBH",
+   "address": "4800 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "HBH"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "018",
+   "fms_name": "Elliot Dunlap Smith Hall",
+   "fms_abbreviation": "EDS",
+   "address": "4802 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "EDS"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "023",
+   "fms_name": "East Campus Garage",
+   "fms_abbreviation": "ECG",
+   "address": "5060 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "ECG"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/27574237 matched by name and address.",
+   "osm": [
+    "way/27574237"
+   ],
+   "partial_footprint": false
+  },
+  {
+   "fms_id": "024",
+   "fms_name": "Software Engineering Institute",
+   "fms_abbreviation": "SEI",
+   "address": "4500 Fifth Ave.",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "025",
+   "fms_name": "South Craig 407",
+   "fms_abbreviation": "4SC",
+   "address": "407-409 South Craig St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "4SC"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "026",
+   "fms_name": "NREC-40th",
+   "fms_abbreviation": "NR",
+   "address": "10 40th St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "NR"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/297202239 matched by name and address. The drawing outline and the OSM outline differ noticeably, so the pose is capped at tier C pending review.",
+   "osm": [
+    "way/297202239"
+   ],
+   "partial_footprint": false,
+   "confidence_cap": "C"
+  },
+  {
+   "fms_id": "027",
+   "fms_name": "Bramer House & Garage",
+   "fms_abbreviation": "BR",
+   "address": "1045 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "BR"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "028",
+   "fms_name": "Newell Simon Hall",
+   "fms_abbreviation": "NSH",
+   "address": "4804 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "NSH"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "032",
+   "fms_name": "Penn 6555",
+   "fms_abbreviation": "PE",
+   "address": "6555 Penn Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "PE"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/534179491 matched by street address. The FMS floors cover only part of this footprint (tenant space or multi-building site), so orientation is checked by containment and is capped at tier C.",
+   "osm": [
+    "way/534179491"
+   ],
+   "partial_footprint": true,
+   "confidence_cap": "C"
+  },
+  {
+   "fms_id": "033",
+   "fms_name": "Roberts Engineering Hall",
+   "fms_abbreviation": "REH",
+   "address": "364 Hamerschlag Dr.",
+   "city": "Pittsburgh",
+   "codes": [
+    "REH"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "034",
+   "fms_name": "Purnell Center for the Arts",
+   "fms_abbreviation": "PCA",
+   "address": "5004 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "PCA"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "036",
+   "fms_name": "Posner Center",
+   "fms_abbreviation": "PC",
+   "address": "4964 Margaret Morrison St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "PC"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "037",
+   "fms_name": "University Technology Development Center",
+   "fms_abbreviation": "UT",
+   "address": "4516 Henry St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "UT"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "038",
+   "fms_name": "Forbes 4615",
+   "fms_abbreviation": "FRB",
+   "address": "4615 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "FRB"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "040",
+   "fms_name": "Facilities Management Services",
+   "fms_abbreviation": "FMS",
+   "address": "233 Hamerschlag Dr.",
+   "city": "Pittsburgh",
+   "codes": [
+    "FM"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "041",
+   "fms_name": "Pittsburgh Technology Center",
+   "fms_abbreviation": "PTC",
+   "address": "700 Technology Dr.",
+   "city": "Pittsburgh",
+   "codes": [
+    "PTC"
+   ],
+   "control": "osm",
+   "note": "County address point for 700 Technology Drive lies on OpenStreetMap way/302576443.",
+   "osm": [
+    "way/302576443"
+   ],
+   "partial_footprint": false
+  },
+  {
+   "fms_id": "043",
+   "fms_name": "Gesling Stadium",
+   "fms_abbreviation": "GS",
+   "address": "5060 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GS"
+   ],
+   "control": null,
+   "note": "No geographic footprint in the offline sources; awaiting OSM/GIS control."
+  },
+  {
+   "fms_id": "049",
+   "fms_name": "Scott Hall",
+   "fms_abbreviation": "SC",
+   "address": "346 Hamerschlag Dr.",
+   "city": "Pittsburgh",
+   "codes": [
+    "SC"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "050",
+   "fms_name": "Mudge House",
+   "fms_abbreviation": "MUD",
+   "address": "1000 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "MUD"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "051",
+   "fms_name": "Morewood Gardens",
+   "fms_abbreviation": "MOR",
+   "address": "1060 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "MOR"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "052",
+   "fms_name": "Morewood E-Tower",
+   "fms_abbreviation": "MOE",
+   "address": "4921 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "MOE"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "053",
+   "fms_name": "McGill House",
+   "fms_abbreviation": "MCG",
+   "address": "5128 Margaret Morrison St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "MCG"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "054",
+   "fms_name": "Hamerschlag House",
+   "fms_abbreviation": "HAM",
+   "address": "5122 Skibo Dr.",
+   "city": "Pittsburgh",
+   "codes": [
+    "HAM"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "055",
+   "fms_name": "Henderson House",
+   "fms_abbreviation": "HEN",
+   "address": "5118 Skibo Dr.",
+   "city": "Pittsburgh",
+   "codes": [
+    "HEN"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "056",
+   "fms_name": "Welch House",
+   "fms_abbreviation": "WEL",
+   "address": "5110 Skibo Dr.",
+   "city": "Pittsburgh",
+   "codes": [
+    "WEL"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "057",
+   "fms_name": "Scobell House",
+   "fms_abbreviation": "SCO",
+   "address": "5120 Margaret Morrison St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "SCO"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "058",
+   "fms_name": "Boss House",
+   "fms_abbreviation": "BOS",
+   "address": "5126 Margaret Morrison St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "BOS"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "059",
+   "fms_name": "Spirit House",
+   "fms_abbreviation": "SPT",
+   "address": "5170 Margaret Morrison St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "SPT"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "062",
+   "fms_name": "Donner House",
+   "fms_abbreviation": "DON",
+   "address": "5115 Margaret Morrison St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "DON"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "063",
+   "fms_name": "Woodlawn Apartments",
+   "fms_abbreviation": "WOO",
+   "address": "5176 Margaret Morrison St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "WOO"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "064",
+   "fms_name": "Roselawn Houses-1,3,5,7",
+   "fms_abbreviation": "ROS",
+   "address": "11 Roselawn Terrace",
+   "city": "Pittsburgh",
+   "codes": [
+    "ROS3"
+   ],
+   "control": "historical",
+   "note": "County address points for 11 Roselawn Terrace (units 1, 3, 5, 7) lie in the ROS3 footprint."
+  },
+  {
+   "fms_id": "065",
+   "fms_name": "Roselawn Houses-2,4,6,8",
+   "fms_abbreviation": "ROS",
+   "address": "10 Roselawn Terrace",
+   "city": "Pittsburgh",
+   "codes": [
+    "ROS1"
+   ],
+   "control": "historical",
+   "note": "Matched to ROS1 by address: OSM way/27591588 (the ROS1 footprint) is tagged 10 Roselawn Terrace."
+  },
+  {
+   "fms_id": "066",
+   "fms_name": "Roselawn Houses-10,12,14,16",
+   "fms_abbreviation": "ROS",
+   "address": "28 Roselawn Terrace",
+   "city": "Pittsburgh",
+   "codes": [
+    "ROS2"
+   ],
+   "control": "historical",
+   "note": "County address points for 28 Roselawn Terrace (units 10-16) lie in the ROS2 footprint."
+  },
+  {
+   "fms_id": "067",
+   "fms_name": "Roselawn House-15",
+   "fms_abbreviation": "ROS",
+   "address": "15 Roselawn Terrace",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "15 Roselawn Terrace has no county address point and no matching OSM building, so it cannot be placed from data."
+  },
+  {
+   "fms_id": "068",
+   "fms_name": "Margaret Morrison Apartments A",
+   "fms_abbreviation": "MMA",
+   "address": "5148 Skibo Dr.",
+   "city": "Pittsburgh",
+   "codes": [
+    "MMA"
+   ],
+   "control": "historical",
+   "note": "County address point for 5148 Skibo Drive lies in the MMA footprint."
+  },
+  {
+   "fms_id": "069",
+   "fms_name": "Margaret Morrison Apartments B",
+   "fms_abbreviation": null,
+   "address": "5142 Skibo Dr.",
+   "city": "Pittsburgh",
+   "codes": [
+    "MMB"
+   ],
+   "control": "osm",
+   "note": "County address point for 5142 Skibo Drive lies on OpenStreetMap way/27591674.",
+   "osm": [
+    "way/27591674"
+   ],
+   "partial_footprint": false
+  },
+  {
+   "fms_id": "070",
+   "fms_name": "Margaret Morrison Apartments C & Plaza",
+   "fms_abbreviation": null,
+   "address": "5147 Skibo Dr. / 5132-5142 Margaret Morrison St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "MMC"
+   ],
+   "control": "osm",
+   "note": "County address point for 5147 Skibo Drive / 5132-5142 Margaret Morrison Street lies on OpenStreetMap way/27591646 + way/27591621.",
+   "osm": [
+    "way/27591646",
+    "way/27591621"
+   ],
+   "partial_footprint": false
+  },
+  {
+   "fms_id": "072",
+   "fms_name": "Fifth & Clyde House",
+   "fms_abbreviation": "FCL",
+   "address": "4735 Fifth Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "FCL"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "073",
+   "fms_name": "Scaife Hall",
+   "fms_abbreviation": "SH",
+   "address": "4805 Frew St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "SH"
+   ],
+   "control": "osm",
+   "osm": [
+    "way/27550292"
+   ],
+   "partial_footprint": false,
+   "note": "The historical footprint is the old Scaife Hall (overlap 21% with the current building); the current OpenStreetMap outline of the rebuilt Scaife Hall is used instead."
+  },
+  {
+   "fms_id": "074",
+   "fms_name": "Penn 6543",
+   "fms_abbreviation": null,
+   "address": "6543 Penn Ave.",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "080",
+   "fms_name": "Cohon University Center",
+   "fms_abbreviation": "CUC",
+   "address": "5034 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "CUC"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "081",
+   "fms_name": "Resnik House",
+   "fms_abbreviation": "RES",
+   "address": "5125 Margaret Morrison St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "RES"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "082",
+   "fms_name": "West Wing",
+   "fms_abbreviation": "WWG",
+   "address": "5125 Margaret Morrison St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "WWG"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "083",
+   "fms_name": "Morewood 1091",
+   "fms_abbreviation": "GQ",
+   "address": "1091 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GQ5"
+   ],
+   "control": "historical",
+   "shared_footprint": true,
+   "note": "Greek Quad duplex; the county address point for this house lies in this footprint (config/address_points.json), and the pose is chosen so the house half contains its own address point."
+  },
+  {
+   "fms_id": "084",
+   "fms_name": "Morewood 1085",
+   "fms_abbreviation": "GQ",
+   "address": "1085 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GQ5"
+   ],
+   "control": "historical",
+   "shared_footprint": true,
+   "note": "Greek Quad duplex; the county address point for this house lies in this footprint (config/address_points.json), and the pose is chosen so the house half contains its own address point."
+  },
+  {
+   "fms_id": "085",
+   "fms_name": "Morewood 1079",
+   "fms_abbreviation": "GQ",
+   "address": "1079 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GQ4"
+   ],
+   "control": "historical",
+   "shared_footprint": true,
+   "note": "Greek Quad duplex; the county address point for this house lies in this footprint (config/address_points.json), and the pose is chosen so the house half contains its own address point."
+  },
+  {
+   "fms_id": "086",
+   "fms_name": "Morewood 1077",
+   "fms_abbreviation": "GQ",
+   "address": "1077 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GQ4"
+   ],
+   "control": "historical",
+   "shared_footprint": true,
+   "note": "Greek Quad duplex; the county address point for this house lies in this footprint (config/address_points.json), and the pose is chosen so the house half contains its own address point."
+  },
+  {
+   "fms_id": "087",
+   "fms_name": "Morewood 1071",
+   "fms_abbreviation": "GQ",
+   "address": "1071 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GQ3"
+   ],
+   "control": "historical",
+   "shared_footprint": true,
+   "note": "Greek Quad duplex; the county address point for this house lies in this footprint (config/address_points.json), and the pose is chosen so the house half contains its own address point."
+  },
+  {
+   "fms_id": "088",
+   "fms_name": "Morewood 1069",
+   "fms_abbreviation": "GQ",
+   "address": "1069 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GQ3"
+   ],
+   "control": "historical",
+   "shared_footprint": true,
+   "note": "Greek Quad duplex; the county address point for this house lies in this footprint (config/address_points.json), and the pose is chosen so the house half contains its own address point."
+  },
+  {
+   "fms_id": "089",
+   "fms_name": "Forbes 5033",
+   "fms_abbreviation": "GQ",
+   "address": "5033 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GQ6"
+   ],
+   "control": "historical",
+   "shared_footprint": true,
+   "note": "Greek Quad duplex; the county address point for this house lies in this footprint (config/address_points.json), and the pose is chosen so the house half contains its own address point."
+  },
+  {
+   "fms_id": "090",
+   "fms_name": "Forbes 5031",
+   "fms_abbreviation": "GQ",
+   "address": "5031 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GQ6"
+   ],
+   "control": "historical",
+   "shared_footprint": true,
+   "note": "Greek Quad duplex; the county address point for this house lies in this footprint (config/address_points.json), and the pose is chosen so the house half contains its own address point."
+  },
+  {
+   "fms_id": "091",
+   "fms_name": "Morewood 1055",
+   "fms_abbreviation": "GQ",
+   "address": "1055 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GQ2"
+   ],
+   "control": "historical",
+   "shared_footprint": true,
+   "note": "Greek Quad duplex; the county address point for this house lies in this footprint (config/address_points.json), and the pose is chosen so the house half contains its own address point."
+  },
+  {
+   "fms_id": "092",
+   "fms_name": "Morewood 1057",
+   "fms_abbreviation": "GQ",
+   "address": "1057 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GQ2"
+   ],
+   "control": "historical",
+   "shared_footprint": true,
+   "note": "Greek Quad duplex; the county address point for this house lies in this footprint (config/address_points.json), and the pose is chosen so the house half contains its own address point."
+  },
+  {
+   "fms_id": "093",
+   "fms_name": "Morewood 1063",
+   "fms_abbreviation": "GQ",
+   "address": "1063 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GQ1"
+   ],
+   "control": "historical",
+   "shared_footprint": true,
+   "note": "Greek Quad duplex; the county address point for this house lies in this footprint (config/address_points.json), and the pose is chosen so the house half contains its own address point."
+  },
+  {
+   "fms_id": "094",
+   "fms_name": "Morewood 1065",
+   "fms_abbreviation": "GQ",
+   "address": "1065 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GQ1"
+   ],
+   "control": "historical",
+   "shared_footprint": true,
+   "note": "Greek Quad duplex; the county address point for this house lies in this footprint (config/address_points.json), and the pose is chosen so the house half contains its own address point."
+  },
+  {
+   "fms_id": "095",
+   "fms_name": "Morewood Garages & Workshops",
+   "fms_abbreviation": null,
+   "address": "1067 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "096",
+   "fms_name": "Stever House",
+   "fms_abbreviation": "STE",
+   "address": "1030 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "STE"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "097",
+   "fms_name": "Residence on Fifth",
+   "fms_abbreviation": "ROF",
+   "address": "4700 Fifth Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "ROF"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "110",
+   "fms_name": "Gates and Hillman Centers & Garage",
+   "fms_abbreviation": "GHC",
+   "address": "4902 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GHC"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "112",
+   "fms_name": "Tepper Building & Garage",
+   "fms_abbreviation": "TEP",
+   "address": "4765 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "TEP"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "114",
+   "fms_name": "TCS Hall & Garage",
+   "fms_abbreviation": "TCS",
+   "address": "4665 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "TCS"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "116",
+   "fms_name": "ANSYS Hall",
+   "fms_abbreviation": "AN",
+   "address": "4815 Frew St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "AN"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "118",
+   "fms_name": "Forbes Beeler Apartments",
+   "fms_abbreviation": "FBA",
+   "address": "5087 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "FBA"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "139",
+   "fms_name": "Dithridge Street Garage",
+   "fms_abbreviation": "DS",
+   "address": "211 South Dithridge St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "DS"
+   ],
+   "control": "osm",
+   "note": "County address point for 211 South Dithridge Street lies on OpenStreetMap way/44150733. The drawing covers only part of that outline, so the pose is capped at tier C.",
+   "osm": [
+    "way/44150733"
+   ],
+   "partial_footprint": true,
+   "confidence_cap": "C"
+  },
+  {
+   "fms_id": "140",
+   "fms_name": "South Craig 300",
+   "fms_abbreviation": "3SC",
+   "address": "300 South Craig St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "3SC"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "141",
+   "fms_name": "South Craig 417",
+   "fms_abbreviation": "CC",
+   "address": "417 South Craig St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "CC"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "144",
+   "fms_name": "Fifth 4802 (WQED)",
+   "fms_abbreviation": "WQ",
+   "address": "4802 Fifth Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "WQ"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "157",
+   "fms_name": "Wilson 4301",
+   "fms_abbreviation": null,
+   "address": "4301 Wilson Blvd.",
+   "city": "Arlington",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "165",
+   "fms_name": null,
+   "fms_abbreviation": null,
+   "address": null,
+   "city": null,
+   "codes": [],
+   "control": null,
+   "note": "Listed in room report only; no Building Details record, site unknown."
+  },
+  {
+   "fms_id": "168",
+   "fms_name": "PPG Place 6",
+   "fms_abbreviation": null,
+   "address": "Six PPG Place",
+   "city": "Pittsburgh",
+   "codes": [
+    "PPG6"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/202871660 matched by street address. The FMS floors cover only part of this footprint (tenant space or multi-building site), so orientation is checked by containment and is capped at tier C.",
+   "osm": [
+    "way/202871660"
+   ],
+   "partial_footprint": true,
+   "confidence_cap": "C"
+  },
+  {
+   "fms_id": "175",
+   "fms_name": "Fifth 4570",
+   "fms_abbreviation": null,
+   "address": "4570 Fifth Ave.",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "176",
+   "fms_name": null,
+   "fms_abbreviation": null,
+   "address": null,
+   "city": null,
+   "codes": [],
+   "control": null,
+   "note": "Listed in room report only; no Building Details record, site unknown."
+  },
+  {
+   "fms_id": "177",
+   "fms_name": "Maryland 100 NE",
+   "fms_abbreviation": null,
+   "address": "100-110 Maryland Ave. NE",
+   "city": "Washington",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "180",
+   "fms_name": "Wilson 4401",
+   "fms_abbreviation": null,
+   "address": "4401 Wilson Blvd.",
+   "city": "Arlington",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "181",
+   "fms_name": "Hall of States",
+   "fms_abbreviation": null,
+   "address": "400/444 N. Capital St. NW",
+   "city": "Washington",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "187",
+   "fms_name": "Bakery Square-Bldg 2",
+   "fms_abbreviation": "BK2",
+   "address": "6425 Penn Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "BK2"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/322188342 matched by name and address.",
+   "osm": [
+    "way/322188342"
+   ],
+   "partial_footprint": false
+  },
+  {
+   "fms_id": "190",
+   "fms_name": "Landscape Support",
+   "fms_abbreviation": "FR",
+   "address": "535 South Neville St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "FR"
+   ],
+   "control": null,
+   "note": "The county address point does not lie on any mapped building (lot or yard structure)."
+  },
+  {
+   "fms_id": "191",
+   "fms_name": "Salt House 1",
+   "fms_abbreviation": null,
+   "address": "535 South Neville St.",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "192",
+   "fms_name": "Salt House 2",
+   "fms_abbreviation": null,
+   "address": "535 South Neville St.",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "193",
+   "fms_name": "Melwood 477",
+   "fms_abbreviation": "MEL",
+   "address": "477 Melwood Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "MEL"
+   ],
+   "control": "osm",
+   "note": "County address point for 477 Melwood Avenue lies on OpenStreetMap way/543157941. The drawing covers only part of that outline, so the pose is capped at tier C.",
+   "osm": [
+    "way/543157941"
+   ],
+   "partial_footprint": true,
+   "confidence_cap": "C"
+  },
+  {
+   "fms_id": "195",
+   "fms_name": "Posner Hall",
+   "fms_abbreviation": null,
+   "address": "4980 Margaret Morrison St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "POS"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "197",
+   "fms_name": "South Neville Lot",
+   "fms_abbreviation": null,
+   "address": "485 South Neville St",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "The county address point does not lie on any mapped building (lot or yard structure)."
+  },
+  {
+   "fms_id": "198",
+   "fms_name": "Bakery Square-Bldg 3",
+   "fms_abbreviation": "BK3",
+   "address": "6501 Living Place",
+   "city": "Pittsburgh",
+   "codes": [
+    "BK3"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/778509399 matched by name and address. The FMS floors cover only part of this footprint (tenant space or multi-building site), so orientation is checked by containment and is capped at tier C.",
+   "osm": [
+    "way/778509399"
+   ],
+   "partial_footprint": true,
+   "confidence_cap": "C"
+  },
+  {
+   "fms_id": "209",
+   "fms_name": "Fairfax Apartments",
+   "fms_abbreviation": "FAF",
+   "address": "4614 Fifth Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "FAF"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "225",
+   "fms_name": "Henry 4616",
+   "fms_abbreviation": "INI",
+   "address": "4616 Henry St. / 4617 Winthrop St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "INI"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "226",
+   "fms_name": "South Craig 311",
+   "fms_abbreviation": "CA",
+   "address": "311 South Craig St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "CA"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/44156182 matched by street address.",
+   "osm": [
+    "way/44156182"
+   ],
+   "partial_footprint": false
+  },
+  {
+   "fms_id": "227",
+   "fms_name": "Winthrop 4609",
+   "fms_abbreviation": "GL",
+   "address": "4609 Winthrop St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "GL"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/44156183 matched by street address.",
+   "osm": [
+    "way/44156183"
+   ],
+   "partial_footprint": false
+  },
+  {
+   "fms_id": "236",
+   "fms_name": "South Craig 319",
+   "fms_abbreviation": null,
+   "address": "319 South Craig St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "SC319"
+   ],
+   "control": "osm",
+   "note": "County address point for 319 South Craig Street lies on OpenStreetMap way/173058901.",
+   "osm": [
+    "way/173058901"
+   ],
+   "partial_footprint": false
+  },
+  {
+   "fms_id": "238",
+   "fms_name": "Henry 4620",
+   "fms_abbreviation": "PO",
+   "address": "4620 Henry St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "PO"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "242",
+   "fms_name": "NREC-Lott",
+   "fms_abbreviation": null,
+   "address": "234 Lott Rd.",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "243",
+   "fms_name": "NREC-Lebanon",
+   "fms_abbreviation": null,
+   "address": "1200 Lebanon Rd.",
+   "city": "West Mifflin",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "252",
+   "fms_name": "South Craig 205",
+   "fms_abbreviation": "2SC",
+   "address": "205 South Craig St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "2SC"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "256",
+   "fms_name": "Fifth 4721",
+   "fms_abbreviation": "MC",
+   "address": "4721 Fifth Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "MC"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "258",
+   "fms_name": "Clyde House",
+   "fms_abbreviation": "CLY",
+   "address": "624 Clyde St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "CLY"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "272",
+   "fms_name": "Henry 4618",
+   "fms_abbreviation": null,
+   "address": "4618 Henry St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "HN4618"
+   ],
+   "control": "osm",
+   "note": "County address point for 4618 Henry Street lies on OpenStreetMap way/543159705.",
+   "osm": [
+    "way/543159705"
+   ],
+   "partial_footprint": false
+  },
+  {
+   "fms_id": "273",
+   "fms_name": "Highlands Apartments",
+   "fms_abbreviation": "HIL",
+   "address": "618 Clyde St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "HIL"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "280",
+   "fms_name": "Mehrabian Collaborative Innovation Center",
+   "fms_abbreviation": "CIC",
+   "address": "4720 Forbes Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "CIC"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "286",
+   "fms_name": "Hazelwood Green-Mill 19",
+   "fms_abbreviation": null,
+   "address": "4501 Lytle St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "M19"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/130356392 matched by street address. The FMS floors cover only part of this footprint (tenant space or multi-building site), so orientation is checked by containment and is capped at tier C.",
+   "osm": [
+    "way/130356392"
+   ],
+   "partial_footprint": true,
+   "confidence_cap": "C"
+  },
+  {
+   "fms_id": "289",
+   "fms_name": "Fifth Neville Apartments",
+   "fms_abbreviation": "FIF",
+   "address": "4705 Fifth Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "FIF"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "290",
+   "fms_name": "South Craig 203",
+   "fms_abbreviation": null,
+   "address": "203 South Craig St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "SC203"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/172658859 matched by street address.",
+   "osm": [
+    "way/172658859"
+   ],
+   "partial_footprint": false
+  },
+  {
+   "fms_id": "292",
+   "fms_name": "Neville Apartments",
+   "fms_abbreviation": "NVL",
+   "address": "617 North Neville St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "NVL"
+   ],
+   "control": "historical"
+  },
+  {
+   "fms_id": "293",
+   "fms_name": "NREC-48TH",
+   "fms_abbreviation": null,
+   "address": "270 48th St.",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "294",
+   "fms_name": "Etna Warehouse",
+   "fms_abbreviation": null,
+   "address": "475 Butler St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "ETNA"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/251265670 matched by street address.",
+   "osm": [
+    "way/251265670"
+   ],
+   "partial_footprint": false
+  },
+  {
+   "fms_id": "297",
+   "fms_name": "Murray 1723",
+   "fms_abbreviation": "SQH",
+   "address": "1723-1727 Murray Ave.",
+   "city": "Pittsburgh",
+   "codes": [
+    "SQH"
+   ],
+   "control": "osm",
+   "note": "County address point for 1723 Murray Avenue lies on OpenStreetMap way/505955738. The drawing covers only part of that outline, so the pose is capped at tier C.",
+   "osm": [
+    "way/505955738"
+   ],
+   "partial_footprint": true,
+   "confidence_cap": "C"
+  },
+  {
+   "fms_id": "301",
+   "fms_name": "Robotics Innovation Center",
+   "fms_abbreviation": "RIC",
+   "address": "4601 Composite St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "RIC"
+   ],
+   "control": null,
+   "note": "The county address point (4601 Composite Street) has no OpenStreetMap building yet; the Robotics Innovation Center is newer than the mapped data."
+  },
+  {
+   "fms_id": "302",
+   "fms_name": "Pine 88",
+   "fms_abbreviation": null,
+   "address": "88 Pine St.",
+   "city": "New York City",
+   "codes": [
+    "PINE88"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/278076370 matched by street address. The FMS floors cover only part of this footprint (tenant space or multi-building site), so orientation is checked by containment and is capped at tier C.",
+   "osm": [
+    "way/278076370"
+   ],
+   "partial_footprint": true,
+   "confidence_cap": "C"
+  },
+  {
+   "fms_id": "303",
+   "fms_name": "Highmark Center",
+   "fms_abbreviation": "HMC",
+   "address": "100 Tech St.",
+   "city": "Pittsburgh",
+   "codes": [
+    "HMC"
+   ],
+   "control": "osm",
+   "note": "Footprint from OpenStreetMap way/1039908831 matched by name and address.",
+   "osm": [
+    "way/1039908831"
+   ],
+   "partial_footprint": false
+  },
+  {
+   "fms_id": "306",
+   "fms_name": null,
+   "fms_abbreviation": null,
+   "address": null,
+   "city": null,
+   "codes": [],
+   "control": null,
+   "note": "Listed in room report only; no Building Details record, site unknown."
+  },
+  {
+   "fms_id": "307",
+   "fms_name": "Mudge House-Pavilion",
+   "fms_abbreviation": null,
+   "address": "1000 Morewood Ave.",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "308",
+   "fms_name": "Fairfax Apartments Annex",
+   "fms_abbreviation": null,
+   "address": "4630 5th Ave.",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "309",
+   "fms_name": null,
+   "fms_abbreviation": null,
+   "address": null,
+   "city": null,
+   "codes": [],
+   "control": null,
+   "note": "Listed in room report only; no Building Details record, site unknown."
+  },
+  {
+   "fms_id": "311",
+   "fms_name": "Penn 6585",
+   "fms_abbreviation": null,
+   "address": "6585 Penn Ave.",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "312",
+   "fms_name": "Fifth 4705-Garage",
+   "fms_abbreviation": null,
+   "address": "4705 Fifth Ave.",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  },
+  {
+   "fms_id": "314",
+   "fms_name": "821 Liberty Ave",
+   "fms_abbreviation": null,
+   "address": "821 Liberty Ave",
+   "city": "Pittsburgh",
+   "codes": [],
+   "control": null,
+   "note": "No application building code or footprint in the offline sources."
+  }
+ ]
+}

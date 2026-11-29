@@ -4,6 +4,8 @@ This repository stores the source material and generated datasets used to build 
 
 **The main task remaining is to construct the full new dataset from the raw captures. The new dataset currently contains only ANSYS Hall building and floor data.** Collecting the source material is largely complete for the available drawings; converting it into geographically aligned, searchable, and navigable map data is still in progress.
 
+[`pipeline/`](pipeline/README.md) builds the full campus dataset from the FMS capture: `cd pipeline && python -m fmsmap` writes it to `datasets/new/`. Its README describes every stage and the navigation-graph algorithm.
+
 The directory structure follows the S3 bucket’s object paths. These files were originally stored under `maps/s3-data`; that directory’s contents now live at this repository’s root. Application code and dataflow tooling live separately in the [CMU Maps repository](https://github.com/ScottyLabs/maps).
 
 ## How the data fits together

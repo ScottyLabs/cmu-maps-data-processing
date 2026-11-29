@@ -1,0 +1,113 @@
+{
+ "_comment": "Reviewed per-building pose decisions. pose_theta selects the footprint-fit candidate with that rotation (degrees); reviewed: true raises the building to tier B; source/evidence record how the decision was made (aerial = PASDA Allegheny County 2017 3-inch orthophoto). floor_shift: {level: [dx, dy]} metres east/north. Record a decision with: python -m fmsmap.decide FMS_ID CANDIDATE \"evidence\".",
+ "buildings": {
+  "005": {
+   "pose_theta": 165.81932,
+   "reviewed": true,
+   "source": "aerial",
+   "evidence": "Main corridor of floor 1 runs out to the dark entrance canopy on the east face; the alternative pose ends it in the open plaza.",
+   "codes": [
+    "WH"
+   ]
+  },
+  "026": {
+   "pose_theta": 57.52495,
+   "reviewed": true,
+   "source": "aerial",
+   "evidence": "The plan's east edge follows the long white roof along the rail line and its west edge the parking-lot side of the multi-bay roof; the alternative cuts diagonally across the roofs and overhangs the north end.",
+   "codes": [
+    "NR"
+   ]
+  },
+  "032": {
+   "pose_theta": 226.96849,
+   "reviewed": true,
+   "source": "aerial",
+   "evidence": "The plan's curved north wall follows the curved roof edge and the office strip lies under the low south-east roof; the alternative pose spills off the roof at both ends.",
+   "codes": [
+    "PE"
+   ]
+  },
+  "050": {
+   "pose_theta": 92.08881,
+   "reviewed": true,
+   "source": "aerial",
+   "evidence": "The floor's two west wings sit on the two wing buildings and the curved bays face east as on the photo; the alternative pose puts the wings across Morewood Avenue.",
+   "codes": [
+    "MUD"
+   ]
+  },
+  "055": {
+   "pose_theta": 211.04437,
+   "reviewed": true,
+   "source": "aerial",
+   "evidence": "End doors meet the two paths that reach the building from the north (curved path at the south-west end, wooden stair at the north-east end); the alternative puts them on the wooded south slope.",
+   "codes": [
+    "HEN"
+   ]
+  },
+  "056": {
+   "pose_theta": 30.82098,
+   "reviewed": true,
+   "source": "aerial",
+   "evidence": "Both door points land where paths meet the building: the walkway at the south-west corner and the path from the round plaza at mid-south; the alternative puts them on the north garden side.",
+   "codes": [
+    "WEL"
+   ]
+  },
+  "057": {
+   "pose_theta": 209.26617,
+   "reviewed": true,
+   "source": "aerial",
+   "evidence": "The lobby and stair block sits at the semicircular paved landing on the north face; the alternative puts the entrances on the driveway side away from the landing.",
+   "codes": [
+    "SCO"
+   ]
+  },
+  "059": {
+   "pose_theta": 24.48515,
+   "reviewed": true,
+   "source": "aerial",
+   "evidence": "Entry hall and front doors face the street under the front porch roof; the alternative puts them in the back yard.",
+   "codes": [
+    "SPT"
+   ]
+  },
+  "069": {
+   "pose_theta": 29.1199,
+   "reviewed": true,
+   "source": "aerial",
+   "evidence": "2022 photo: the floor's small detached space (porch or stair) sits at the north-west corner facing the plaza where a structure is visible; the previous pose put it in the trees south-east of the building, where there is nothing.",
+   "codes": [
+    "MMB"
+   ]
+  },
+  "140": {
+   "pose_theta": 95.63948,
+   "reviewed": true,
+   "source": "aerial",
+   "evidence": "The plan stays within the two roof blocks with its corridor across the junction; the alternative overhangs the east sidewalk by several metres.",
+   "codes": [
+    "3SC"
+   ]
+  },
+  "141": {
+   "pose_theta": 358.1511,
+   "reviewed": true,
+   "source": "aerial",
+   "evidence": "Corrected pose: candidate 1 lies exactly on this building's dark roof; the previously chosen pose overhung the neighbouring building to the north by about a third of its length.",
+   "codes": [
+    "CC"
+   ]
+  },
+  "297": {
+   "pose_theta": 94.03102,
+   "reviewed": true,
+   "source": "aerial",
+   "evidence": "2022 photo: the ground floor runs along the Murray Avenue face of the block with its entrance on that frontage; the alternative pose puts it in the middle of the block with no street access.",
+   "codes": [
+    "SQH"
+   ]
+  }
+ }
+}

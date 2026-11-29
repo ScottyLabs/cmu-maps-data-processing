@@ -1,0 +1,1505 @@
+{
+ "_comment": "Building outlines from OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0. Regenerate with python -m fmsmap.osmfetch.",
+ "elements": {
+  "way/27574237": {
+   "tags": {
+    "access": "destination",
+    "addr:housenumber": "5060",
+    "addr:street": "Forbes Avenue",
+    "amenity": "parking",
+    "building": "parking",
+    "fee": "yes",
+    "name": "East Campus Garage",
+    "parking": "multi-storey"
+   },
+   "outline": [
+    {
+     "latitude": 40.4441851,
+     "longitude": -79.9410244
+    },
+    {
+     "latitude": 40.4441389,
+     "longitude": -79.9410416
+    },
+    {
+     "latitude": 40.443955,
+     "longitude": -79.9411099
+    },
+    {
+     "latitude": 40.4439328,
+     "longitude": -79.9411181
+    },
+    {
+     "latitude": 40.4438846,
+     "longitude": -79.941136
+    },
+    {
+     "latitude": 40.4437693,
+     "longitude": -79.940661
+    },
+    {
+     "latitude": 40.4438127,
+     "longitude": -79.9406443
+    },
+    {
+     "latitude": 40.4435614,
+     "longitude": -79.9395136
+    },
+    {
+     "latitude": 40.4435252,
+     "longitude": -79.9395275
+    },
+    {
+     "latitude": 40.4434219,
+     "longitude": -79.9390441
+    },
+    {
+     "latitude": 40.4437279,
+     "longitude": -79.9389301
+    },
+    {
+     "latitude": 40.4437626,
+     "longitude": -79.9390972
+    },
+    {
+     "latitude": 40.4438063,
+     "longitude": -79.9393078
+    },
+    {
+     "latitude": 40.4438324,
+     "longitude": -79.9392992
+    },
+    {
+     "latitude": 40.4441263,
+     "longitude": -79.940621
+    },
+    {
+     "latitude": 40.4441067,
+     "longitude": -79.9406296
+    },
+    {
+     "latitude": 40.4441851,
+     "longitude": -79.9410244
+    }
+   ],
+   "entrances": [
+    {
+     "id": "14242046080",
+     "latitude": 40.4439328,
+     "longitude": -79.9411181,
+     "entrance": "main"
+    }
+   ],
+   "area_m2": 6459.6
+  },
+  "way/297202239": {
+   "tags": {
+    "addr:city": "Pittsburgh",
+    "addr:housenumber": "10",
+    "addr:postcode": "15201",
+    "addr:state": "PA",
+    "addr:street": "40th Street",
+    "building": "industrial",
+    "building:levels": "2",
+    "name": "National Robotics Engineering Center",
+    "note": "Part of the Robotics Institute, Carnegie Mellon University.",
+    "website": "https://www.nrec.ri.cmu.edu/",
+    "wikidata": "Q6978137",
+    "wikipedia": "en:National Robotics Engineering Center"
+   },
+   "outline": [
+    {
+     "latitude": 40.4734361,
+     "longitude": -79.9643607
+    },
+    {
+     "latitude": 40.4735739,
+     "longitude": -79.9645639
+    },
+    {
+     "latitude": 40.4733689,
+     "longitude": -79.9647362
+    },
+    {
+     "latitude": 40.4734294,
+     "longitude": -79.9648776
+    },
+    {
+     "latitude": 40.4736109,
+     "longitude": -79.964723
+    },
+    {
+     "latitude": 40.4736882,
+     "longitude": -79.9648953
+    },
+    {
+     "latitude": 40.4728211,
+     "longitude": -79.9656331
+    },
+    {
+     "latitude": 40.4726703,
+     "longitude": -79.9653288
+    },
+    {
+     "latitude": 40.4726527,
+     "longitude": -79.9652932
+    },
+    {
+     "latitude": 40.4725989,
+     "longitude": -79.9653376
+    },
+    {
+     "latitude": 40.4725052,
+     "longitude": -79.9651559
+    },
+    {
+     "latitude": 40.4725623,
+     "longitude": -79.9651073
+    },
+    {
+     "latitude": 40.4725388,
+     "longitude": -79.9650632
+    },
+    {
+     "latitude": 40.4734361,
+     "longitude": -79.9643607
+    }
+   ],
+   "entrances": [
+    {
+     "id": "11825845027",
+     "latitude": 40.4726703,
+     "longitude": -79.9653288,
+     "entrance": "main"
+    }
+   ],
+   "area_m2": 6273.1
+  },
+  "way/534179491": {
+   "tags": {
+    "addr:housenumber": "6555",
+    "addr:street": "Penn Avenue",
+    "alt_name": "Cyert Center for Early Education",
+    "building": "warehouse",
+    "name": "Carnegie Mellon University Warehouse"
+   },
+   "outline": [
+    {
+     "latitude": 40.4556767,
+     "longitude": -79.9141255
+    },
+    {
+     "latitude": 40.4557138,
+     "longitude": -79.9141742
+    },
+    {
+     "latitude": 40.4555479,
+     "longitude": -79.9143922
+    },
+    {
+     "latitude": 40.4551487,
+     "longitude": -79.9138157
+    },
+    {
+     "latitude": 40.4559559,
+     "longitude": -79.9128504
+    },
+    {
+     "latitude": 40.4557807,
+     "longitude": -79.9125974
+    },
+    {
+     "latitude": 40.4561708,
+     "longitude": -79.912131
+    },
+    {
+     "latitude": 40.4564645,
+     "longitude": -79.9125552
+    },
+    {
+     "latitude": 40.456252,
+     "longitude": -79.9132578
+    },
+    {
+     "latitude": 40.4562948,
+     "longitude": -79.9133141
+    },
+    {
+     "latitude": 40.4556767,
+     "longitude": -79.9141255
+    }
+   ],
+   "entrances": [],
+   "area_m2": 10821.6
+  },
+  "way/302576443": {
+   "tags": {
+    "building": "commercial",
+    "source": "bing;survey"
+   },
+   "outline": [
+    {
+     "latitude": 40.4324444,
+     "longitude": -79.9646533
+    },
+    {
+     "latitude": 40.4324756,
+     "longitude": -79.9647345
+    },
+    {
+     "latitude": 40.4324623,
+     "longitude": -79.9647433
+    },
+    {
+     "latitude": 40.4324729,
+     "longitude": -79.964771
+    },
+    {
+     "latitude": 40.4324861,
+     "longitude": -79.9647622
+    },
+    {
+     "latitude": 40.4325151,
+     "longitude": -79.9648378
+    },
+    {
+     "latitude": 40.4324973,
+     "longitude": -79.9648497
+    },
+    {
+     "latitude": 40.4325245,
+     "longitude": -79.9649205
+    },
+    {
+     "latitude": 40.4325355,
+     "longitude": -79.9649132
+    },
+    {
+     "latitude": 40.4326366,
+     "longitude": -79.9651772
+    },
+    {
+     "latitude": 40.4326224,
+     "longitude": -79.9651866
+    },
+    {
+     "latitude": 40.4326349,
+     "longitude": -79.9652191
+    },
+    {
+     "latitude": 40.4326514,
+     "longitude": -79.9652081
+    },
+    {
+     "latitude": 40.4327059,
+     "longitude": -79.9653504
+    },
+    {
+     "latitude": 40.432746,
+     "longitude": -79.9653239
+    },
+    {
+     "latitude": 40.4327194,
+     "longitude": -79.9652546
+    },
+    {
+     "latitude": 40.4327398,
+     "longitude": -79.9652411
+    },
+    {
+     "latitude": 40.4327125,
+     "longitude": -79.9651698
+    },
+    {
+     "latitude": 40.4328128,
+     "longitude": -79.9651035
+    },
+    {
+     "latitude": 40.4328259,
+     "longitude": -79.9651376
+    },
+    {
+     "latitude": 40.4328446,
+     "longitude": -79.9651252
+    },
+    {
+     "latitude": 40.4328592,
+     "longitude": -79.9651634
+    },
+    {
+     "latitude": 40.4329231,
+     "longitude": -79.9651211
+    },
+    {
+     "latitude": 40.4327688,
+     "longitude": -79.9647186
+    },
+    {
+     "latitude": 40.4327429,
+     "longitude": -79.9647357
+    },
+    {
+     "latitude": 40.4327267,
+     "longitude": -79.9646934
+    },
+    {
+     "latitude": 40.4327538,
+     "longitude": -79.9646754
+    },
+    {
+     "latitude": 40.4326747,
+     "longitude": -79.9644691
+    },
+    {
+     "latitude": 40.4326164,
+     "longitude": -79.9645077
+    },
+    {
+     "latitude": 40.432637,
+     "longitude": -79.9645614
+    },
+    {
+     "latitude": 40.4326187,
+     "longitude": -79.9645735
+    },
+    {
+     "latitude": 40.4326373,
+     "longitude": -79.9646221
+    },
+    {
+     "latitude": 40.4325347,
+     "longitude": -79.9646901
+    },
+    {
+     "latitude": 40.4325127,
+     "longitude": -79.9646328
+    },
+    {
+     "latitude": 40.4324942,
+     "longitude": -79.964645
+    },
+    {
+     "latitude": 40.4324866,
+     "longitude": -79.9646253
+    },
+    {
+     "latitude": 40.4324444,
+     "longitude": -79.9646533
+    }
+   ],
+   "entrances": [],
+   "area_m2": 1660.8
+  },
+  "way/27591674": {
+   "tags": {
+    "building": "residential",
+    "operator": "Carnegie Mellon University",
+    "residential": "university"
+   },
+   "outline": [
+    {
+     "latitude": 40.4416183,
+     "longitude": -79.9387942
+    },
+    {
+     "latitude": 40.4414946,
+     "longitude": -79.9387036
+    },
+    {
+     "latitude": 40.4415615,
+     "longitude": -79.9385465
+    },
+    {
+     "latitude": 40.4416851,
+     "longitude": -79.9386367
+    },
+    {
+     "latitude": 40.4416183,
+     "longitude": -79.9387942
+    }
+   ],
+   "entrances": [],
+   "area_m2": 240.4
+  },
+  "way/27591646": {
+   "tags": {
+    "building": "yes",
+    "name": "Disability Resources"
+   },
+   "outline": [
+    {
+     "latitude": 40.4420123,
+     "longitude": -79.9388357
+    },
+    {
+     "latitude": 40.4421083,
+     "longitude": -79.938611
+    },
+    {
+     "latitude": 40.4419892,
+     "longitude": -79.9385232
+    },
+    {
+     "latitude": 40.441894,
+     "longitude": -79.9387498
+    },
+    {
+     "latitude": 40.4420123,
+     "longitude": -79.9388357
+    }
+   ],
+   "entrances": [],
+   "area_m2": 330.9
+  },
+  "way/27591621": {
+   "tags": {
+    "building": "residential",
+    "building:levels": "4",
+    "name": "Delta Tau Delta House",
+    "operator": "Carnegie Mellon University",
+    "residential": "university"
+   },
+   "outline": [
+    {
+     "latitude": 40.4419256,
+     "longitude": -79.9390403
+    },
+    {
+     "latitude": 40.4419881,
+     "longitude": -79.9388869
+    },
+    {
+     "latitude": 40.4418667,
+     "longitude": -79.9388014
+    },
+    {
+     "latitude": 40.4418042,
+     "longitude": -79.9389549
+    },
+    {
+     "latitude": 40.4419256,
+     "longitude": -79.9390403
+    }
+   ],
+   "entrances": [],
+   "area_m2": 226.1
+  },
+  "way/27550292": {
+   "tags": {
+    "addr:city": "Pittsburgh",
+    "addr:housenumber": "4805",
+    "addr:postcode": "15213",
+    "addr:state": "PA",
+    "addr:street": "Frew Street",
+    "building": "university",
+    "ele": "268",
+    "gnis:feature_id": "2103470",
+    "name": "Scaife Hall",
+    "note": "Demolished 2020. Replacement under construction as of 2021.",
+    "source": "USGS Geonames"
+   },
+   "outline": [
+    {
+     "latitude": 40.4418146,
+     "longitude": -79.9476703
+    },
+    {
+     "latitude": 40.4415646,
+     "longitude": -79.9477558
+    },
+    {
+     "latitude": 40.4415014,
+     "longitude": -79.947402
+    },
+    {
+     "latitude": 40.4416957,
+     "longitude": -79.9473227
+    },
+    {
+     "latitude": 40.4416743,
+     "longitude": -79.9471979
+    },
+    {
+     "latitude": 40.4416239,
+     "longitude": -79.9469686
+    },
+    {
+     "latitude": 40.4417453,
+     "longitude": -79.9469261
+    },
+    {
+     "latitude": 40.4418069,
+     "longitude": -79.9471671
+    },
+    {
+     "latitude": 40.4418482,
+     "longitude": -79.9473942
+    },
+    {
+     "latitude": 40.4417603,
+     "longitude": -79.9474249
+    },
+    {
+     "latitude": 40.4418146,
+     "longitude": -79.9476703
+    }
+   ],
+   "entrances": [],
+   "area_m2": 1437.3
+  },
+  "way/44150733": {
+   "tags": {
+    "building": "university",
+    "ele": "278",
+    "gnis:feature_id": "2103475",
+    "layer": "1",
+    "name": "Software Engineering Institute",
+    "wikidata": "Q1760963"
+   },
+   "outline": [
+    {
+     "latitude": 40.4458454,
+     "longitude": -79.9503586
+    },
+    {
+     "latitude": 40.4458951,
+     "longitude": -79.9503616
+    },
+    {
+     "latitude": 40.4459573,
+     "longitude": -79.9503681
+    },
+    {
+     "latitude": 40.4460159,
+     "longitude": -79.9503714
+    },
+    {
+     "latitude": 40.4462546,
+     "longitude": -79.9504158
+    },
+    {
+     "latitude": 40.4465978,
+     "longitude": -79.9504549
+    },
+    {
+     "latitude": 40.4466256,
+     "longitude": -79.9504295
+    },
+    {
+     "latitude": 40.4467106,
+     "longitude": -79.9499568
+    },
+    {
+     "latitude": 40.4467076,
+     "longitude": -79.9499126
+    },
+    {
+     "latitude": 40.4466965,
+     "longitude": -79.9498988
+    },
+    {
+     "latitude": 40.4466814,
+     "longitude": -79.9498829
+    },
+    {
+     "latitude": 40.4466643,
+     "longitude": -79.9498585
+    },
+    {
+     "latitude": 40.4466533,
+     "longitude": -79.9498272
+    },
+    {
+     "latitude": 40.4466342,
+     "longitude": -79.949838
+    },
+    {
+     "latitude": 40.4466218,
+     "longitude": -79.949826
+    },
+    {
+     "latitude": 40.4466193,
+     "longitude": -79.9497994
+    },
+    {
+     "latitude": 40.4466505,
+     "longitude": -79.9498006
+    },
+    {
+     "latitude": 40.4466577,
+     "longitude": -79.9497624
+    },
+    {
+     "latitude": 40.4466544,
+     "longitude": -79.94971
+    },
+    {
+     "latitude": 40.4465149,
+     "longitude": -79.9496947
+    },
+    {
+     "latitude": 40.4465104,
+     "longitude": -79.9497743
+    },
+    {
+     "latitude": 40.4463713,
+     "longitude": -79.9497596
+    },
+    {
+     "latitude": 40.4463585,
+     "longitude": -79.9501427
+    },
+    {
+     "latitude": 40.4462761,
+     "longitude": -79.9501273
+    },
+    {
+     "latitude": 40.4462435,
+     "longitude": -79.9501236
+    },
+    {
+     "latitude": 40.446254,
+     "longitude": -79.9499169
+    },
+    {
+     "latitude": 40.4458706,
+     "longitude": -79.9498794
+    },
+    {
+     "latitude": 40.4458454,
+     "longitude": -79.9503586
+    }
+   ],
+   "entrances": [],
+   "area_m2": 4119.2
+  },
+  "way/202871660": {
+   "tags": {
+    "building": "office",
+    "building:levels": "14",
+    "name": "Six PPG Place"
+   },
+   "outline": [
+    {
+     "latitude": 40.4394194,
+     "longitude": -80.0042486
+    },
+    {
+     "latitude": 40.4397127,
+     "longitude": -80.0040578
+    },
+    {
+     "latitude": 40.4394793,
+     "longitude": -80.0034381
+    },
+    {
+     "latitude": 40.4391859,
+     "longitude": -80.0036288
+    },
+    {
+     "latitude": 40.4391948,
+     "longitude": -80.0036525
+    },
+    {
+     "latitude": 40.4394194,
+     "longitude": -80.0042486
+    }
+   ],
+   "entrances": [],
+   "area_m2": 2134.6
+  },
+  "way/322188342": {
+   "tags": {
+    "addr:housenumber": "6425",
+    "addr:street": "Penn Avenue",
+    "building": "office",
+    "building:levels": "6",
+    "name": "Bakery Office Two",
+    "source:geometry": "bing;http://bakery-square.com/introducing-bakery-2-0-2/"
+   },
+   "outline": [
+    {
+     "latitude": 40.4570861,
+     "longitude": -79.9171046
+    },
+    {
+     "latitude": 40.4570196,
+     "longitude": -79.9170078
+    },
+    {
+     "latitude": 40.4569876,
+     "longitude": -79.9169612
+    },
+    {
+     "latitude": 40.4569611,
+     "longitude": -79.9169227
+    },
+    {
+     "latitude": 40.4567086,
+     "longitude": -79.9165548
+    },
+    {
+     "latitude": 40.4564188,
+     "longitude": -79.9169034
+    },
+    {
+     "latitude": 40.4565637,
+     "longitude": -79.91711
+    },
+    {
+     "latitude": 40.456682,
+     "longitude": -79.9169678
+    },
+    {
+     "latitude": 40.4570106,
+     "longitude": -79.9174452
+    },
+    {
+     "latitude": 40.4568923,
+     "longitude": -79.9175767
+    },
+    {
+     "latitude": 40.4570514,
+     "longitude": -79.917802
+    },
+    {
+     "latitude": 40.457331,
+     "longitude": -79.9174694
+    },
+    {
+     "latitude": 40.4570861,
+     "longitude": -79.9171046
+    }
+   ],
+   "entrances": [
+    {
+     "id": "8359119193",
+     "latitude": 40.4569876,
+     "longitude": -79.9169612,
+     "entrance": "yes"
+    }
+   ],
+   "area_m2": 3516.6
+  },
+  "way/543157941": {
+   "tags": {
+    "building": "commercial"
+   },
+   "outline": [
+    {
+     "latitude": 40.4549667,
+     "longitude": -79.9532052
+    },
+    {
+     "latitude": 40.4560944,
+     "longitude": -79.9540112
+    },
+    {
+     "latitude": 40.4561158,
+     "longitude": -79.9540178
+    },
+    {
+     "latitude": 40.4561222,
+     "longitude": -79.9540063
+    },
+    {
+     "latitude": 40.4562535,
+     "longitude": -79.9537684
+    },
+    {
+     "latitude": 40.4554084,
+     "longitude": -79.9531143
+    },
+    {
+     "latitude": 40.4551431,
+     "longitude": -79.9529089
+    },
+    {
+     "latitude": 40.455023,
+     "longitude": -79.9531748
+    },
+    {
+     "latitude": 40.4549914,
+     "longitude": -79.9531504
+    },
+    {
+     "latitude": 40.4549667,
+     "longitude": -79.9532052
+    }
+   ],
+   "entrances": [],
+   "area_m2": 4149.1
+  },
+  "way/778509399": {
+   "tags": {
+    "addr:housenumber": "6501",
+    "addr:street": "Living Place",
+    "building": "office",
+    "building:levels": "9",
+    "name": "Bakery Office Three",
+    "operator": "Walnut Capital"
+   },
+   "outline": [
+    {
+     "latitude": 40.4557984,
+     "longitude": -79.9159987
+    },
+    {
+     "latitude": 40.4559684,
+     "longitude": -79.9157959
+    },
+    {
+     "latitude": 40.4559541,
+     "longitude": -79.9157751
+    },
+    {
+     "latitude": 40.4560784,
+     "longitude": -79.9156268
+    },
+    {
+     "latitude": 40.456343,
+     "longitude": -79.9160101
+    },
+    {
+     "latitude": 40.4563238,
+     "longitude": -79.916033
+    },
+    {
+     "latitude": 40.456349,
+     "longitude": -79.9160695
+    },
+    {
+     "latitude": 40.4563729,
+     "longitude": -79.9161041
+    },
+    {
+     "latitude": 40.4563872,
+     "longitude": -79.916087
+    },
+    {
+     "latitude": 40.4566452,
+     "longitude": -79.9164607
+    },
+    {
+     "latitude": 40.4563541,
+     "longitude": -79.916808
+    },
+    {
+     "latitude": 40.4562059,
+     "longitude": -79.9165934
+    },
+    {
+     "latitude": 40.4563163,
+     "longitude": -79.9164617
+    },
+    {
+     "latitude": 40.4562033,
+     "longitude": -79.9162979
+    },
+    {
+     "latitude": 40.4561843,
+     "longitude": -79.9162706
+    },
+    {
+     "latitude": 40.4561607,
+     "longitude": -79.9162365
+    },
+    {
+     "latitude": 40.4561517,
+     "longitude": -79.9162238
+    },
+    {
+     "latitude": 40.4560576,
+     "longitude": -79.9160872
+    },
+    {
+     "latitude": 40.455949,
+     "longitude": -79.9162167
+    },
+    {
+     "latitude": 40.4557984,
+     "longitude": -79.9159987
+    }
+   ],
+   "entrances": [
+    {
+     "id": "9453332512",
+     "latitude": 40.456349,
+     "longitude": -79.9160695,
+     "entrance": "main"
+    },
+    {
+     "id": "9453332513",
+     "latitude": 40.4561843,
+     "longitude": -79.9162706,
+     "entrance": "yes"
+    }
+   ],
+   "area_m2": 3382.1
+  },
+  "way/44156182": {
+   "tags": {
+    "addr:city": "Pittsburgh",
+    "addr:housenumber": "311",
+    "addr:postcode": "15213",
+    "addr:state": "PA",
+    "addr:street": "South Craig Street",
+    "building": "university"
+   },
+   "outline": [
+    {
+     "latitude": 40.4453621,
+     "longitude": -79.9483784
+    },
+    {
+     "latitude": 40.4454874,
+     "longitude": -79.9483989
+    },
+    {
+     "latitude": 40.4456627,
+     "longitude": -79.9484193
+    },
+    {
+     "latitude": 40.4456756,
+     "longitude": -79.9482067
+    },
+    {
+     "latitude": 40.4453752,
+     "longitude": -79.9481724
+    },
+    {
+     "latitude": 40.4453621,
+     "longitude": -79.9483784
+    }
+   ],
+   "entrances": [],
+   "area_m2": 602.7
+  },
+  "way/44156183": {
+   "tags": {
+    "addr:city": "Pittsburgh",
+    "addr:country": "US",
+    "addr:housenumber": "4609",
+    "addr:postcode": "15213",
+    "addr:state": "PA",
+    "addr:street": "Winthrop St",
+    "building": "university"
+   },
+   "outline": [
+    {
+     "latitude": 40.4459042,
+     "longitude": -79.9484471
+    },
+    {
+     "latitude": 40.4460545,
+     "longitude": -79.9484642
+    },
+    {
+     "latitude": 40.4460675,
+     "longitude": -79.9482668
+    },
+    {
+     "latitude": 40.4459173,
+     "longitude": -79.9482496
+    },
+    {
+     "latitude": 40.4459042,
+     "longitude": -79.9484471
+    }
+   ],
+   "entrances": [],
+   "area_m2": 281.9
+  },
+  "way/173058901": {
+   "tags": {
+    "building": "retail",
+    "source": "Bing"
+   },
+   "outline": [
+    {
+     "latitude": 40.4452297,
+     "longitude": -79.9486025
+    },
+    {
+     "latitude": 40.4452406,
+     "longitude": -79.9484361
+    },
+    {
+     "latitude": 40.4452371,
+     "longitude": -79.9484357
+    },
+    {
+     "latitude": 40.4452406,
+     "longitude": -79.9483814
+    },
+    {
+     "latitude": 40.4451631,
+     "longitude": -79.9483726
+    },
+    {
+     "latitude": 40.4451618,
+     "longitude": -79.9483918
+    },
+    {
+     "latitude": 40.4451454,
+     "longitude": -79.94839
+    },
+    {
+     "latitude": 40.4451467,
+     "longitude": -79.9483708
+    },
+    {
+     "latitude": 40.4450805,
+     "longitude": -79.9483808
+    },
+    {
+     "latitude": 40.4450628,
+     "longitude": -79.9486104
+    },
+    {
+     "latitude": 40.4452297,
+     "longitude": -79.9486025
+    }
+   ],
+   "entrances": [],
+   "area_m2": 353.7
+  },
+  "way/543159705": {
+   "tags": {
+    "building": "yes"
+   },
+   "outline": [
+    {
+     "latitude": 40.4461822,
+     "longitude": -79.9480086
+    },
+    {
+     "latitude": 40.4463405,
+     "longitude": -79.9480278
+    },
+    {
+     "latitude": 40.446346,
+     "longitude": -79.9479499
+    },
+    {
+     "latitude": 40.4461877,
+     "longitude": -79.9479307
+    },
+    {
+     "latitude": 40.4461822,
+     "longitude": -79.9480086
+    }
+   ],
+   "entrances": [],
+   "area_m2": 117.3
+  },
+  "way/130356392": {
+   "tags": {
+    "building": "office",
+    "name": "Mill 19",
+    "source": "bing",
+    "source:name": "http://www.p4pittsburgh.org/almono-site.html"
+   },
+   "outline": [
+    {
+     "latitude": 40.4148163,
+     "longitude": -79.9477199
+    },
+    {
+     "latitude": 40.4147518,
+     "longitude": -79.9476862
+    },
+    {
+     "latitude": 40.4147758,
+     "longitude": -79.9476076
+    },
+    {
+     "latitude": 40.4145808,
+     "longitude": -79.9475055
+    },
+    {
+     "latitude": 40.4145918,
+     "longitude": -79.9474696
+    },
+    {
+     "latitude": 40.414415,
+     "longitude": -79.9473771
+    },
+    {
+     "latitude": 40.4143829,
+     "longitude": -79.947482
+    },
+    {
+     "latitude": 40.4142994,
+     "longitude": -79.9474383
+    },
+    {
+     "latitude": 40.4141828,
+     "longitude": -79.9478198
+    },
+    {
+     "latitude": 40.4176519,
+     "longitude": -79.9496356
+    },
+    {
+     "latitude": 40.4177662,
+     "longitude": -79.9492618
+    },
+    {
+     "latitude": 40.417655,
+     "longitude": -79.9492036
+    },
+    {
+     "latitude": 40.4176763,
+     "longitude": -79.949134
+    },
+    {
+     "latitude": 40.4176526,
+     "longitude": -79.9491216
+    },
+    {
+     "latitude": 40.4176558,
+     "longitude": -79.9491109
+    },
+    {
+     "latitude": 40.4175968,
+     "longitude": -79.94908
+    },
+    {
+     "latitude": 40.4176059,
+     "longitude": -79.9490501
+    },
+    {
+     "latitude": 40.4175514,
+     "longitude": -79.9490216
+    },
+    {
+     "latitude": 40.4175187,
+     "longitude": -79.9491283
+    },
+    {
+     "latitude": 40.4175084,
+     "longitude": -79.9491229
+    },
+    {
+     "latitude": 40.4175228,
+     "longitude": -79.949076
+    },
+    {
+     "latitude": 40.415533,
+     "longitude": -79.9480341
+    },
+    {
+     "latitude": 40.4155549,
+     "longitude": -79.9479624
+    },
+    {
+     "latitude": 40.4149126,
+     "longitude": -79.9476261
+    },
+    {
+     "latitude": 40.4148981,
+     "longitude": -79.9476735
+    },
+    {
+     "latitude": 40.4148398,
+     "longitude": -79.947643
+    },
+    {
+     "latitude": 40.4148163,
+     "longitude": -79.9477199
+    }
+   ],
+   "entrances": [],
+   "area_m2": 16717.9
+  },
+  "way/172658859": {
+   "tags": {
+    "addr:city": "Pittsburgh",
+    "addr:housenumber": "203",
+    "addr:postcode": "15213",
+    "addr:state": "PA",
+    "addr:street": "South Craig Street",
+    "building": "house",
+    "source": "Bing"
+   },
+   "outline": [
+    {
+     "latitude": 40.446244,
+     "longitude": -79.9487212
+    },
+    {
+     "latitude": 40.4462565,
+     "longitude": -79.9485518
+    },
+    {
+     "latitude": 40.4461929,
+     "longitude": -79.9485437
+    },
+    {
+     "latitude": 40.4461804,
+     "longitude": -79.9487131
+    },
+    {
+     "latitude": 40.446244,
+     "longitude": -79.9487212
+    }
+   ],
+   "entrances": [],
+   "area_m2": 102.6
+  },
+  "way/251265670": {
+   "tags": {
+    "addr:city": "Etna",
+    "addr:housenumber": "475",
+    "addr:postcode": "15223",
+    "addr:state": "PA",
+    "addr:street": "Butler Street",
+    "building": "industrial",
+    "name": "Forms and Surfaces, Inc."
+   },
+   "outline": [
+    {
+     "latitude": 40.5009449,
+     "longitude": -79.9458054
+    },
+    {
+     "latitude": 40.5012941,
+     "longitude": -79.9452262
+    },
+    {
+     "latitude": 40.5011499,
+     "longitude": -79.9450656
+    },
+    {
+     "latitude": 40.5012985,
+     "longitude": -79.9448435
+    },
+    {
+     "latitude": 40.5012327,
+     "longitude": -79.9447742
+    },
+    {
+     "latitude": 40.5013153,
+     "longitude": -79.9446492
+    },
+    {
+     "latitude": 40.5012661,
+     "longitude": -79.9445893
+    },
+    {
+     "latitude": 40.5012889,
+     "longitude": -79.9445537
+    },
+    {
+     "latitude": 40.5010605,
+     "longitude": -79.9442937
+    },
+    {
+     "latitude": 40.5010054,
+     "longitude": -79.944375
+    },
+    {
+     "latitude": 40.5007664,
+     "longitude": -79.9441148
+    },
+    {
+     "latitude": 40.5006338,
+     "longitude": -79.9440393
+    },
+    {
+     "latitude": 40.5005966,
+     "longitude": -79.9440733
+    },
+    {
+     "latitude": 40.5005493,
+     "longitude": -79.9440203
+    },
+    {
+     "latitude": 40.500253,
+     "longitude": -79.9445021
+    },
+    {
+     "latitude": 40.5003657,
+     "longitude": -79.944624
+    },
+    {
+     "latitude": 40.5003262,
+     "longitude": -79.9446873
+    },
+    {
+     "latitude": 40.5009509,
+     "longitude": -79.9453817
+    },
+    {
+     "latitude": 40.5008155,
+     "longitude": -79.9455958
+    },
+    {
+     "latitude": 40.5009449,
+     "longitude": -79.9458054
+    }
+   ],
+   "entrances": [],
+   "area_m2": 8777.3
+  },
+  "way/505955738": {
+   "tags": {
+    "building": "commercial",
+    "building:levels": "2",
+    "roof:levels": "0",
+    "roof:shape": "quadruple_saltbox"
+   },
+   "outline": [
+    {
+     "latitude": 40.4375223,
+     "longitude": -79.9228435
+    },
+    {
+     "latitude": 40.4375289,
+     "longitude": -79.9226162
+    },
+    {
+     "latitude": 40.4375156,
+     "longitude": -79.9226155
+    },
+    {
+     "latitude": 40.4375218,
+     "longitude": -79.9223486
+    },
+    {
+     "latitude": 40.437066,
+     "longitude": -79.9223225
+    },
+    {
+     "latitude": 40.4370476,
+     "longitude": -79.9228294
+    },
+    {
+     "latitude": 40.4375223,
+     "longitude": -79.9228435
+    }
+   ],
+   "entrances": [],
+   "area_m2": 2198.7
+  },
+  "way/278076370": {
+   "tags": {
+    "addr:city": "New York",
+    "addr:housenumber": "88",
+    "addr:postcode": "10005",
+    "addr:state": "NY",
+    "addr:street": "Pine Street",
+    "building": "office",
+    "building:colour": "white",
+    "building:levels": "33",
+    "building:material": "glass",
+    "ele": "2",
+    "gnis:feature_id": "2057545",
+    "height": "136",
+    "name": "Wall Street Plaza",
+    "nycdoitt:bin": "1000876",
+    "roof:material": "concrete",
+    "roof:shape": "flat",
+    "start_date": "1973",
+    "wikidata": "Q123674140"
+   },
+   "outline": [
+    {
+     "latitude": 40.7054175,
+     "longitude": -74.0062408
+    },
+    {
+     "latitude": 40.7055897,
+     "longitude": -74.0064477
+    },
+    {
+     "latitude": 40.7058153,
+     "longitude": -74.0061209
+    },
+    {
+     "latitude": 40.705952,
+     "longitude": -74.0059228
+    },
+    {
+     "latitude": 40.7057798,
+     "longitude": -74.0057159
+    },
+    {
+     "latitude": 40.7054175,
+     "longitude": -74.0062408
+    }
+   ],
+   "entrances": [
+    {
+     "id": "11316405021",
+     "latitude": 40.7058153,
+     "longitude": -74.0061209,
+     "entrance": "yes"
+    }
+   ],
+   "area_m2": 1559.5
+  },
+  "way/1039908831": {
+   "tags": {
+    "addr:city": "Pittsburgh",
+    "addr:housenumber": "100",
+    "addr:postcode": "15213",
+    "addr:state": "PA",
+    "addr:street": "Tech Street",
+    "building": "yes",
+    "leisure": "sports_hall",
+    "name": "Highmark Center",
+    "operator": "Carnegie Mellon University"
+   },
+   "outline": [
+    {
+     "latitude": 40.4414645,
+     "longitude": -79.9409468
+    },
+    {
+     "latitude": 40.4415534,
+     "longitude": -79.9413983
+    },
+    {
+     "latitude": 40.4408922,
+     "longitude": -79.9416334
+    },
+    {
+     "latitude": 40.4409119,
+     "longitude": -79.941735
+    },
+    {
+     "latitude": 40.440618,
+     "longitude": -79.9418398
+    },
+    {
+     "latitude": 40.4405813,
+     "longitude": -79.9416351
+    },
+    {
+     "latitude": 40.4404524,
+     "longitude": -79.9416753
+    },
+    {
+     "latitude": 40.4403814,
+     "longitude": -79.9413234
+    },
+    {
+     "latitude": 40.4408987,
+     "longitude": -79.9411406
+    },
+    {
+     "latitude": 40.4410378,
+     "longitude": -79.9410934
+    },
+    {
+     "latitude": 40.4414645,
+     "longitude": -79.9409468
+    }
+   ],
+   "entrances": [],
+   "area_m2": 5147.2
+  }
+ }
+}

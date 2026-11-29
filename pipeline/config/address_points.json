@@ -1,0 +1,419 @@
+{
+ "_comment": "Address points from Allegheny County Addressing Address Points (WPRDC, resource ddc46dc5-65bf-42d2-b67d-dd45954b25da), converted from PA State Plane South (EPSG:2272). Used to tie FMS buildings to footprints and to choose duplex poses.",
+ "buildings": {
+  "083": {
+   "address": "1091 MOREWOOD AVE",
+   "latitude": 40.4447896,
+   "longitude": -79.9425288,
+   "parcel": "0052P00066000000",
+   "units": null
+  },
+  "084": {
+   "address": "1085 MOREWOOD AVE",
+   "latitude": 40.4449246,
+   "longitude": -79.9424484,
+   "parcel": "0052P00066000000",
+   "units": null
+  },
+  "085": {
+   "address": "1079 MOREWOOD AVE",
+   "latitude": 40.4452092,
+   "longitude": -79.94235,
+   "parcel": "0052P00076000000",
+   "units": null
+  },
+  "086": {
+   "address": "1077 MOREWOOD AVE",
+   "latitude": 40.4451442,
+   "longitude": -79.9421557,
+   "parcel": "0052P00076000000",
+   "units": null
+  },
+  "087": {
+   "address": "1071 MOREWOOD AVE",
+   "latitude": 40.4450979,
+   "longitude": -79.9419308,
+   "parcel": "0052P00076000000",
+   "units": null
+  },
+  "088": {
+   "address": "1069 MOREWOOD AVE",
+   "latitude": 40.445033,
+   "longitude": -79.941734,
+   "parcel": "0052P00076000000",
+   "units": null
+  },
+  "089": {
+   "address": "5033 FORBES AVE",
+   "latitude": 40.4446435,
+   "longitude": -79.9413761,
+   "parcel": "0052P00076000000",
+   "units": null
+  },
+  "090": {
+   "address": "5031 FORBES AVE",
+   "latitude": 40.4447049,
+   "longitude": -79.9415926,
+   "parcel": "0052P00076000000",
+   "units": null
+  },
+  "091": {
+   "address": "1055 MOREWOOD AVE",
+   "latitude": 40.4458389,
+   "longitude": -79.9419509,
+   "parcel": "0052K00104000000",
+   "units": null
+  },
+  "092": {
+   "address": "1057 MOREWOOD AVE",
+   "latitude": 40.4458003,
+   "longitude": -79.9416416,
+   "parcel": "0052K00104000000",
+   "units": null
+  },
+  "093": {
+   "address": "1063 MOREWOOD AVE",
+   "latitude": 40.4455881,
+   "longitude": -79.9414136,
+   "parcel": "0052K00115000000",
+   "units": null
+  },
+  "094": {
+   "address": "1065 MOREWOOD AVE",
+   "latitude": 40.4453423,
+   "longitude": -79.941512,
+   "parcel": "0052P00076000000",
+   "units": null
+  },
+  "064": {
+   "address": "11 ROSELAWN TER",
+   "latitude": 40.4422278,
+   "longitude": -79.9381373,
+   "parcel": "0053C00109000000",
+   "units": [
+    {
+     "unit": "1",
+     "latitude": 40.4422278,
+     "longitude": -79.9381373
+    },
+    {
+     "unit": "3",
+     "latitude": 40.442183,
+     "longitude": -79.9381053
+    },
+    {
+     "unit": "5",
+     "latitude": 40.4421318,
+     "longitude": -79.9380687
+    },
+    {
+     "unit": "7",
+     "latitude": 40.4420828,
+     "longitude": -79.9380327
+    }
+   ]
+  },
+  "065": {
+   "address": "10 ROSELAWN TER",
+   "latitude": 40.4419929,
+   "longitude": -79.9383852,
+   "parcel": "0053C00110000000",
+   "units": [
+    {
+     "unit": "2",
+     "latitude": 40.4420899,
+     "longitude": -79.9384544
+    },
+    {
+     "unit": "4",
+     "latitude": 40.4420377,
+     "longitude": -79.9384251
+    },
+    {
+     "unit": "6",
+     "latitude": 40.4419929,
+     "longitude": -79.9383852
+    },
+    {
+     "unit": "8",
+     "latitude": 40.4419455,
+     "longitude": -79.9383431
+    }
+   ]
+  },
+  "066": {
+   "address": "28 ROSELAWN TER",
+   "latitude": 40.4418229,
+   "longitude": -79.93826,
+   "parcel": "0053C00114000000",
+   "units": [
+    {
+     "unit": "10",
+     "latitude": 40.4418733,
+     "longitude": -79.9382961
+    },
+    {
+     "unit": "12",
+     "latitude": 40.4418229,
+     "longitude": -79.93826
+    },
+    {
+     "unit": "14",
+     "latitude": 40.4417736,
+     "longitude": -79.938226
+    },
+    {
+     "unit": "16",
+     "latitude": 40.4417251,
+     "longitude": -79.9381914
+    }
+   ]
+  },
+  "068": {
+   "address": "5148 SKIBO DR",
+   "latitude": 40.4417746,
+   "longitude": -79.9385223,
+   "parcel": "0053C00121000000",
+   "units": [
+    {
+     "unit": "111",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "112",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "113",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "114",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "115",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "116",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "117",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "118",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "119",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "120",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "121",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "122",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "123",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "124",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "125",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "126",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "127",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "128",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "129",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    },
+    {
+     "unit": "130",
+     "latitude": 40.4417746,
+     "longitude": -79.9385223
+    }
+   ]
+  },
+  "069": {
+   "address": "5142 SKIBO DR",
+   "latitude": 40.4415822,
+   "longitude": -79.9386752,
+   "parcel": "0053C00002000000",
+   "units": [
+    {
+     "unit": "131",
+     "latitude": 40.4415822,
+     "longitude": -79.9386752
+    },
+    {
+     "unit": "132",
+     "latitude": 40.4415822,
+     "longitude": -79.9386752
+    },
+    {
+     "unit": "133",
+     "latitude": 40.4415822,
+     "longitude": -79.9386752
+    },
+    {
+     "unit": "134",
+     "latitude": 40.4415822,
+     "longitude": -79.9386752
+    }
+   ]
+  },
+  "070": {
+   "address": "5147 SKIBO DR",
+   "latitude": 40.4419238,
+   "longitude": -79.9387292,
+   "parcel": "0053C00117000000",
+   "units": [
+    {
+     "unit": "101",
+     "latitude": 40.4419238,
+     "longitude": -79.9387292
+    },
+    {
+     "unit": "102",
+     "latitude": 40.4419238,
+     "longitude": -79.9387292
+    },
+    {
+     "unit": "103",
+     "latitude": 40.4419238,
+     "longitude": -79.9387292
+    },
+    {
+     "unit": "104",
+     "latitude": 40.4419238,
+     "longitude": -79.9387292
+    },
+    {
+     "unit": "105",
+     "latitude": 40.4419238,
+     "longitude": -79.9387292
+    }
+   ]
+  },
+  "041": {
+   "address": "700 TECHNOLOGY DR",
+   "latitude": 40.4326819,
+   "longitude": -79.9648934,
+   "parcel": "0029A00307000000",
+   "units": null
+  },
+  "139": {
+   "address": "211 S DITHRIDGE ST",
+   "latitude": 40.4458833,
+   "longitude": -79.9502667,
+   "parcel": "0027M00232000000",
+   "units": null
+  },
+  "193": {
+   "address": "477 MELWOOD AVE",
+   "latitude": 40.4559497,
+   "longitude": -79.953723,
+   "parcel": "0026L00027000000",
+   "units": null
+  },
+  "236": {
+   "address": "319 S CRAIG ST",
+   "latitude": 40.4450942,
+   "longitude": -79.9484761,
+   "parcel": "0052N00267000000",
+   "units": null
+  },
+  "272": {
+   "address": "4618 HENRY ST",
+   "latitude": 40.4462584,
+   "longitude": -79.9479764,
+   "parcel": "0052J00181000000",
+   "units": null
+  },
+  "297": {
+   "address": "1723 MURRAY AVE",
+   "latitude": 40.4372509,
+   "longitude": -79.9227404,
+   "parcel": "0086L00029000000",
+   "units": null
+  },
+  "190": {
+   "address": "535 S NEVILLE ST",
+   "latitude": 40.442068,
+   "longitude": -79.9482488,
+   "parcel": "0028S00250000000",
+   "units": null
+  },
+  "197": {
+   "address": "485 S NEVILLE ST",
+   "latitude": 40.4442211,
+   "longitude": -79.9467781,
+   "parcel": "0028S00250000000",
+   "units": null
+  },
+  "301": {
+   "address": "4601 COMPOSITE ST",
+   "latitude": 40.4136753,
+   "longitude": -79.9466406,
+   "parcel": "0056A00143000000",
+   "units": null
+  },
+  "303": {
+   "address": "100 TECH ST",
+   "latitude": 40.4410851,
+   "longitude": -79.9412806,
+   "parcel": "0053B00050000000",
+   "units": null
+  },
+  "023": {
+   "address": "5060 FORBES AVE",
+   "latitude": 40.443782,
+   "longitude": -79.9400332,
+   "parcel": "0053B00050000000",
+   "units": null
+  }
+ }
+}
