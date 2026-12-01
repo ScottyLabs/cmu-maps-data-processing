@@ -9,3 +9,7 @@ scipy
 shapely>=2
 scikit-image
 scikit-fmm
+# review tools only (fmsmap.lidar / lidarcheck); a normal run does not need them
+laspy
+lazrs
+pyproj

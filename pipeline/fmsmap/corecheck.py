@@ -63,7 +63,18 @@ def apply(rooms, geom, placements, floor_meta, prov):
     def to_geo_ring(coords):
         return [{"latitude": round(la, 9), "longitude": round(lo, 9)} for la, lo in (geo.to_geo(x, y) for x, y in coords)]
 
-    report = {"shifted": [], "downgraded": []}
+    report = {"shifted": [], "downgraded": [], "reviewed": []}
+    # floors whose position was confirmed by review (config/georef_overrides.json, "floors_reviewed")
+    from .georef import overrides
+    reviewed = {(code, lv): why for ov in overrides().values() for code in ov.get("codes", [])
+                for lv, why in (ov.get("floors_reviewed") or {}).items()}
+
+    def keep(code, lv):
+        if (code, lv) in reviewed:
+            report["reviewed"].append({"floor": f"{code}-{lv}", "evidence": reviewed[(code, lv)]})
+            return True
+        return False
+
     for code, lvls in rooms.items():
         fc = {}
         for lv, rs in lvls.items():
@@ -98,7 +109,7 @@ def apply(rooms, geom, placements, floor_meta, prov):
             unresolved = n >= 3 and cur == 0 and not strong
             long_slide = "cross-floor registration" in src_methods and any(
                 math.hypot(*(s.get("shift_m") or [0, 0])) > 15 for s in meta["sources"]) and cur == 0
-            if unresolved or long_slide:
+            if (unresolved or long_slide) and not keep(code, lv):
                 for rid in lvls[lv]:
                     prov[rid]["placement_tier"] = "C"
                     prov[rid]["shaft_check"] = "shafts do not stack with other floors"
@@ -108,7 +119,7 @@ def apply(rooms, geom, placements, floor_meta, prov):
         if code in rooms and lv in rooms[code] and not any(
                 r["type"] in ("Elevator", "Stairs") for r in rooms[code][lv].values()):
             if any("cross-floor registration" in s.get("method", "") and math.hypot(*(s.get("shift_m") or [0, 0])) > 15
-                   for s in meta["sources"]):
+                   for s in meta["sources"]) and not keep(code, lv):
                 for rid in rooms[code][lv]:
                     prov[rid]["placement_tier"] = "C"
                     prov[rid]["shaft_check"] = "long registration slide with no shaft to confirm it"

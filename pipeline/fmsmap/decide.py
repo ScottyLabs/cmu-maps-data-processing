@@ -1,6 +1,7 @@
-"""Record a reviewed pose: python -m fmsmap.decide FMS_ID CANDIDATE "evidence text".
+"""Record a reviewed pose: python -m fmsmap.decide FMS_ID CANDIDATE "evidence text" [SOURCE].
 
-CANDIDATE is the index shown on the aerial review sheet. The pose is stored by its
+CANDIDATE is the index shown on the review sheet (aerial, or lidar from fmsmap.lidarcheck);
+SOURCE is "aerial" (default) or "lidar". The pose is stored by its
 rotation in config/georef_overrides.json, so later changes in candidate order do not
 alter the decision.
 """
@@ -24,4 +25,4 @@ def record(fid, cand, evidence, source="aerial"):
 
 
 if __name__ == "__main__":
-    print(record(sys.argv[1], int(sys.argv[2]), sys.argv[3]))
+    print(record(sys.argv[1], int(sys.argv[2]), sys.argv[3], *(sys.argv[4:5] or ["aerial"])))

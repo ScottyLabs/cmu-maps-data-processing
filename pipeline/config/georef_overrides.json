@@ -1,6 +1,14 @@
 {
- "_comment": "Reviewed per-building pose decisions. pose_theta selects the footprint-fit candidate with that rotation (degrees); reviewed: true raises the building to tier B; source/evidence record how the decision was made (aerial = PASDA Allegheny County 2017 3-inch orthophoto). floor_shift: {level: [dx, dy]} metres east/north. Record a decision with: python -m fmsmap.decide FMS_ID CANDIDATE \"evidence\".",
+ "_comment": "Reviewed per-building pose decisions. pose_theta selects the footprint-fit candidate with that rotation (degrees); reviewed: true raises the building to tier B; source/evidence record how the decision was made (aerial = PASDA Allegheny County 2017 3-inch orthophoto). floor_shift: {level: [dx, dy]} metres east/north. Record a decision with: python -m fmsmap.decide FMS_ID CANDIDATE \"evidence\". source lidar = fmsmap.lidarcheck review (USGS 3DEP 2019 point cloud). floors_reviewed: {level: evidence} keeps a floor's position out of the shaft-check downgrade (wall alignment from fmsmap.lidarcheck --floors).",
  "buildings": {
+  "004": {
+   "codes": [
+    "DH"
+   ],
+   "floors_reviewed": {
+    "E": "Wall alignment with floors D and F peaks at the placed position (within 0.2 m, 1.27 times any other shift)."
+   }
+  },
   "005": {
    "pose_theta": 165.81932,
    "reviewed": true,
@@ -9,6 +17,14 @@
    "codes": [
     "WH"
    ]
+  },
+  "007": {
+   "codes": [
+    "CFA"
+   ],
+   "floors_reviewed": {
+    "4": "Wall alignment with floor 3 peaks at the placed position (within 0.2 m, 1.39 times any other shift)."
+   }
   },
   "026": {
    "pose_theta": 57.52495,
@@ -26,6 +42,15 @@
    "evidence": "The plan's curved north wall follows the curved roof edge and the office strip lies under the low south-east roof; the alternative pose spills off the roof at both ends.",
    "codes": [
     "PE"
+   ]
+  },
+  "041": {
+   "pose_theta": 333.61645,
+   "reviewed": true,
+   "source": "lidar",
+   "evidence": "Lidar height test (rho 0.33 against 0.07) and outline test (IoU 0.912 against 0.861) both confirm this pose; the plan follows the notch around the low roof on the east side.",
+   "codes": [
+    "PTC"
    ]
   },
   "050": {
@@ -73,6 +98,24 @@
     "SPT"
    ]
   },
+  "063": {
+   "pose_theta": 209.17635,
+   "reviewed": true,
+   "source": "lidar",
+   "evidence": "Lidar outline test: IoU 0.853 against 0.811; the plan follows the roof's outer edges and its southern indentation.",
+   "codes": [
+    "WOO"
+   ]
+  },
+  "068": {
+   "pose_theta": 208.70738,
+   "reviewed": true,
+   "source": "lidar",
+   "evidence": "Lidar outline test: IoU 0.897 against 0.830; the stepped bays on both long sides follow the roof edge, while the other pose runs 2-3 m past the roof at both ends.",
+   "codes": [
+    "MMA"
+   ]
+  },
   "069": {
    "pose_theta": 29.1199,
    "reviewed": true,
@@ -98,6 +141,86 @@
    "evidence": "Corrected pose: candidate 1 lies exactly on this building's dark roof; the previously chosen pose overhung the neighbouring building to the north by about a third of its length.",
    "codes": [
     "CC"
+   ]
+  },
+  "144": {
+   "codes": [
+    "WQ"
+   ],
+   "floors_reviewed": {
+    "2": "Wall alignment with floors 1 and 3 peaks at the placed position (0 m, 1.25 times any other shift)."
+   }
+  },
+  "187": {
+   "pose_theta": 151.06036,
+   "reviewed": true,
+   "source": "lidar",
+   "evidence": "Lidar outline test: IoU 0.612 against 0.541 for the opposite orientation; the plan follows both long roof edges and the notches on the north side, while the previous pose (13 degrees off) left a third of the floor over open ground.",
+   "codes": [
+    "BK2"
+   ]
+  },
+  "225": {
+   "pose_theta": 185.14506,
+   "reviewed": true,
+   "source": "lidar",
+   "evidence": "Lidar outline test: IoU 0.771 against 0.688; the 14 x 4 m wing of the upper floors lies on roof on the north side, while the other pose put it over open ground.",
+   "codes": [
+    "INI"
+   ]
+  },
+  "227": {
+   "pose_theta": 0.81855,
+   "reviewed": true,
+   "source": "lidar",
+   "evidence": "Lidar outline test: IoU 0.826 against at most 0.676; the plan follows the roof's south-west corner, south and east edges, while the previous pose overhung the roof by about 2 m and left its east third uncovered (the OSM outline is simplified).",
+   "codes": [
+    "GL"
+   ]
+  },
+  "236": {
+   "pose_theta": 275.50575,
+   "reviewed": true,
+   "source": "lidar",
+   "evidence": "Lidar height test: rho 0.39 against at most 0.09 for every other pose; the top floor is two blocks that sit exactly on the two tall gabled roofs, and the lower east section carries only the lower floor.",
+   "codes": [
+    "SC319"
+   ]
+  },
+  "252": {
+   "pose_theta": 93.69276,
+   "reviewed": true,
+   "source": "lidar",
+   "evidence": "Lidar height test: rho 0.71 against -0.22; the top floor sits on the taller roof block.",
+   "codes": [
+    "2SC"
+   ]
+  },
+  "256": {
+   "pose_theta": 6.75913,
+   "reviewed": true,
+   "source": "lidar",
+   "evidence": "Lidar height test: rho +0.72 for this pose against -0.67 for the 180-degree alternative; the top floor lies on the taller L-shaped part of the roof and the lowest floor's wing on the footprint's southern bump.",
+   "codes": [
+    "MC"
+   ]
+  },
+  "258": {
+   "pose_theta": 313.57582,
+   "reviewed": true,
+   "source": "lidar",
+   "evidence": "Lidar height test: rho 0.63 for this orientation against at most 0.08 for the opposite one; the top floor covers the high centre of the roof. Of the two candidates in this orientation (11 degrees apart, rho 0.63 and 0.65) this one fits the footprint and the lidar outline better.",
+   "codes": [
+    "CLY"
+   ]
+  },
+  "272": {
+   "pose_theta": 183.6004,
+   "reviewed": true,
+   "source": "lidar",
+   "evidence": "Lidar height test: rho 0.52 against -0.22; the top floor covers the taller upper two-thirds of the roof.",
+   "codes": [
+    "HN4618"
    ]
   },
   "297": {

@@ -36,7 +36,7 @@ pip install -r pipeline/requirements.txt
 cd pipeline && python -m fmsmap
 ```
 
-A full run takes about 3.5 minutes on 4 cores; the graph is built in parallel per floor.
+A full run takes about 4 minutes on 4 cores; the graph is built in parallel per floor.
 It runs the stages `extract join georef export validate review` in order. Any subset can
 be run, as long as each stage runs after the ones before it:
 
@@ -55,12 +55,12 @@ checkout of this branch (empty `FMS_BUILD`) produces:
 
 | File | SHA-256 |
 | --- | --- |
-| `all-graph.json` | `fe61808bc97486a6b96e95e87fbbd2db05629b532508541412d200592c64eeea` |
+| `all-graph.json` | `34e61be32e38142b0db380690b984195343a1af08cdf23c8fcd4d3a65b35cce5` |
 | `buildings.json` | `6ab5712df8740f1d163706622de7e16be97c9ce4e4a80bfc7214b91bfe5acf6c` |
-| `floorplans.json` | `22a2f772865d3334c3248bca5e86450db949d70c24e41d1dd6ed06820c79eaa5` |
+| `floorplans.json` | `6511b613ae038d3768a06427f7c292924a8137d169822504f03de884871990b6` |
 | `osm-pois.json` | `49b90640da9d433f86418b1c51cf96318d475192fc3c89e79c1a3e8e2efc4339` |
-| `placements.json` | `cbde3fe0a5ecc8fc6bbc3ddf55cb513118c9ad24b362bfca0346adbf9462ca10` |
-| `segments.json` | `3efc42bd7e4bf6514be56027cf597e4f40c0c1cec67fbf709230cf3fb3167006` |
+| `placements.json` | `3d488caf9783ad1b12c5b4ac76e27990d9cf657685a98f098ca0db2298e78055` |
+| `segments.json` | `9b230a141901c68926903a7e32905bcec7af872f388f27ff5f3e61e2b264752c` |
 
 Graph review images and quality figures (both optional, after `export`):
 
@@ -88,7 +88,7 @@ to `datasets/new/review/graph/`:
 | `buildings.json` | 95 buildings (94 with floors): code, name, footprint, hitbox, default floor, OSM id. |
 | `floorplans.json` | 451 floors and 25,203 rooms: polygons in lat/lon, name, type, aliases (411). |
 | `placements.json` | Per floor: geographic centre, rotation, scale 1. Positions are CAD metres (`pos = (x, -y)`), as `pdfCoordsToGeoCoords` expects. |
-| `all-graph.json` | 85,987 nodes, 231,138 directed edges (metres). Indoor floors, stairs and elevators, entrances, and the outdoor network. |
+| `all-graph.json` | 85,998 nodes, 231,212 directed edges (metres). Indoor floors, stairs and elevators, entrances, and the outdoor network. |
 | `osm-pois.json` | 34 points of interest, carried over. |
 | `segments.json` (new) | The corridor network as shared segments with width, footprint and names ([section 6](#6-segments-and-directions)). The current importer ignores it. |
 
@@ -99,23 +99,28 @@ The run also writes:
 - `FMS_OUT/provenance/rooms.json`: for every room, the FMS building, floor, CAD handle, inventory key, identity evidence, area check and placement tier.
 - `FMS_OUT/review/`: images for review.
 
-Compared with the copy published to the bucket on 2026-11-18, buildings and placements
-are identical. The graph is the corridor network described below, which replaces the
-earlier straight-line graph. Two room labels differ (BK2 1 and HBH 2), where a space
-carries two room numbers of equal standing. The published copy predates the
-deterministic tie-break in the join stage.
+Compared with the copy published to the bucket on 2026-11-18:
+
+- `buildings.json` is identical.
+- Seven buildings are placed with a different pose after the lidar review (section 12),
+  and the rooms and graph nodes of their floors move accordingly.
+- The graph is the corridor network described below, which replaces the earlier
+  straight-line graph.
+- Two room labels differ (BK2 1 and HBH 2), where a space carries two room numbers of
+  equal standing; the published copy predates the deterministic tie-break in the join
+  stage.
 
 | Quantity | Value |
 | --- | ---: |
 | Source floors in the capture | 550 |
 | Exported floors (469 drawn, 451 after merging duplicates and split buildings) | 451 |
 | Rooms / with a name / with a type | 25,203 / 24,951 / 24,704 |
-| Placement tiers A / B / C (floors) | 138 / 203 / 128 |
-| Graph nodes / directed edges | 85,987 / 231,138 |
-| Rooms reachable from the outdoor network | 20,855 of 24,440 |
+| Placement tiers A / B / C (floors) | 139 / 238 / 92 |
+| Graph nodes / directed edges | 85,998 / 231,212 |
+| Rooms reachable from the outdoor network | 20,864 of 24,440 |
 | Edges touching a drawn wall | 0 |
-| Route stretch: median / 90th percentile (per-floor medians) | 1.109 / 1.248 |
-| Turns per route (median) | 0.60 |
+| Route stretch: median / 90th percentile (per-floor medians) | 1.109 / 1.249 |
+| Turns per route (median) | 0.63 |
 
 ## 3. Configuration and where it came from
 
@@ -127,7 +132,7 @@ All files are in `pipeline/config/` and are reviewed by hand. Only the refresh t
 | `buildings.json` | Crosswalk from FMS building id to app building code, with notes; reasons for unplaced buildings; OSM matches. | Built by matching FMS Building Details (name, address) to `datasets/old` and OSM, then reviewed. |
 | `room_types.json` | FICM use code to app room type. | FICM 2006 manual codes, matched to the app's type list. |
 | `export.json` | `min_tier` (default `C`: export every placed floor). | Set to `B` to drop unconfirmed placements. |
-| `georef_overrides.json` | Reviewed pose decisions with their evidence; optional floor shifts. | Walkway check, address points and aerial photo review (written by `python -m fmsmap.decide`). |
+| `georef_overrides.json` | Reviewed pose decisions with their evidence; optional floor shifts; floors whose position was confirmed (`floors_reviewed`). | Walkway check, address points, aerial photo review and lidar review (written by `python -m fmsmap.decide`). |
 | `osm_footprints.json` | OSM outlines and entrance nodes for 13 buildings not in the historical dataset. | OpenStreetMap via Overpass (`osmfetch`), © OpenStreetMap contributors, ODbL 1.0. |
 | `osm_walkways.json` | OSM footways and entrances near buildings, for the walkway check. | Same. |
 | `address_points.json` | Allegheny County address points near campus. | WPRDC resource `ddc46dc5-65bf-42d2-b67d-dd45954b25da`, converted from EPSG:2272 to WGS 84. |
@@ -166,15 +171,16 @@ on the lower number, so runs are deterministic.
 Each floor gets a rigid transform (rotation, translation; the scale is fixed by the CAD
 units). There are three evidence tiers:
 
-- **A: room control (138 floors).** Rooms with the same number in `datasets/old` give
+- **A: room control (139 floors).** Rooms with the same number in `datasets/old` give
   point pairs. RANSAC fits the transform; residuals are 0.3–2 m.
-- **B: footprint fit (203 floors).** The building's stacked above-ground outline is
+- **B: footprint fit (238 floors).** The building's stacked above-ground outline is
   registered onto its footprint, trying every rotation. Footprints come from
   `datasets/old`, or from `osm_footprints.json` for the 13 new buildings. A fit is
   accepted when the best pose clearly beats the runner-up. On the 21 buildings where tier
   A gives the truth, every fit that met this margin was correct (16 of 16). Tier B also
-  covers poses settled by the walkway check, county address points or aerial review.
-- **C: unconfirmed (128 floors).** Two poses score about the same, the drawing covers
+  covers poses settled by the walkway check, county address points, aerial review or
+  lidar review.
+- **C: unconfirmed (92 floors).** Two poses score about the same, the drawing covers
   only part of the footprint, or the shaft check failed. The export uses the
   better-scoring pose.
 
@@ -192,7 +198,16 @@ Supporting steps:
 - **Shaft check.** Elevators and stairs must stack across a building's floors. Nine
   floors whose shafts stack clearly better after a small shift (up to 5.5 m) are moved.
   Floors whose shafts do not stack, and floors placed by a long registration slide with
-  nothing to confirm it, drop to tier C (23 floors).
+  nothing to confirm it, drop to tier C (20 floors). A floor whose walls were confirmed
+  to line up with its neighbours (`floors_reviewed` in `georef_overrides.json`) is kept.
+- **Lidar review** (`lidarcheck.py`, `lidar.py`; a review tool, not part of the run). The
+  2019 USGS lidar point cloud is compared with each footprint-fit candidate. The height
+  test asks whether the roof is taller over the floors that cover only part of the
+  building; the outline test compares the lidar roof with the floors above grade.
+  Both tests were validated on the buildings whose pose is known: height decided 11 and
+  outline 10, all correctly. Each decision was also checked by eye on the review sheet
+  before it was recorded in `georef_overrides.json` (source `lidar`, with the measured
+  scores). Section 12 lists the decisions.
 
 ### export (`export.py`, `assemble.py`, `cores.py`, `graph.py`, `navmesh.py`, `visgraph.py`, `segments.py`, `geo.py`, `voids.py`)
 
@@ -363,7 +378,7 @@ The design goals, in order:
 
 | Builder | Nodes | Directed edges | Median stretch | 90th pct. | Turns per route | Reachable rooms |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `"corridor"` (default, published) | 85,987 | 231,138 | 1.109 | 1.248 | 0.60 | 20,855 |
+| `"corridor"` (default, published) | 85,998 | 231,212 | 1.109 | 1.249 | 0.63 | 20,864 |
 | `"visibility"` (`visgraph.py`) | 107,697 | 332,600 | 1.006 | 1.058 | 1.11 | 20,930 |
 | `"centreline"` (earlier) | 84,762 | 246,700 | 1.092 | 1.221 | — | 20,857 |
 
@@ -488,7 +503,8 @@ reviewed inputs.
 | --- | --- | --- |
 | `python -m fmsmap.osmfetch` | Refresh `osm_footprints.json` and `osm_walkways.json`. | Overpass API |
 | `python -m fmsmap.aerial [fms id …]` | Aerial review sheets for tier C buildings (`AERIAL_YEAR=2017` or `2022`). | `services.pasda.psu.edu` |
-| `python -m fmsmap.decide <fms id> <candidate> "reason"` | Record a reviewed pose in `georef_overrides.json`. | none |
+| `python -m fmsmap.lidarcheck [fms id …]` | Validate the lidar tests on the buildings with known pose, score every unconfirmed building, and draw review sheets (`review/lidar/`). `--floors` checks wall alignment of floors the shaft check downgraded. | `s3-us-west-2.amazonaws.com` (USGS 3DEP point clouds); `laspy`, `lazrs`, `pyproj` |
+| `python -m fmsmap.decide <fms id> <candidate> "reason" [aerial\|lidar]` | Record a reviewed pose in `georef_overrides.json`. | none |
 | `python -m fmsmap.completeness` | Trace every source building, floor, space and room to the export. | none |
 | `python -m fmsmap.publish <backup label>` | Back up, upload and hash-verify the dataset in the bucket. | S3 credentials `TEMP_DEV_S3_*` (vault `maps/dev`) |
 
@@ -504,10 +520,10 @@ importer reading local files (`run_import.py`) or S3 (`run_import_s3.py`).
 
 Result for this graph:
 
-- Every table's row count matches the manifest: 95 / 451 / 25,203 / 411 / 85,987 /
-  231,138 / 34.
+- Every table's row count matches the manifest: 95 / 451 / 25,203 / 411 / 85,998 /
+  231,212 / 34.
 - Search works and all eight routes compute.
-- Coordinates match within 0.85 mm on 80,347 indoor nodes; the mean error is 0.39 mm.
+- Coordinates match within 0.85 mm on 80,358 indoor nodes; the mean error is 0.39 mm.
 
 ## 11. Known contract notes
 
@@ -521,36 +537,64 @@ Result for this graph:
 
 ## 12. Decisions and caveats
 
+### Placement review with lidar
+
+The placements that were unconfirmed (128 floors in 42 buildings) were reviewed against
+the 2019 USGS lidar (`python -m fmsmap.lidarcheck`, section 4). A test counted only when
+it passed the thresholds fixed on the buildings with known pose, and only after the review
+sheet showed why. Recorded in `config/georef_overrides.json` with the scores:
+
+| FMS | Building | Pose | Evidence |
+| --- | --- | --- | --- |
+| 256 | Fifth 4721 | turned 180° | Height: rho +0.72 against -0.67. The top floor lies on the taller L of the roof. |
+| 258 | Clyde House | turned 180° | Height: 0.63 against at most 0.08. The top floor covers the high centre of the roof. |
+| 236 | 319 South Craig | turned 96° | Height: 0.39 against at most 0.09. The top floor's two blocks sit on the two gabled roofs. |
+| 068 | Margaret Morrison Apartments A | turned 180° | Outline: IoU 0.897 against 0.830. The stepped bays follow the roof edge; the old pose ran 2–3 m past it. |
+| 227 | Winthrop 4609 | turned 90° | Outline: 0.826 against at most 0.676. The old pose overhung the roof and left a third of it uncovered. |
+| 225 | Henry 4616 | turned 180° | Outline: 0.771 against 0.688. The upper floors' wing now lies on roof, not over open ground. |
+| 187 | Bakery Square 2 | turned 13° | Outline: 0.612 against 0.541. The old pose left a third of the floor over open ground. |
+| 041, 252, 272, 063 | PTC, 205 South Craig, Henry 4618, Woodlawn | confirmed | Height and/or outline confirm the pose already used. |
+
+`python -m fmsmap.lidarcheck --floors` checked the 23 floors the shaft check had
+downgraded. Their walls are cross-correlated with the floors above and below. Three
+floors line up at their placed position: CFA 4, DH E and WQ 2. They are recorded as
+`floors_reviewed` and keep their tier.
+
+The result: tier C fell from 128 floors (3,510 rooms, 42 buildings) to 92 floors (2,364
+rooms, 31 buildings).
+
 ### Decisions
 
-- **Tier C floors are exported** (`min_tier` stays `C`). These are 128 floors and 3,510
-  rooms in 42 buildings, including whole residence halls (Hamerschlag House, Boss,
-  McGill, Woodlawn) that would otherwise be missing. A tier C floor lies inside the
-  correct building outline, and all of a building's floors share one transform. A wrong
-  pose therefore turns the plan inside its outline. It does not move rooms to another
-  building, break floor-to-floor links, or change indoor routes or left and right turns
-  (a rotation keeps handedness).
+- **The remaining tier C floors are exported** (`min_tier` stays `C`). A tier C floor lies
+  inside the correct building outline, and all of a building's floors share one
+  transform. A wrong pose therefore turns the plan inside its outline. It does not move
+  rooms to another building, break floor-to-floor links, or change indoor routes or left
+  and right turns (a rotation keeps handedness). Dropping them would remove 2,364 rooms,
+  including whole residence halls.
 - **The eight unplaced buildings (21 floors) stay out.** None has a footprint to place
   it on. Placing one needs a new outline (for example, the Robotics Innovation Center
   once it is in OSM), added to `config/osm_footprints.json`.
-- **Partial placements are kept** for Dithridge Street Garage (inside the SEI
-  building), Melwood 477 and Murray 1723. Each is placed on the part of the outline its
-  drawing fits.
 - **Distances stay in metres.** Every dataset, old and new, stores metres, and the app's
   time estimate already assumes metres. The app's "ft" label is the error; it belongs in
   `NavCard.tsx` and `NavHeader.tsx`.
+- **Positions are not moved by the wall check.** When a floor's walls line up better
+  somewhere else, that spot was the true position for 48 of 53 test floors. One error in
+  eleven is too many to move floors automatically, so DH F and TEP C keep their
+  registration and stay tier C.
 
 ### Caveats
 
-- **Tier C orientation is a best guess.** On the 21 buildings with a known pose, every
-  footprint fit below the confidence margin had the wrong pose ranked first (5 of 5).
-  Expect a share of the footprint-fit tier C buildings to be turned, usually by 180
-  degrees. For those floors, entrances and the outdoor links may attach to the wrong
-  side. They are listed in `reports/placement.json`. Fix one with
-  `python -m fmsmap.decide` once it has been checked against an aerial photo or on site.
-- **Shaft-check downgrades** (23 floors) are single floors of otherwise placed buildings
-  (for example Doherty Hall's mezzanines and Tepper C). Their likely error is a few
-  metres, not a turn.
+The 92 tier C floors that remain, by reason (39, 20, 19 and 14 floors):
+
+| Reason | Buildings | What would settle them |
+| --- | --- | --- |
+| Orientation not separable: every floor has the same outline and the roof is symmetric, so neither lidar test can tell the ends apart | 407 South Craig, University Technology Development Center, Facilities Management Services, McGill House, Hamerschlag House, Boss House, Fairfax Apartments, 311 South Craig, Henry 4620, Highlands Apartments, 203 South Craig | A look at the building: which side the main entrance or a ground-floor room faces. Record it with `python -m fmsmap.decide`. |
+| Duplex halves: one roof covers two houses, so the tests do not apply | Greek Quad 1, 2 and 6 (six houses) | The same, per house. |
+| The drawing covers part of a larger building | Dithridge Street Garage, Melwood 477, PPG Place 6, Bakery Square 3, Mill 19, 88 Pine Street | Which part of the building CMU occupies. |
+| Single floors whose shafts do not stack and whose walls do not line up decisively with their neighbours | 14 floors in Baker-Porter, Doherty, Cyert, Mellon Institute, Tepper, Forbes Beeler, WQED and Henry 4616, mostly mezzanines and basements (the shaft check also flags six floors of buildings in the rows above) | A check of each floor against the one above; the likely error is a few metres, not a turn. |
+
+Other caveats:
+
 - **Inferred connections are guesses.** On floors without a door layer (337 of 451),
   doorways are inferred from where spaces touch. Suites and decks also use inferred
   doors. Routes through them are plausible but not surveyed.
@@ -559,5 +603,8 @@ Result for this graph:
 - **Corridor-network routes are about 10% longer than the shortest walk**, because they
   keep to the corridor's middle. This is by design; the shown length is the length
   walked along the drawn route.
-- **Off-campus buildings** have indoor routes but no outdoor network, so they cannot be
-  reached from campus.
+- **Some buildings have no entrance link**, so their rooms cannot be reached from
+  outdoors. The off-campus buildings have no outdoor network at all. Some campus
+  buildings have no outdoor path within 25 m of their ground-floor circulation, among
+  them Margaret Morrison Apartments A and B, Bakery Square 2 and 319 South Craig
+  (`reports/graph.json`, `entrances`).

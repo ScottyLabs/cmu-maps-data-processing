@@ -310,6 +310,7 @@ def solve_building(fid, use_historical=True):
             T[lv] = base0.compose(geo.Rigid(0, *frame[lv]))
             if lv == ref_lv:
                 how = (" + aerial photo review" if ov.get("source") == "aerial" else
+                       " + lidar review" if ov.get("source") == "lidar" else
                        " + address point" if addr_pick is not None else
                        " + walkway doors" if door_pick is not None else "")
                 info[lv] = {"method": "footprint-fit" + how, "tier": tier}
