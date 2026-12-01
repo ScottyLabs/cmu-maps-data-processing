@@ -261,8 +261,17 @@ def main(argv):
         if fid in truth:
             continue
         verdict = {r[t] for t in ("height", "outline") if r[t] is not None}
-        txt = ("undecided" if not verdict else "conflict" if len(verdict) > 1 else
-               f"candidate {verdict.pop()}" + (" (= current)" if r["chosen"] in {r['height'], r['outline']} else " (CHANGE)"))
+
+        def same(i, j):
+            return abs((r["scores"][i]["theta"] - r["scores"][j]["theta"] + 180) % 360 - 180) <= SAME_ORIENTATION
+        if not verdict:
+            txt = "undecided"
+        elif not all(same(i, j) for i in verdict for j in verdict):
+            txt = "conflict"
+        else:
+            k = min(verdict)
+            txt = (f"candidate {k}" + (" (= current)" if k == r["chosen"] else
+                                       " (current orientation)" if same(k, r["chosen"]) else " (CHANGE)"))
         print(f"  {fid} {' '.join(r['codes']):8s} {txt:28s}",
               " ".join(f"[{i}] {s['theta']:.0f} rho {s['height_rho']} iou {s['outline_iou']}" for i, s in enumerate(r["scores"])))
     with open(BUILD / "lidar-check.json", "w") as fh:
