@@ -55,12 +55,12 @@ checkout of this branch (empty `FMS_BUILD`) produces:
 
 | File | SHA-256 |
 | --- | --- |
-| `all-graph.json` | `34e61be32e38142b0db380690b984195343a1af08cdf23c8fcd4d3a65b35cce5` |
+| `all-graph.json` | `6240e2dee8ce283ee577951eb8da0ca26285a896b7c71f76029be68667a14181` |
 | `buildings.json` | `6ab5712df8740f1d163706622de7e16be97c9ce4e4a80bfc7214b91bfe5acf6c` |
 | `floorplans.json` | `6511b613ae038d3768a06427f7c292924a8137d169822504f03de884871990b6` |
 | `osm-pois.json` | `49b90640da9d433f86418b1c51cf96318d475192fc3c89e79c1a3e8e2efc4339` |
 | `placements.json` | `3d488caf9783ad1b12c5b4ac76e27990d9cf657685a98f098ca0db2298e78055` |
-| `segments.json` | `9b230a141901c68926903a7e32905bcec7af872f388f27ff5f3e61e2b264752c` |
+| `segments.json` | `e5f61bf891dd02f9f3d554a4d85eeea15f45a03470144f72dcd1ebef67ed8dd0` |
 
 Graph review images and quality figures (both optional, after `export`):
 
@@ -88,7 +88,7 @@ to `datasets/new/review/graph/`:
 | `buildings.json` | 95 buildings (94 with floors): code, name, footprint, hitbox, default floor, OSM id. |
 | `floorplans.json` | 451 floors and 25,203 rooms: polygons in lat/lon, name, type, aliases (411). |
 | `placements.json` | Per floor: geographic centre, rotation, scale 1. Positions are CAD metres (`pos = (x, -y)`), as `pdfCoordsToGeoCoords` expects. |
-| `all-graph.json` | 85,998 nodes, 231,212 directed edges (metres). Indoor floors, stairs and elevators, entrances, and the outdoor network. |
+| `all-graph.json` | 85,998 nodes, 231,312 directed edges (metres). Indoor floors, stairs and elevators, entrances, and the outdoor network. |
 | `osm-pois.json` | 34 points of interest, carried over. |
 | `segments.json` (new) | The corridor network as shared segments with width, footprint and names ([section 6](#6-segments-and-directions)). The current importer ignores it. |
 
@@ -116,8 +116,8 @@ Compared with the copy published to the bucket on 2026-11-18:
 | Exported floors (469 drawn, 451 after merging duplicates and split buildings) | 451 |
 | Rooms / with a name / with a type | 25,203 / 24,951 / 24,704 |
 | Placement tiers A / B / C (floors) | 139 / 238 / 92 |
-| Graph nodes / directed edges | 85,998 / 231,212 |
-| Rooms reachable from the outdoor network | 20,864 of 24,440 |
+| Graph nodes / directed edges | 85,998 / 231,312 |
+| Rooms reachable from the outdoor network | 21,411 of 24,440 |
 | Edges touching a drawn wall | 0 |
 | Route stretch: median / 90th percentile (per-floor medians) | 1.109 / 1.249 |
 | Turns per route (median) | 0.63 |
@@ -368,6 +368,22 @@ The design goals, in order:
      outer wall, or corridors and stairs reaching it on floors near grade.
   3. For buildings with neither, the outdoor node nearest to ground-floor circulation,
      within 25 m.
+  4. For buildings still without an entrance (houses and small office buildings whose
+     ground floor has no corridor, or whose nearest path is further away), the nearest
+     node of any ground-floor room, preferring circulation, then rooms people pass
+     through, joined to an outdoor node within 45 m (`REACH_ROOM`) along a straight line
+     that crosses no other building. Reported as `inferred (room)`; it links 12 campus
+     buildings, among them the three Roselawn rows, Henderson and Spirit houses,
+     Margaret Morrison Apartments A and B, and 205, 311 and 319 South Craig.
+- **Residential units** (`units.py`). Row houses and garden apartments are drawn as
+  units with no shared corridor, so each unit is its own island. An island is joined
+  only when it holds a residential space (FICM 9xx) and nothing but those and stairs,
+  and touches no corridor, vestibule, ramp or elevator of the building (that would be a
+  missing interior door, which is not guessed). Then a unit on the default floor or the
+  floor below that reaches the outer wall gets a front door (as in step 4, within 45 m),
+  and a unit stacked over or under a reachable residential space of the next floor gets
+  an inferred stair to it. 18 front doors and 20 unit stairs, reported as `unit door`
+  and `unit_stair`.
 - **Outdoor network and POIs** are carried over from `datasets/old`.
 - **Coordinates.** Node positions are converted to lat/lon with the floor's pose. Edge
   `dist` is in metres. The app costs edges by geometric distance anyway.
@@ -378,7 +394,7 @@ The design goals, in order:
 
 | Builder | Nodes | Directed edges | Median stretch | 90th pct. | Turns per route | Reachable rooms |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `"corridor"` (default, published) | 85,998 | 231,212 | 1.109 | 1.249 | 0.63 | 20,864 |
+| `"corridor"` (default, published) | 85,998 | 231,312 | 1.109 | 1.249 | 0.63 | 21,411 |
 | `"visibility"` (`visgraph.py`) | 107,697 | 332,600 | 1.006 | 1.058 | 1.11 | 20,930 |
 | `"centreline"` (earlier) | 84,762 | 246,700 | 1.092 | 1.221 | — | 20,857 |
 
@@ -521,8 +537,10 @@ importer reading local files (`run_import.py`) or S3 (`run_import_s3.py`).
 Result for this graph:
 
 - Every table's row count matches the manifest: 95 / 451 / 25,203 / 411 / 85,998 /
-  231,212 / 34.
-- Search works and all eight routes compute.
+  231,312 / 34.
+- Search works and all eight routes compute. Routes from Gates into buildings that the
+  second-stage entrances and unit links connect (Roselawn 2 and 3, Henderson, Spirit,
+  Margaret Morrison B, CC, 205 and 319 South Craig) compute as well.
 - Coordinates match within 0.85 mm on 80,358 indoor nodes; the mean error is 0.39 mm.
 
 ## 11. Known contract notes
@@ -603,8 +621,13 @@ Other caveats:
 - **Corridor-network routes are about 10% longer than the shortest walk**, because they
   keep to the corridor's middle. This is by design; the shown length is the length
   walked along the drawn route.
-- **Some buildings have no entrance link**, so their rooms cannot be reached from
-  outdoors. The off-campus buildings have no outdoor network at all. Some campus
-  buildings have no outdoor path within 25 m of their ground-floor circulation, among
-  them Margaret Morrison Apartments A and B, Bakery Square 2 and 319 South Craig
-  (`reports/graph.json`, `entrances`).
+- **3,029 rooms cannot be reached from outdoors** (21,411 of 24,440 can). By cause:
+  - 1,469 in the 11 off-campus buildings, which have no outdoor network to join;
+  - 1,049 closed spaces with no opening in the drawing, mostly shafts and pipe chases
+    (median 1.5 m², 576 of them in Mellon Institute);
+  - 131 on floors with no stair or elevator drawn (Porter Hall B, 311 and 205 South
+    Craig, CC 3, and small penthouses). They are not linked because the only stacked
+    spaces are offices, and a guessed stair would route people through them;
+  - 379 in pockets whose door to the corridor is not in the drawing (Woodlawn A, CC 2,
+    Donner B, Scaife A and B, and three units of Margaret Morrison Apartments A that face
+    a courtyard the outdoor network does not reach), each with its own cause.

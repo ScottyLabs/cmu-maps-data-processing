@@ -88,7 +88,58 @@ def _floor_job(key):
                                     _outline(meta["sources"], lv))
 
 
-def build_graph(rooms, geom, floor_meta, buildings):
+REACH_ROOM = 45.0       # second-stage entrance reach (m), along a line that crosses no other building
+
+
+def _footprints(buildings):
+    """Building outlines in the local frame, for the entrance connector check."""
+    from shapely.geometry import Polygon
+    from shapely.ops import unary_union
+    out = {}
+    for code, b in sorted(buildings.items()):
+        polys = [Polygon([geo.to_local(p["latitude"], p["longitude"]) for p in r]).buffer(0)
+                 for r in b.get("shapes", []) if len(r) >= 3]
+        if polys:
+            out[code] = unary_union(polys)
+    return out
+
+
+def _reach_outdoors(code, lvls, rooms, out, xy, opts, okeys, footprints):
+    """Second-stage entrance for a building whose ground floors have no circulation near
+    an outdoor path (houses, small office buildings): the nearest node of any room on a
+    ground-level floor, preferring circulation, then rooms people pass through, joined to
+    the nearest outdoor node within REACH_ROOM along a line that crosses no other building.
+    Returns (distance, node, outdoor node, level) or None."""
+    from shapely.geometry import LineString
+    from .navmesh import NAV_WALK, PASS_THROUGH
+    others = [f.buffer(-0.5) for c, f in footprints.items() if c != code]
+    cands = []
+    for rank, lv in enumerate(lvls):
+        for rid, r in sorted(rooms[code].get(lv, {}).items()):
+            pen = 0.0 if r["type"] in NAV_WALK or r["type"] in graph.VERTICAL else 5.0 if r["type"] in PASS_THROUGH else 10.0
+            cands.append((rid, pen + 4.0 * rank, lv))
+    byroom = {}
+    for nid, v in out.items():
+        rid = v.get("roomId")
+        if rid and v["floor"]["buildingCode"] == code and v["neighbors"]:
+            byroom.setdefault(rid, []).append(nid)
+    scored = []
+    for rid, pen, lv in cands:
+        for nid in sorted(byroom.get(rid, [])):
+            if out[nid]["floor"]["level"] != lv:
+                continue
+            d = np.linalg.norm(opts - np.array(xy[nid]), axis=1)
+            for i in np.argsort(d, kind="stable")[:8]:          # a few nearest, in case the first is blocked
+                if d[i] <= REACH_ROOM:
+                    scored.append((float(d[i]) + pen, float(d[i]), nid, okeys[i], lv, int(i)))
+    for _s, d, nid, e, lv, i in sorted(scored)[:400]:
+        ln = LineString([xy[nid], tuple(opts[i])])
+        if not any(ln.intersects(f) for f in others if not f.is_empty):
+            return d, nid, e, lv
+    return None
+
+
+def build_graph(rooms, geom, floor_meta, buildings, prov=None):
     _CTX.update(rooms=rooms, geom=geom, floor_meta=floor_meta)
     keys = [(c, lv) for c in sorted(rooms) for lv in sorted(rooms[c], key=floor_sort_key)]
     with ProcessPoolExecutor() as ex:   # fork: workers inherit _CTX
@@ -233,6 +284,7 @@ def build_graph(rooms, geom, floor_meta, buildings):
     # circulation (inferred, reported) so the building is not an island.
     opts = np.array([geo.to_local(v["coordinate"]["latitude"], v["coordinate"]["longitude"]) for v in outside.values()])
     okeys = list(outside)
+    footprints = _footprints(buildings)
     done = {e["building"] for e in entr if e["status"] in ("connected", "drawing door")}
     for code, b in buildings.items():
         if code not in rooms or code in done:
@@ -248,13 +300,23 @@ def build_graph(rooms, geom, floor_meta, buildings):
                         best = (float(d[i]), nid, okeys[i], lv)
             if best and best[0] < 12:
                 break
-        if best and best[0] < 25:
+        status = "inferred"
+        if not (best and best[0] < 25):
+            best = _reach_outdoors(code, lvls, rooms, out, xy, opts, okeys, footprints)
+            status = "inferred (room)"
+        if best:
             d, nid, e, lv = best
             out[nid]["neighbors"][e] = {"dist": round(d, 3), "toFloorInfo": {"toFloor": "outside-1", "type": "Entrance"}}
             out[e]["neighbors"][nid] = {"dist": round(d, 3), "toFloorInfo": {"toFloor": f"{code}-{lv}", "type": "Entrance"}}
-            entr.append({"building": code, "entrance": e, "status": "inferred", "floor": lv, "dist_m": round(d, 1)})
+            entr.append({"building": code, "entrance": e, "status": status, "floor": lv, "dist_m": round(d, 1)})
         else:
             entr.append({"building": code, "entrance": None, "status": "none"})
+    if prov is not None:      # residential units drawn without a shared corridor (units.py)
+        from . import units
+        unit_entr, unit_stats = units.connect(out, xy, rooms, geom, prov, buildings, footprints, opts, okeys,
+                                              seg_out if seg_out else None, _ring_geo)
+        entr += unit_entr
+        n_vert["unit_stair"] = unit_stats["unit stair"]
     write_json(BUILD / "node-kinds.json", {n: kinds.get(n, "outdoor") for n in sorted(out)})
     write_json(BUILD / "open-links.json", sorted(open_links))   # shortcuts and doorway pairs
     if seg_out:
@@ -272,7 +334,7 @@ def main():
     shaft_report = corecheck.apply(rooms, geom, placements, floor_meta, prov)
     core_report["shaft_consistency"] = shaft_report
     print('shafts', {k: len(v) for k, v in shaft_report.items()}, shaft_report)
-    g, floor_stats, n_vert, entr = build_graph(rooms, geom, floor_meta, buildings)
+    g, floor_stats, n_vert, entr = build_graph(rooms, geom, floor_meta, buildings, prov)
     floorplans = {c: {lv: dict(sorted(rooms[c][lv].items())) for lv in sorted(rooms[c], key=floor_sort_key)} for c in sorted(rooms)}
     plc = {c: {lv: placements[c][lv] for lv in sorted(placements[c], key=floor_sort_key)} for c in sorted(placements)}
     pois = read_json(SOURCE / "datasets" / "new" / "floorplans" / "osm-pois.json")
