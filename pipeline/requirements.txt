@@ -13,3 +13,5 @@ scikit-fmm
 laspy
 lazrs
 pyproj
+# tests (python -m pytest -q tests)
+pytest

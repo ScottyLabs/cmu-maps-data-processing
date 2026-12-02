@@ -1,0 +1,23 @@
+name: Pipeline tests
+
+on:
+  pull_request:
+    paths: ["pipeline/**", ".forgejo/workflows/pipeline-tests.yml"]
+  push:
+    branches: [main, add-s3-data-and-overview]
+    paths: ["pipeline/**", ".forgejo/workflows/pipeline-tests.yml"]
+
+jobs:
+  unit:
+    name: Unit tests (pipeline/tests)
+    runs-on: native
+    steps:
+      - uses: https://code.forgejo.org/actions/checkout@v7
+
+      - name: Run unit tests
+        working-directory: pipeline
+        run: |
+          nix shell --impure --expr '
+            let pkgs = (builtins.getFlake "nixpkgs").legacyPackages.${builtins.currentSystem};
+            in pkgs.python3.withPackages (ps: with ps; [ numpy scipy shapely scikit-image pytest ])
+          ' --command python -m pytest -q tests

@@ -10,8 +10,7 @@ from __future__ import annotations
 import math
 
 from shapely import affinity
-from shapely.geometry import LineString, Point, Polygon
-from shapely.ops import split
+from shapely.geometry import Point, Polygon
 
 
 def _axis_angles(fp):

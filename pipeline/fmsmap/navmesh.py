@@ -99,10 +99,21 @@ class Grid:
         self.X, self.Y = np.meshgrid(xs, ys)
 
     def mask(self, geom):
+        """Cells whose centre lies in geom. Only the cells inside geom's bounding box can,
+        so only those are tested (the result is the same as testing the whole grid)."""
+        out = np.zeros(self.X.shape, bool)
         if geom.is_empty:
-            return np.zeros(self.X.shape, bool)
+            return out
+        bx0, by0, bx1, by1 = geom.bounds
+        c0 = max(int(math.floor((bx0 - self.x0) / self.res)) - 1, 0)
+        c1 = min(int(math.ceil((bx1 - self.x0) / self.res)) + 1, self.nx)
+        r0 = max(int(math.floor((by0 - self.y0) / self.res)) - 1, 0)
+        r1 = min(int(math.ceil((by1 - self.y0) / self.res)) + 1, self.ny)
+        if c0 >= c1 or r0 >= r1:
+            return out
         shapely.prepare(geom)
-        return shapely.contains_xy(geom, self.X, self.Y)
+        out[r0:r1, c0:c1] = shapely.contains_xy(geom, self.X[r0:r1, c0:c1], self.Y[r0:r1, c0:c1])
+        return out
 
     def xy(self, r, c):
         return (self.x0 + (c + 0.5) * self.res, self.y0 + (r + 0.5) * self.res)
@@ -286,11 +297,22 @@ def tidy(nodes, edges, protected, door_nodes, room_side, walls_prep, region_prep
         tail_set = set(tail)
         p = Point(xy(d))
         best = None
-        for a in sorted(nodes):
-            if not free_node(a) or a in tail_set:
-                continue
-            for b in edges.get(a, {}):
-                if a < b and free_node(b) and b not in tail_set:
+        cand = [(a, b) for a in sorted(nodes) if free_node(a) and a not in tail_set
+                for b in edges.get(a, {}) if a < b and free_node(b) and b not in tail_set]
+        if cand:
+            # distances to every edge at once, as a filter; the choice itself is made with
+            # shapely's exact distance, in the original order, among the near-ties
+            A = np.array([xy(a) for a, _ in cand])
+            AB = np.array([xy(b) for _, b in cand]) - A
+            P = np.array(xy(d))
+            L2 = (AB * AB).sum(axis=1)
+            t = np.clip(((P - A) * AB).sum(axis=1) / np.where(L2 > 0, L2, 1.0), 0.0, 1.0)
+            dd = np.hypot(*(A + AB * t[:, None] - P).T)
+            near = dd <= SPOKE + 1e-6
+            if near.any():
+                lim = dd[near].min() + 1e-6
+                for k in np.nonzero(near & (dd <= lim))[0]:
+                    a, b = cand[k]
                     seg = LineString([xy(a), xy(b)])
                     dist = seg.distance(p)
                     if dist <= SPOKE and (best is None or dist < best[0]):

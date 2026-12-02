@@ -14,7 +14,7 @@ from shapely.geometry import Polygon
 from shapely.validation import make_valid
 
 from . import svg
-from .common import BUILD, CAPTURES, INCH, SNAPSHOT, read_json, sha256_file, write_json
+from .common import BUILD, CAPTURES, INCH, SNAPSHOT, read_json, write_json
 
 LINE_LAYERS = {
     "door": ("A-DOOR", "A-DOOR-FULL"),

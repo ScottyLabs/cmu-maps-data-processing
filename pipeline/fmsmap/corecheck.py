@@ -10,7 +10,6 @@ from __future__ import annotations
 import math
 from collections import Counter
 
-import numpy as np
 
 TOL = 1.2
 
@@ -56,7 +55,6 @@ def apply(rooms, geom, placements, floor_meta, prov):
     Returns a report.
     """
     from shapely import affinity
-    from shapely.geometry import Polygon
 
     from . import geo
 

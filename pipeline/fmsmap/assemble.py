@@ -1,14 +1,13 @@
 """Stage 4: turn placed floors into application rooms, buildings and placements."""
 from __future__ import annotations
 
-import math
 from collections import Counter, defaultdict
 
 import numpy as np
 from shapely.geometry import Point, Polygon
 
 from . import geo, shapes
-from .common import BUILD, CONFIG, SNAPSHOT, floor_sort_key, read_json, stable_id, write_json
+from .common import BUILD, CONFIG, SNAPSHOT, floor_sort_key, read_json, stable_id
 from .georef import crosswalk
 
 OLD_TYPE = {"study": "Study", "default": "Default", "Library Study Room": "Study"}
@@ -17,6 +16,20 @@ GENERIC = {"", "Default"}
 
 def _geo_ring(pts):
     return [{"latitude": round(lat, 9), "longitude": round(lon, 9)} for lat, lon in (geo.to_geo(x, y) for x, y in pts)]
+
+
+def _valid_as_written(poly, stats):
+    """The polygon as the app will read it (rounded lat/lon) must be valid too. A ring that
+    crosses itself there is snapped to a 1 mm grid and repaired; the largest piece is kept."""
+    import shapely
+    def written(coords):
+        return [geo.to_local(c["latitude"], c["longitude"]) for c in _geo_ring(coords)]
+    if Polygon(written(poly.exterior.coords), [written(h.coords) for h in poly.interiors]).is_valid:
+        return poly
+    fixed = shapely.make_valid(shapely.set_precision(shapely.make_valid(poly), 0.001))
+    parts = [g for g in getattr(fixed, "geoms", [fixed]) if g.geom_type == "Polygon"]
+    stats["repaired_ring"] += 1
+    return max(parts, key=lambda q: q.area) if parts else poly
 
 
 def _old_rooms(code, level):
@@ -68,6 +81,7 @@ def assemble():
                 if poly.is_empty or poly.area < 0.05:
                     stats["dropped_sliver"] += 1
                     continue
+                poly = _valid_as_written(poly, stats)
                 rp = poly.representative_point()
                 code = codes[0]
                 if len(codes) > 1:  # FMS building spans several application buildings

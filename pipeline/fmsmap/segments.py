@@ -18,7 +18,6 @@ from collections import defaultdict
 import numpy as np
 from scipy import ndimage
 from shapely.geometry import LineString, Point
-from shapely.ops import unary_union
 
 from .common import stable_id
 

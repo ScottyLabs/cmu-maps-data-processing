@@ -37,12 +37,14 @@ def read_json(path):
 def write_json(path, obj, *, compact=False):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
+    # json.dumps uses the C encoder for compact output (json.dump to a file never does);
+    # the bytes written are the same either way
+    if compact:
+        text = json.dumps(obj, separators=(",", ":"), ensure_ascii=False)
+    else:
+        text = json.dumps(obj, indent=1, ensure_ascii=False) + "\n"
     with open(path, "w", encoding="utf-8") as fh:
-        if compact:
-            json.dump(obj, fh, separators=(",", ":"), ensure_ascii=False)
-        else:
-            json.dump(obj, fh, indent=1, ensure_ascii=False)
-            fh.write("\n")
+        fh.write(text)
 
 
 def sha256_file(path) -> str:

@@ -3,7 +3,6 @@ from __future__ import annotations
 
 from functools import lru_cache
 
-import numpy as np
 from shapely import affinity
 from shapely.geometry import MultiPolygon, Polygon
 from shapely.ops import unary_union

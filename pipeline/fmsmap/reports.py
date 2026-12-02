@@ -2,12 +2,11 @@
 from __future__ import annotations
 
 from collections import Counter, defaultdict
-from datetime import datetime, timezone
 import hashlib
 import json
 
 from . import inventory
-from .common import BUILD, CONFIG, OUT, REPO, SNAPSHOT, SOURCE, read_json, sha256_file, write_json
+from .common import BUILD, CONFIG, OUT, SNAPSHOT, SOURCE, read_json, sha256_file, write_json
 from .georef import crosswalk
 
 

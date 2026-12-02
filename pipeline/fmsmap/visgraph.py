@@ -403,7 +403,6 @@ def build(ids, polys, types, region, walls, walls_prep, region_prep, free, owner
     st["doorways"] = len(doors)
 
     # ---- walkable areas, from the raster (connected wherever people can walk)
-    priv_cells = np.isin(owner, private) & free if private else np.zeros_like(free)
     opened = set()        # private rooms opened because shared areas meet only through them
 
     # which graph each doorway joins: the shared area if it opens onto circulation or a
@@ -572,7 +571,6 @@ def build(ids, polys, types, region, walls, walls_prep, region_prep, free, owner
         rn = room_node.get(i)
         if rn is not None and comp.get(rn) in public_comps:
             continue
-        main = None
         cand_comps = public_comps
         old = old_room_node.get(i)
         if old is None or old not in old_nodes:

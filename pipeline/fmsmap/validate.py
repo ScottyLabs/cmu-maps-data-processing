@@ -7,11 +7,11 @@ import sys
 from collections import Counter, defaultdict
 from typing import Any
 
-from pydantic import BaseModel, ConfigDict, Field, RootModel
+from pydantic import BaseModel, ConfigDict, RootModel
 from shapely.geometry import Polygon
 
 from . import geo
-from .common import BUILD, OUT, read_json, write_json
+from .common import OUT, read_json, write_json
 
 ROOM_TYPES = {"Default", "Corridor", "Auditorium", "Office", "Classroom", "Operational", "Conference", "Study",
               "Laboratory", "Computer Lab", "Studio", "Workshop", "Vestibule", "Storage", "Restroom", "Stairs",
@@ -138,7 +138,8 @@ def main():
                 if r["type"] not in ROOM_TYPES:
                     errors.append(f"room {rid} unknown type {r['type']}")
                 ring = [geo.to_local(c["latitude"], c["longitude"]) for c in r["coordinates"][0]]
-                poly = Polygon(ring)
+                holes = [[geo.to_local(c["latitude"], c["longitude"]) for c in h] for h in r["coordinates"][1:]]
+                poly = Polygon(ring, holes)          # holes too: the app receives them
                 if not poly.is_valid:
                     warn["invalid_polygon"] += 1
                 if not r["name"]:

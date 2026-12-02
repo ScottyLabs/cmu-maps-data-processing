@@ -36,7 +36,8 @@ pip install -r pipeline/requirements.txt
 cd pipeline && python -m fmsmap
 ```
 
-A full run takes about 4 minutes on 4 cores; the graph is built in parallel per floor.
+A full run takes about 3.5 minutes on 4 cores; the graph is built in parallel per floor,
+largest floors first. Each stage prints its run time.
 It runs the stages `extract join georef export validate review` in order. Any subset can
 be run, as long as each stage runs after the ones before it:
 
@@ -55,12 +56,23 @@ checkout of this branch (empty `FMS_BUILD`) produces:
 
 | File | SHA-256 |
 | --- | --- |
-| `all-graph.json` | `6240e2dee8ce283ee577951eb8da0ca26285a896b7c71f76029be68667a14181` |
+| `all-graph.json` | `bd6fc95e9219ffcde3df638e498aea1c23dd03a992ce0a2bf5755da1a97e6e71` |
 | `buildings.json` | `6ab5712df8740f1d163706622de7e16be97c9ce4e4a80bfc7214b91bfe5acf6c` |
-| `floorplans.json` | `6511b613ae038d3768a06427f7c292924a8137d169822504f03de884871990b6` |
+| `floorplans.json` | `d34a93506331a672ff186fa4b5a4993fa78e52c856f2255055159a9ec36eefd2` |
 | `osm-pois.json` | `49b90640da9d433f86418b1c51cf96318d475192fc3c89e79c1a3e8e2efc4339` |
 | `placements.json` | `3d488caf9783ad1b12c5b4ac76e27990d9cf657685a98f098ca0db2298e78055` |
-| `segments.json` | `e5f61bf891dd02f9f3d554a4d85eeea15f45a03470144f72dcd1ebef67ed8dd0` |
+| `segments.json` | `a6e99b8af11a247a1aac6de591eb75e157d82110fd4fbc3c596c66cc6b62898f` |
+
+Unit tests for the core algorithms (graph building, vertical repair, ring repair,
+directions, the lidar decision rule, wall alignment, residential units) run on small
+synthetic inputs in about a second and need no capture or network access:
+
+```bash
+cd pipeline && python -m pytest -q tests
+```
+
+They also run on every pull request that touches `pipeline/`
+(`.forgejo/workflows/pipeline-tests.yml`).
 
 Graph review images and quality figures (both optional, after `export`):
 
@@ -117,7 +129,7 @@ Compared with the copy published to the bucket on 2026-11-18:
 | Rooms / with a name / with a type | 25,203 / 24,951 / 24,704 |
 | Placement tiers A / B / C (floors) | 139 / 238 / 92 |
 | Graph nodes / directed edges | 85,998 / 231,312 |
-| Rooms reachable from the outdoor network | 21,411 of 24,440 |
+| Rooms reachable from the outdoor network | 21,409 of 24,440 |
 | Edges touching a drawn wall | 0 |
 | Route stretch: median / 90th percentile (per-floor medians) | 1.109 / 1.249 |
 | Turns per route (median) | 0.63 |
@@ -215,8 +227,10 @@ This stage builds rooms, buildings, placements and the graph, and writes the dat
 manifest, provenance and reports.
 
 - **Rooms.** Each room is converted to lat/lon through its floor's pose, using the app's
-  metres-per-degree constants. Slivers under 0.05 m² are dropped. Aliases and specific
-  types come from `datasets/old` where a historical room covers the new one.
+  metres-per-degree constants. Slivers under 0.05 m² are dropped. Every ring is checked
+  as written (rounded lat/lon); one that crosses itself there is snapped to a 1 mm grid
+  and repaired (two small shafts in Mellon Institute). Aliases and specific types come
+  from `datasets/old` where a historical room covers the new one.
 - **Split building.** FMS building 003 (Baker-Porter) is split into `BH` and `PH`, by
   which historical footprint contains each space.
 - **Stairs and elevators** (`cores.py`). FMS files most of them under "Public Corridor".
@@ -361,7 +375,9 @@ The design goals, in order:
   (1,002). Where FMS records a stair on one floor only, the stair is joined to the
   corridor above or below it (230 landings). Consecutive floors still unconnected are
   joined through their best-stacked small spaces, skipping small mezzanines (22,
-  labelled `inferred`). Five links join buildings at the same level.
+  labelled `inferred`). Each such link starts and ends at the node of each space nearest
+  the area where the two spaces overlap, and is listed with its horizontal offset in
+  `BUILD/inferred-vertical.json`. Five links join buildings at the same level.
 - **Entrances**, in order of evidence:
   1. OSM entrance nodes within 15 m of circulation.
   2. Exterior doors in the drawing within 25 m of an outdoor path: door symbols on the
@@ -394,7 +410,7 @@ The design goals, in order:
 
 | Builder | Nodes | Directed edges | Median stretch | 90th pct. | Turns per route | Reachable rooms |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `"corridor"` (default, published) | 85,998 | 231,312 | 1.109 | 1.249 | 0.63 | 21,411 |
+| `"corridor"` (default, published) | 85,998 | 231,312 | 1.109 | 1.249 | 0.63 | 21,409 |
 | `"visibility"` (`visgraph.py`) | 107,697 | 332,600 | 1.006 | 1.058 | 1.11 | 20,930 |
 | `"centreline"` (earlier) | 84,762 | 246,700 | 1.092 | 1.221 | — | 20,857 |
 
@@ -621,13 +637,15 @@ Other caveats:
 - **Corridor-network routes are about 10% longer than the shortest walk**, because they
   keep to the corridor's middle. This is by design; the shown length is the length
   walked along the drawn route.
-- **3,029 rooms cannot be reached from outdoors** (21,411 of 24,440 can). By cause:
-  - 1,469 in the 11 off-campus buildings, which have no outdoor network to join;
+- **3,031 rooms cannot be reached from outdoors** (21,409 of 24,440 can). By cause:
+  - 1,449 in the 11 off-campus buildings, which have no outdoor network to join;
   - 1,049 closed spaces with no opening in the drawing, mostly shafts and pipe chases
     (median 1.5 m², 576 of them in Mellon Institute);
   - 131 on floors with no stair or elevator drawn (Porter Hall B, 311 and 205 South
     Craig, CC 3, and small penthouses). They are not linked because the only stacked
     spaces are offices, and a guessed stair would route people through them;
-  - 379 in pockets whose door to the corridor is not in the drawing (Woodlawn A, CC 2,
+  - 381 in pockets whose door to the corridor is not in the drawing (Woodlawn A, CC 2,
     Donner B, Scaife A and B, and three units of Margaret Morrison Apartments A that face
-    a courtyard the outdoor network does not reach), each with its own cause.
+    a courtyard the outdoor network does not reach), each with its own cause;
+  - 21 corridor pieces with no graph node (mostly slivers under 6 m² that the corridor
+    centreline does not pass through; none is a destination room).

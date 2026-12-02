@@ -18,7 +18,6 @@ from shapely.geometry import LineString, MultiPoint, Point
 from shapely.ops import nearest_points
 from shapely.strtree import STRtree
 
-from . import geo
 from .common import floor_sort_key, stable_id
 
 WALK = {"Corridor", "Vestibule", "Ramp"}
@@ -255,12 +254,13 @@ def vertical_edges(code, levels, rooms_by_level, geom, room_nodes, walk_nodes, x
     return out
 
 
-def repair_vertical(code, rooms_by_level, geom, room_nodes, walk_nodes, linked_pairs):
+def repair_vertical(code, rooms_by_level, geom, room_nodes, walk_nodes, linked_pairs, xy=None):
     """Join consecutive floors that no stair/elevator edge connects.
 
     Uses the best-stacked pair of small circulation spaces (corridor, stairs, elevator,
     vestibule) on the two floors: overlap at least half of the smaller one. These are
-    reported as inferred vertical links, not verified stairs.
+    reported as inferred vertical links, not verified stairs. Within each space the link
+    uses the node nearest the area where the two spaces overlap (xy: node -> (x, y)).
     """
     order = sorted(rooms_by_level, key=floor_sort_key)
     parent = {lv: lv for lv in order}
@@ -313,6 +313,7 @@ def repair_vertical(code, rooms_by_level, geom, room_nodes, walk_nodes, linked_p
         if best is None:
             continue
         _, ra, rb = best
+        spot = geom[ra].intersection(geom[rb]).representative_point()
 
         def node(rid):
             if rid in room_nodes:
@@ -320,8 +321,9 @@ def repair_vertical(code, rooms_by_level, geom, room_nodes, walk_nodes, linked_p
             ns = walk_nodes.get(rid)
             if not ns:
                 return None
-            c = geom[rid].centroid
-            return ns[0] if len(ns) == 1 else min(ns, key=lambda n: 0)  # any node of the space
+            if xy is None or len(ns) == 1:
+                return ns[0]
+            return min(ns, key=lambda n: (math.dist(xy[n], (spot.x, spot.y)), n))   # where the spaces stack
         na, nb = node(ra), node(rb)
         if na and nb:
             out.append((na, nb, 8.0, "Stairs", la, lb, "inferred"))

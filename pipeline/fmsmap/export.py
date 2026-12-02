@@ -4,15 +4,13 @@ from __future__ import annotations
 import math
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
-from datetime import datetime, timezone
 
 import numpy as np
 from shapely.geometry import LineString, Point
 
 from . import assemble as asm
 from . import geo, graph, navmesh, shapes
-from .common import stable_id, BUILD, OUT, REPO, SNAPSHOT, SOURCE, floor_sort_key, read_json, sha256_file, write_json
-from .georef import crosswalk
+from .common import stable_id, BUILD, OUT, SOURCE, floor_sort_key, read_json, write_json
 
 _CTX = {}
 
@@ -142,8 +140,13 @@ def _reach_outdoors(code, lvls, rooms, out, xy, opts, okeys, footprints):
 def build_graph(rooms, geom, floor_meta, buildings, prov=None):
     _CTX.update(rooms=rooms, geom=geom, floor_meta=floor_meta)
     keys = [(c, lv) for c in sorted(rooms) for lv in sorted(rooms[c], key=floor_sort_key)]
+    # largest floors first, one per task, so no worker is left with a long tail; results are
+    # put back in key order, so the output does not depend on scheduling
+    cost = {k: sum(geom[r].area for r in rooms[k[0]][k[1]] if r in geom) for k in keys}
+    order = sorted(keys, key=lambda k: (-cost[k], k))
     with ProcessPoolExecutor() as ex:   # fork: workers inherit _CTX
-        results = list(ex.map(_floor_job, keys, chunksize=4))
+        done = dict(zip(order, ex.map(_floor_job, order, chunksize=1)))
+    results = [done[k] for k in keys]
     out, floor_stats = {}, {}
     room_nodes, walk_nodes = {}, {}
     xy = {}
@@ -166,13 +169,17 @@ def build_graph(rooms, geom, floor_meta, buildings, prov=None):
                         "neighbors": {b: {"dist": round(d, 3), "toFloorInfo": None} for b, (d, _e) in sorted(edges.get(nid, {}).items())},
                         "pos": {"x": round(cx, 3), "y": round(-cy, 3)}, "roomId": rid}
     n_vert = Counter()
+    inferred_vertical = []        # guessed links, listed for review
     for code in sorted(rooms):
         found = graph.vertical_edges(code, list(rooms[code]), rooms[code], geom, room_nodes, walk_nodes, xy)
-        found += graph.repair_vertical(code, rooms[code], geom, room_nodes, walk_nodes, [(e[4], e[5]) for e in found])
+        found += graph.repair_vertical(code, rooms[code], geom, room_nodes, walk_nodes, [(e[4], e[5]) for e in found], xy)
         for a, b, d, kind, la, lb, evid in found:
             out[a]["neighbors"][b] = {"dist": round(d, 3), "toFloorInfo": {"toFloor": f"{code}-{lb}", "type": kind}}
             out[b]["neighbors"][a] = {"dist": round(d, 3), "toFloorInfo": {"toFloor": f"{code}-{la}", "type": kind}}
             n_vert[evid] += 1
+            if evid == "inferred":
+                inferred_vertical.append({"building": code, "from": la, "to": lb, "rooms": [out[a]["roomId"], out[b]["roomId"]],
+                                          "offset_m": round(math.dist(xy[a], xy[b]), 2)})
             if seg_out:      # stairs and elevators are shared segments between floors
                 ra, rb = out[a]["roomId"], out[b]["roomId"]
                 name = rooms[code][la].get(ra, {}).get("name") or rooms[code][lb].get(rb, {}).get("name")
@@ -317,10 +324,11 @@ def build_graph(rooms, geom, floor_meta, buildings, prov=None):
                                               seg_out if seg_out else None, _ring_geo)
         entr += unit_entr
         n_vert["unit_stair"] = unit_stats["unit stair"]
+    write_json(BUILD / "inferred-vertical.json", inferred_vertical)
     write_json(BUILD / "node-kinds.json", {n: kinds.get(n, "outdoor") for n in sorted(out)})
     write_json(BUILD / "open-links.json", sorted(open_links))   # shortcuts and doorway pairs
     if seg_out:
-        write_json(OUT / "floorplans" / "segments.json", dict(sorted(seg_out.items())))
+        write_json(OUT / "floorplans" / "segments.json", dict(sorted(seg_out.items())), compact=True)
     return dict(sorted(out.items())), floor_stats, n_vert, entr
 
 
