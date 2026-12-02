@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import math
+from functools import lru_cache
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 
@@ -18,7 +19,7 @@ _CTX = {}
 def _door_points(sources, level):
     pts = []
     for src in sources:
-        f = read_json(BUILD / "joined" / src["fms_id"] / f"{level}.json")
+        f = _joined(src["fms_id"], level)
         t = geo.Rigid.from_dict(src["transform"])
         for ln in f["lines"].get("door", []):
             a = t.apply_array(ln)
@@ -26,10 +27,16 @@ def _door_points(sources, level):
     return pts
 
 
+@lru_cache(maxsize=8)
+def _joined(fid, level):
+    """A joined floor file; a floor job reads it for doors, walls, door lines and outline."""
+    return read_json(BUILD / "joined" / fid / f"{level}.json")
+
+
 def _lines(sources, level, kind):
     out = []
     for src in sources:
-        f = read_json(BUILD / "joined" / src["fms_id"] / f"{level}.json")
+        f = _joined(src["fms_id"], level)
         t = geo.Rigid.from_dict(src["transform"])
         out.extend(LineString(t.apply_array(ln)) for ln in f["lines"].get(kind, []) if len(ln) >= 2)
     return out
@@ -41,7 +48,7 @@ def _outline(sources, level):
     from . import voids
     parts = []
     for src in sources:
-        f = read_json(BUILD / "joined" / src["fms_id"] / f"{level}.json")
+        f = _joined(src["fms_id"], level)
         if f.get("exterior"):
             parts.append(shapes.transform_geom(voids.gross_outline(f), geo.Rigid.from_dict(src["transform"])))
     return unary_union(parts) if parts else None
@@ -254,6 +261,12 @@ def build_graph(rooms, geom, floor_meta, buildings, prov=None):
     # Exterior doors in the drawings that lie within 25 m of an outdoor path.
     from . import doorcheck
     from .shapes import load_floors
+    floors_of = {}            # each building's floors are read once, not once per floor
+
+    def floors(fid):
+        if fid not in floors_of:
+            floors_of[fid] = load_floors(fid)
+        return floors_of[fid]
     opts0 = np.array([geo.to_local(v["coordinate"]["latitude"], v["coordinate"]["longitude"]) for v in outside.values()])
     okeys0 = list(outside)
     node_by_floor = defaultdict(list)
@@ -267,7 +280,7 @@ def build_graph(rooms, geom, floor_meta, buildings, prov=None):
         carr = np.array([xy[n] for n in cand])
         used = set()
         for src in meta["sources"]:
-            doors = doorcheck.door_points({lv: load_floors(src["fms_id"])[lv]}).get(lv, [])
+            doors = doorcheck.door_points({lv: floors(src["fms_id"])[lv]}).get(lv, [])
             t = geo.Rigid.from_dict(src["transform"])
             for p in doors:
                 q = np.array(t.apply(*p))

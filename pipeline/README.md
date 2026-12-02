@@ -36,7 +36,7 @@ pip install -r pipeline/requirements.txt
 cd pipeline && python -m fmsmap
 ```
 
-A full run takes about 3.5 minutes on 4 cores; the graph is built in parallel per floor,
+A full run takes about 2.5 minutes on 4 cores (3.5 under load); the graph is built in parallel per floor,
 largest floors first. Each stage prints its run time.
 It runs the stages `extract join georef export validate review` in order. Any subset can
 be run, as long as each stage runs after the ones before it:
@@ -238,7 +238,12 @@ manifest, provenance and reports.
   alone: area, short and long side, fill, vertex count, stacking across floors,
   neighbours, stair linework and elevator linework. Building-held-out accuracy is 82%.
   Historical labels are used where they exist (447 spaces) and the classifier elsewhere
-  (669 spaces).
+  (669 spaces). Extending the features (overlap with any space above and below, overlap
+  with spaces FMS itself codes as stairs or elevators, shape, floor position, distance
+  to the outer wall) and dropping training labels whose historical room does not match
+  the new space in size and position were both tried. Held-out accuracy stayed within
+  a point of 82% either way, which is within the noise of 20 training buildings, so the
+  original features and labels are kept.
 - **Navigation graph**: [section 5](#5-the-navigation-graph).
 
 ### validate (`validate.py`)
